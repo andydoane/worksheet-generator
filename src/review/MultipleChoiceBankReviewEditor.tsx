@@ -58,7 +58,7 @@ export default function MultipleChoiceBankReviewEditor({
     const row=original&&typeof original==='object'?original:{};
     const errors=issues.filter(issue=>issue.index===index);
     const reviewProblems=multipleChoiceReviewProblems(lesson,String(row.id??''));
-    const reviewedThis=reviewed.includes('mc:'+row.id);
+    const reviewedThis=reviewed.includes('mc:'+row.id)&&reviewProblems.length===0;
     const choices=Array.isArray(row.choices)?row.choices:[];
     const correct=choices.find((choice:any)=>choice?.isCorrect===true);
     const wrong=choices.filter((choice:any)=>!choice?.isCorrect);
