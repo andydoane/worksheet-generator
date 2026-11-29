@@ -62,6 +62,18 @@ a{color:#267d68}
 .review-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
 .review-actions button,.review-pair>button,.review-fields>button{border:1px solid #27765f;background:#27765f;color:white;border-radius:9px;padding:11px 15px;font-size:12px;font-weight:800}
 .review-actions button.review-secondary,.review-secondary{background:white;color:#2f7861;border:1px solid #b5d3be;border-radius:9px;padding:10px 13px;font-size:12px;font-weight:800}
+/* Per-question signoff is visible right beside repaired MC content. */
+.review-mc-inline-actions{display:grid;gap:7px;margin-top:14px}
+.review-mc-inline-actions .review-source{margin:0}
+.review-mc-inline-actions .review-approve,.review-mc-question-actions .review-approve{
+ border:1px solid #27765f;background:#27765f;color:white;border-radius:9px;
+ padding:10px 14px;font-size:12px;font-weight:800;cursor:pointer}
+.review-mc-inline-actions .review-approve{justify-self:start}
+.review-mc-inline-actions .review-approve:disabled,
+.review-mc-question-actions .review-approve:disabled{
+ opacity:.5;cursor:not-allowed}
+.review-mc-question-actions{display:flex;gap:9px;flex-wrap:wrap}
+
 .review-panel>.review-secondary{display:block;margin:12px 0}
 .review-signoff{margin-top:23px;padding-top:20px;border-top:1px solid #e6ede7;display:grid;gap:13px}
 .review-signoff>p{margin:0}
