@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-053-david-is-anointed-king",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 53
+  },
+  "lessonDetails": {
+    "title": "David Is Anointed King",
+    "scripturePassages": [
+      "1 Samuel 15",
+      "1 Samuel 16",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "1 Samuel 15–16",
+    "bigIdeas": [
+      {
+        "text": "Obeying God is more important than sacrifice.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "God can look into our HEARTS.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "1 Samuel 16:7",
+      "translation": "BSB",
+      "text": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”",
+      "isExcerpt": true,
+      "origin": "adapted",
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "1 Samuel 16:7",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 18,
+        "endWord": 37
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "Samuel pouring oil on David's head in front of his brothers"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "What did Samuel say was better than offering sacrifices?",
+        "correctAnswer": "Obeying God",
+        "choices": [
+          {
+            "text": "Obeying God",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Praying all night",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Singing to God",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "What happened when Saul grabbed onto Samuel's robe?",
+        "correctAnswer": "A piece of the robe tore off",
+        "choices": [
+          {
+            "text": "A piece of the robe tore off",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Samuel praised Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The robe turned to gold",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "Why did God send Samuel to Jesse's home?",
+        "correctAnswer": "To anoint the next king",
+        "choices": [
+          {
+            "text": "To anoint the next king",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To make Saul mad",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To buy some sheep",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What part of a person did God look at when choosing a new king?",
+        "correctAnswer": "The heart",
+        "choices": [
+          {
+            "text": "The heart",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The eyes",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The muscles",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "Which of Jesse’s sons did Samuel anoint?",
+        "correctAnswer": "David",
+        "choices": [
+          {
+            "text": "David",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Eliab",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-02",
+      "statement": "Samuel said obeying God is better than sacrifice.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "verse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "DAVID",
+        "JESSE",
+        "HEART",
+        "SHEEP",
+        "OIL"
+      ],
+      "unrelated": [
+        "rabbit",
+        "market",
+        "lions",
+        "key",
+        "Paul"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "DAVID",
+        "JESSE"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "SAMUEL",
+        "SAUL",
+        "BETHLEHEM",
+        "ROBE",
+        "ANOINT"
+      ],
+      "incorrect": [
+        "Jonathan",
+        "bean",
+        "spades",
+        "law",
+        "coins"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I was watching sheep when Samuel came. I was the youngest brother. God chose me to be the next king of Israel.",
+      "answer": "David"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "Saul",
+        "right": "Disobeyed God"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "Samuel",
+        "right": "Anointed David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "Agag",
+        "right": "Amalekite king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Jesse",
+        "right": "David's father"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "David",
+        "right": "Youngest brother"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-06",
+        "left": "Lord God",
+        "right": "Looks at the heart"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "markedVerse": "the [LORD] does not [see] as man does. For [man] sees the [outward] appearance, but the [LORD] sees the [heart].”",
+      "sourceVerse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "markedVerse": "the [LORD] does not [see] as man does. For [man] sees the [outward] appearance, but the [LORD] sees the [heart].”",
+      "sourceVerse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "God sent Samuel to a woman named Jessica to find Israel's next king. Saul obeyed God by keeping King Agag and the best animals. Samuel told Saul that sacrifices mattered more than obedience. At Jesse's home, God chose Eliab to be king because he was tall. David was out watching the birds when Samuel arrived. Samuel anointed David with milk.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "woman named Jessica",
+          "correction": "man named Jesse"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Saul obeyed God",
+          "correction": "Saul disobeyed God"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "sacrifices mattered more than obedience",
+          "correction": "obeying God was better than sacrifice"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "God chose Eliab to be king because he was tall",
+          "correction": "God did not choose Eliab based on his height"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "watching the birds",
+          "correction": "caring for the sheep"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "milk",
+          "correction": "olive oil"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "SAUL",
+        "SAMUEL",
+        "JESSE",
+        "AGAG",
+        "ROBE",
+        "SHEEP"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-12",
+      "statement": "God chose Eliab to become king because he was tall and handsome.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God can see what is in our hearts."
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "verse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "Obeying God is more important than sacrifice."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God chose David to be king and looked at his heart rather than his height."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "God told King [Saul] to destroy the Amalekites and their possessions, but Saul kept King [Agag] and the best [animals]. He said the animals could be used for a [sacrifice], but Samuel said it was better to [obey] God. When Samuel turned to leave, Saul grabbed his [robe], tearing off a piece. Samuel said the [kingdom] would be torn from Saul. God sent Samuel to [Bethlehem] to visit [Jesse] and choose a new king. God told Samuel not to judge by outward looks because the Lord sees into a person's [heart]. The youngest son, [David], was caring for [sheep]. Samuel anointed David with oil, and God's Spirit came powerfully on him."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "Saul kept King Agag and the best animals instead of obeying God's command."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "Samuel told Saul that obeying God was better than offering a sacrifice."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "When Saul grabbed Samuel's robe, a piece tore off."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "God sent Samuel to Jesse's home in Bethlehem to anoint a new king."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "God told Samuel to consider the heart rather than outward appearance."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "David was brought in from caring for the sheep."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "Samuel anointed David with oil, and God's Spirit came upon David."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "Saul saved King Agag and the best animals instead of obeying God.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-04",
+        "statement": "God sent Samuel to Jesse's family in Bethlehem.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-05",
+        "statement": "God told Samuel he looks at the heart, not outward appearance.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-09",
+        "statement": "Saul destroyed King Agag and all the valuable animals as God ordered.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-11",
+        "statement": "God sent Samuel to Jesse to choose a new queen.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-13",
+        "statement": "David was Jesse's oldest son.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul stood beside the animals he had kept after the battle."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Samuel spoke to Saul about the importance of obeying God."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul grabbed Samuel's robe, and a piece tore off."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Samuel visited Jesse's home in Bethlehem to find the next king."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David came from the fields where he had been watching the sheep."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Samuel anointed David with oil as his brothers watched."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "SAMUEL",
+        "BETHLEHEM",
+        "ANOINT",
+        "KING",
+        "SACRIFICE",
+        "OBEY",
+        "SAUL",
+        "SPIRIT",
+        "ROBE",
+        "AGAG",
+        "JESSE",
+        "SHEEP"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "verse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "Youngest son of Jesse whom Samuel anointed"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAMUEL",
+        "clue": "Prophet God sent to choose the next king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "He grabbed onto Samuel's robe"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JESSE",
+        "clue": "Father of the boy God chose as king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "HEART",
+        "clue": "What God looked at instead of outward appearance"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SHEEP",
+        "clue": "Animals that David looked after"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ANOINT",
+        "clue": "Pour oil to show someone is chosen for a special job"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ROBE",
+        "clue": "Clothing Saul grabbed and tore when Samuel left"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "OBEY",
+        "clue": "What God wanted more than sacrifices"
+      },
+      {
+        "answer": "KING",
+        "clue": "Samuel anointed David to become this",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "verse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "1 Samuel 16:7",
+      "verse": "the LORD does not see as man does. For man sees the outward appearance, but the LORD sees the heart.”"
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "SAUL",
+      "SAMUEL",
+      "AGAG",
+      "JESSE",
+      "DAVID",
+      "ELIAB",
+      "BETHLEHEM",
+      "SHEEP",
+      "HEART",
+      "OIL",
+      "ANOINT",
+      "ROBE",
+      "KING",
+      "SPIRIT",
+      "SACRIFICE",
+      "OBEY",
+      "BROTHERS",
+      "ANIMALS"
+    ],
+    "unrelated": [
+      "BOAT",
+      "FISH",
+      "LADDER",
+      "POT",
+      "CLOUD",
+      "BASKET",
+      "HORSE",
+      "TRUMPET",
+      "WELL",
+      "DOVE"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "SAMUEL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "AGAG",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "JESSE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "ELIAB",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "BETHLEHEM",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "SHEEP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "HEART",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "OIL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "ANOINT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "ROBE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "KING",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "SPIRIT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "SACRIFICE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "OBEY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "BROTHERS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "ANIMALS",
+        "scope": "story"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "Saul saved King Agag and the best animals instead of obeying God.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Samuel said obeying God is better than sacrifice.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "Saul tore Samuel's robe when he grabbed it.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "God sent Samuel to Jesse's family in Bethlehem.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "God told Samuel he looks at the heart, not outward appearance.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "David was caring for sheep when Samuel came for him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "Samuel anointed David with oil to be the next king.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "The Spirit of the Lord came powerfully on David.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Saul destroyed King Agag and all the valuable animals as God ordered.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "Samuel told Saul sacrifices mattered more than obedience.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "God sent Samuel to Jesse to choose a new queen.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "God chose Eliab to become king because he was tall and handsome.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "David was Jesse's oldest son.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "Samuel anointed Jesse to become the new king.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "Saul",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I saved King Agag and the best animals even though God commanded otherwise."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Samuel",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "God sent me to Jesse's family to anoint a new king."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "David",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was caring for sheep when Samuel came, and I was chosen as the next king."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Jesse",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the father of the son God chose to become king."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-05",
+      "name": "Agag",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the Amalekite king whom Saul kept alive."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-06",
+      "name": "Eliab",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "Samuel noticed I was tall, but God had not chosen me."
+        }
+      ],
+      "scope": "story"
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Saul standing with the sheep and cattle he kept after battle"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "Samuel telling Saul that obedience is better than sacrifice"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "Saul holding the torn corner of Samuel's robe"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "Samuel standing in front of Jesse's family"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "David caring for sheep in a grassy field"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "Samuel pouring oil on David in front of his brothers"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "a heart beside a crown to show God looks at the heart"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "Saul",
+      "right": "Disobeyed God's order"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "Samuel",
+      "right": "Anointed David"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "Agag",
+      "right": "King Saul spared"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Jesse",
+      "right": "David's father"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "David",
+      "right": "Watched the sheep"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "The Lord",
+      "right": "Looks at the heart"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Obeying God is more important than sacrifice.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "God can look into our HEARTS.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "To obey is better than sacrifice.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "The Lord looks at the heart.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "God chose David to become the next king.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "God knows our hearts and still loves us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-1",
+      "text": "God can see what is in our hearts.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-29",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-29"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-29T22:17:20.854Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
