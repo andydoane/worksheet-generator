@@ -2,8 +2,8 @@
 
 > **Snapshot, not source of truth.** This document is a starting point for future ChatGPT conversations and contributors, **not** a replacement for the current GitHub repository, tests, CI results, or the owner's newest instructions. The project changes frequently. Verify `main`, open issues/PRs, and recent Actions runs before making recommendations, editing code, or declaring work complete. Do not assume a roadmap item is still open because it appears below.
 
-**Last checked against `main`:** 2026-11-09 (`main` version `0.16.68` after merged PR #117; PR #118 proposes `0.16.69`)  
-**Package version represented by this change:** `0.16.69`  
+**Last checked against `main`:** 2026-11-29 (`main` version `0.16.69` after merged PR #118, with merged editorial/word suggestions PRs #119–#121 and later curriculum uploads; PR #122 proposes `0.16.70`)  
+**Package version represented by this change:** `0.16.70`  
 **Repository:** https://github.com/andydoane/worksheet-generator  
 **Worksheet Studio:** https://andydoane.github.io/worksheet-generator/  
 **Curriculum Review Studio:** https://andydoane.github.io/worksheet-generator/review.html  
@@ -103,7 +103,7 @@ Do not infer current merge status from this table; verify in GitHub. If a future
 
 ## 7. Current work and upcoming plans
 
-**Status last checked:** 2026-11-09, against `main` after **merged PR #117** (version `0.16.68`) and subsequent curriculum uploads. The owner reported OT40's confusing Preset 1 Unscramble-words collision: 27/27 activities convert, but the preset-selected alternative shares JORDAN with the earlier Medium Word Search. PR #118 explains the actual cross-activity conflict and offers lesson-vocabulary replacement pairs with source notes only when truly linked. No approved curriculum JSON or print engine changes. Verify current GitHub and CI before acting.
+**Status last checked:** 2026-11-29, against `main` version `0.16.69`, after **merged PRs #118–#121** and curriculum uploads. The owner reported OT53's Multiple Choice preflight repair/approval gap: the optional bank lets a teacher edit/delete a bad question but cannot mark that corrected question reviewed; preflight can pass while final approved download remains blocked. PR #122 adds per-question signoff in both repair paths with real printable validation, preserving review of untouched questions. The supplied `ot-053-david-is-anointed-king.review.json` is working lesson JSON, not a saved `review-session.json` with checkmarks. Verify GitHub and CI before acting.
 
 | Status at last check | Item | Next action or caveat |
 | --- | --- | --- |
@@ -127,7 +127,10 @@ Do not infer current merge status from this table; verify in GitHub. If a future
 | **Merged** | [#115 — Circle the Mistakes add/remove rows](https://github.com/andydoane/worksheet-generator/pull/115) | Teachers can add and remove mistakes (1–8), synchronizing the count and invalidating review/preflight. Keep these controls and old correction/source preservation behavior. |
 | **Merged; owner confirmed working** | [#116 — Upside Down verse fitting](https://github.com/andydoane/worksheet-generator/pull/116) | Upside Down uses balanced word wrapping, adaptive row pitch and a vertically centered title/verse unit in shared browser/PDF layout. Tested with Romans 3:23 and Jeremiah 32:27. |
 | **Merged** | [#117 — Upside Down title separation and Spiral Verse starting point](https://github.com/andydoane/worksheet-generator/pull/117) | Upside Down uses up to 120% title-to-first-line gap where space allows, and the Spiral Verse outer endpoint begins at 9 o'clock regardless of turn count. Shared print/preview plans and regressions. |
-| **Open draft PR** | [#118 — Review Studio Unscramble preset conflict guidance](https://github.com/andydoane/worksheet-generator/pull/118) | Explain why a preset-selected alternative repeats an earlier Word Search term (OT40 JORDAN). Show actual preceding activity/page and blocked vocabulary, offer unused lesson-vocabulary replacement pairs as one-click edits, and expose genuine source links/Story Note context without fabricating citations. Check all four presets again after re-review; CI pending. |
+| **Merged** | [#118 — Review Studio Unscramble preset conflict guidance](https://github.com/andydoane/worksheet-generator/pull/118) | Explains OT40 JORDAN word-bank conflicts and offers unused lesson-vocabulary replacement pairs with genuine source attribution. |
+| **Merged; editorial documentation** | [#119 — elementary conversion standards](https://github.com/andydoane/worksheet-generator/pull/119), [#120 — editorial defaults](https://github.com/andydoane/worksheet-generator/pull/120) | Clarify curriculum editing expectations without changing Review Studio approval mechanics. |
+| **Merged** | [#121 — elementary-friendly Bible-era decoys](https://github.com/andydoane/worksheet-generator/pull/121) | Expanded suggested decoys for the review studio. Preserve owner-approved wording and teacher choice. |
+| **Open draft PR** | [#122 — per-question Multiple Choice preflight signoff](https://github.com/andydoane/worksheet-generator/pull/122) | Add visible **Mark this question reviewed** beside a corrected MC question both in the optional bank and its individual editor. Enforce actual printable validation and mark only that MC item; edits/removals invalidate only the affected review, while full-bank Advanced JSON replacement resets all MC reviews. Keep separate preflight, signoff and rights checks. Await CI and teacher verification with OT53. |
 
 **To maintain this table in every future feature/bug-fix PR:** replace stale statuses rather than simply adding rows; add the PR/issue link, brief outcome or current blocker, and accurate next step. Update **Status last checked**, package version above, and milestone context based on actual GitHub information. Never invent a date, merge, approval, or test result. Avoid documenting every small curriculum upload. Documentation-only changes may update the handoff without requiring a release; new direct-to-main approved JSON uploads are exempt.
 
