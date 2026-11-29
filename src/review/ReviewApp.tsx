@@ -409,7 +409,10 @@ export default function ReviewApp(){
    const next=structuredClone(lesson);
    next.preparedActivities[activePreparedKey]=nextValue;
    setLesson(next);setPreflight(null);setError('');
-   setReviewed(prev=>prev.filter(id=>id!==active?.id));
+   // Scoped JSON replacement may rewrite several questions at once;
+   // unlike a single-row edit, every saved MC review must be rechecked.
+   setReviewed(prev=>prev.filter(id=>activePreparedKey==='multipleChoice'?
+    !id.startsWith('mc:'):id!==active?.id));
   }catch(e){setError('Could not apply activity data: '+String((e as Error).message??e));}
  }
  function findPassage(){
