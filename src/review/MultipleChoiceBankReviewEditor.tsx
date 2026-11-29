@@ -1,19 +1,26 @@
 import {useState} from 'react';
 import SmallModulePreview from '../SmallModulePreview.tsx';
 import type {Lesson} from './model.ts';
+import {multipleChoiceReviewProblems} from './reviewProgress.ts';
 import {
  chooseOriginalQuestion,editMultipleChoice,multipleChoiceIssues,
  multipleChoiceRows,removeMultipleChoice,
 } from './multipleChoiceEditor.ts';
 
-export default function MultipleChoiceBankReviewEditor({lesson,onChange,onError}:{
- lesson:Lesson;onChange:(next:Lesson)=>void;onError:(message:string)=>void;
+export default function MultipleChoiceBankReviewEditor({
+ lesson,reviewed,onChange,onMarkReviewed,onError,
+}:{
+ lesson:Lesson;reviewed:readonly string[];
+ onChange:(next:Lesson,changedQuestionId?:string)=>void;
+ onMarkReviewed:(questionId:string)=>void;
+ onError:(message:string)=>void;
 }){
  const [sourceId,setSourceId]=useState('');
  const rows=multipleChoiceRows(lesson),issues=multipleChoiceIssues(lesson);
  const sources=(lesson.questions??[]).filter((x:any)=>
   String(x.question??'').trim()&&String(x.answer??'').trim());
- const apply=(fn:()=>Lesson)=>{try{onChange(fn());onError('');}
+ const apply=(fn:()=>Lesson,changedQuestionId?:string)=>{
+  try{onChange(fn(),changedQuestionId);onError('');}
   catch(e){onError(e instanceof Error?e.message:String(e));}};
  const invalidStructure=lesson.preparedActivities?.multipleChoice!==undefined&&
   !Array.isArray(lesson.preparedActivities.multipleChoice);
@@ -23,7 +30,10 @@ export default function MultipleChoiceBankReviewEditor({lesson,onChange,onError}
    <p>Presets 1 and 2 each need a Multiple Choice question. The correct answer
     always appears first in the review fields, followed by two incorrect answers.
     The printable worksheet shuffles those choices automatically. Wording changes
-    require teacher review and never change the original source questions.</p>
+    require teacher review and never change the original source questions.
+    Edits save automatically, but each corrected question must be marked
+    reviewed using the button beside it; passing preflight alone does not
+    approve the question.</p>
   </div>
   {invalidStructure&&<p className="review-warning">
    The Multiple Choice collection is malformed. Open the scoped Advanced JSON
@@ -47,6 +57,8 @@ export default function MultipleChoiceBankReviewEditor({lesson,onChange,onError}
    {rows.map((original:any,index:number)=>{
     const row=original&&typeof original==='object'?original:{};
     const errors=issues.filter(issue=>issue.index===index);
+    const reviewProblems=multipleChoiceReviewProblems(lesson,String(row.id??''));
+    const reviewedThis=reviewed.includes('mc:'+row.id);
     const choices=Array.isArray(row.choices)?row.choices:[];
     const correct=choices.find((choice:any)=>choice?.isCorrect===true);
     const wrong=choices.filter((choice:any)=>!choice?.isCorrect);
@@ -60,20 +72,20 @@ export default function MultipleChoiceBankReviewEditor({lesson,onChange,onError}
      </div>
      <label>Question shown on worksheet
       <textarea rows={2} value={row.question??''} disabled={!writable}
-       onChange={e=>apply(()=>editMultipleChoice(lesson,index,'question',e.target.value))}/>
+       onChange={e=>apply(()=>editMultipleChoice(lesson,index,'question',e.target.value),row.id)}/>
      </label>
      <div className="review-pair">
       <label>Correct answer
        <input value={row.correctAnswer??''} disabled={!writable}
-        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'correctAnswer',e.target.value))}/>
+        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'correctAnswer',e.target.value),row.id)}/>
       </label>
       <label>Incorrect answer A
        <input value={wrong[0]?.text??''} disabled={!writable}
-        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'wrong1',e.target.value))}/>
+        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'wrong1',e.target.value),row.id)}/>
       </label>
       <label>Incorrect answer B
        <input value={wrong[1]?.text??''} disabled={!writable}
-        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'wrong2',e.target.value))}/>
+        onChange={e=>apply(()=>editMultipleChoice(lesson,index,'wrong2',e.target.value),row.id)}/>
       </label>
      </div>
      <p className="review-source">Source questions:
@@ -81,11 +93,16 @@ export default function MultipleChoiceBankReviewEditor({lesson,onChange,onError}
       {(row.sourceIds??[]).length?' · Story Notes: '+row.sourceIds.join(', '):''}
      </p>
      {errors.map((item,i)=><p key={i} className="review-warning">{item.message}</p>)}
-     <div className="review-match-actions">
+     <div className="review-match-actions review-mc-question-actions">
+      <button type="button" className="review-approve"
+       disabled={reviewProblems.length>0}
+       onClick={()=>onMarkReviewed(row.id)}>
+       {reviewedThis?'Reviewed ✓':'Mark this question reviewed'}
+      </button>
       <button type="button" className="review-secondary"
        onClick={()=>{
         if(window.confirm('Remove this prepared Multiple Choice question? The original curriculum source question will remain.'))
-         apply(()=>removeMultipleChoice(lesson,index));
+         apply(()=>removeMultipleChoice(lesson,index),row.id);
        }}>Remove prepared question</button>
      </div>
      {preview&&<details className="review-sources">
