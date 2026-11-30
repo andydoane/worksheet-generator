@@ -1,0 +1,1288 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-056-saul-is-jealous-of-david",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 56
+  },
+  "lessonDetails": {
+    "title": "Saul Is Jealous of David",
+    "scripturePassages": [
+      "1 Samuel 18",
+      "Luke 4:28–30",
+      "Job 42:2"
+    ],
+    "scriptureDisplay": "1 Samuel 18",
+    "bigIdeas": [
+      {
+        "origin": "source",
+        "teacherReviewRequired": true,
+        "text": "God's plans are unstoppable."
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Job 42:2",
+      "translation": "BSB",
+      "text": "“I know that You can do all things and that no plan of Yours can be thwarted.",
+      "isExcerpt": false,
+      "origin": "adapted",
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Job 42:2",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 16
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "Saul throwing a spear while David plays the harp nearby"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "Who was Jonathan?",
+        "correctAnswer": "King Saul's son and David's friend",
+        "choices": [
+          {
+            "text": "King Saul's son and David's friend",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "David's brother",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul's servant who played the harp",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "What gifts did Jonathan give David?",
+        "correctAnswer": "His robe and weapons",
+        "choices": [
+          {
+            "text": "His robe and weapons",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A slingshot and stone",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A harp and trumpet",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "Why did David succeed when he led soldiers?",
+        "correctAnswer": "The Lord was with him",
+        "choices": [
+          {
+            "text": "The Lord was with him",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He wore the strongest armor",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He was very luck",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "Why did the women's song make Saul angry?",
+        "correctAnswer": "It praised David more than Saul",
+        "choices": [
+          {
+            "text": "It praised David more than Saul",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "It sounded bad",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "It made fun of David",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What did Saul do while David played his harp?",
+        "correctAnswer": "Threw his spear at David",
+        "choices": [
+          {
+            "text": "Threw his spear at David",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Danced wildly",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Sang a song to the Lord",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "What was Saul afraid David would take from him?",
+        "correctAnswer": "His kingdom",
+        "choices": [
+          {
+            "text": "His kingdom",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His spear",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "His son",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-07",
+      "statement": "David escaped both times Saul threw his spear.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "verse": "“I know that You can do all things and that no plan of Yours can be thwarted."
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "PRINCE",
+        "PRAISE",
+        "ARMY",
+        "FRIEND",
+        "GIFTS"
+      ],
+      "unrelated": [
+        "earrings",
+        "parents",
+        "tick",
+        "thorn",
+        "ram"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "JONATHAN",
+        "SPEAR"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "DAVID",
+        "JONATHAN",
+        "SPEAR",
+        "HARP",
+        "JEALOUS"
+      ],
+      "incorrect": [
+        "windows",
+        "trails",
+        "pans",
+        "sandals",
+        "silver"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I was King Saul's son. David was my best friend. I gave him gifts.",
+      "answer": "Jonathan"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "Jonathan",
+        "right": "Saul's son"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "David",
+        "right": "Won battles"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "Saul",
+        "right": "Jealous"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Women",
+        "right": "Sang a song"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "Harp",
+        "right": "Played by david"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-06",
+        "left": "Spear",
+        "right": "Thrown by Saul"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "sourceVerse": "“I know that You can do all things and that no plan of Yours can be thwarted.",
+      "markedVerse": "“I [know] that You can [do] all [things] and that no [plan] of [Yours] can be [thwarted]."
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "sourceVerse": "“I know that You can do all things and that no plan of Yours can be thwarted.",
+      "markedVerse": "“I [know] that You can [do] all [things] and that no [plan] of [Yours] can be [thwarted]."
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "After David defeated Goliath, he became close friends with Saul's father Jonathan. His friend gave David a crown to show their friendship. God helped David lose many battles. When the women celebrated, they sang that Saul had defeated more enemies than David. Saul felt proud and happy when he heard their song. While David played his harp, Saul threw a shield at him. David was struck and injured badly",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Saul's father Jonathan",
+          "correction": "Saul's son Jonathan"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "a crown to show their friendship",
+          "correction": "a robe and weapons as gifts"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "lose many battles",
+          "correction": "win many battles"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Saul had defeated more enemies than David",
+          "correction": "David had defeated more enemies than Saul"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "proud and happy",
+          "correction": "angry and jealous"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "a shield at him",
+          "correction": "a spear at him"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "David was struck and injured badly",
+          "correction": "David escaped both spear throws"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "SAUL",
+        "HARP",
+        "ROBE",
+        "SONG",
+        "Spear"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-11",
+      "statement": "Saul was pleased when he heard the women praising David.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God's plans are unstoppable."
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "verse": "“I know that You can do all things and that no plan of Yours can be thwarted."
+    },
+    "connectBigIdea": {
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "phrase": "God's plans are unstoppable."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God had chosen David to be king, and Saul could not stop God's plan."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "After David defeated Goliath, he stayed in King [Saul]'s household. Saul's son [Jonathan] became David's best [friend]. Jonathan gave David a robe and other gifts. The Lord was with [David], so he won many [battles] for Israel. When the soldiers returned, the women sang a [song] praising David's victories. Their words made Saul [jealous] because he feared losing his [kingdom] to David. One day, while David played his [harp], Saul threw a [spear] at him. David escaped [twice]. Saul sent David to lead troops, but the people David even more. Not matter what he tried, Saul was not able to [stop] God's plan to make David the king."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "Jonathan and David became close friends, and Jonathan gave him a robe and weapons."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "God helped David succeed as a leader in Saul's army."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "The women sang about David winning more battles than Saul."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "Saul grew jealous because he was afraid David would take his kingdom."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "While David played his harp, Saul threw a spear at him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "David escaped both times Saul threw his spear."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "Saul sent David to lead troops, and the people of Israel loved David even more."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "Jonathan, Saul's son, became David's close friend.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "The Lord helped David succeed in battle.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-06",
+        "statement": "Saul threw a spear at David while David played his harp.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-09",
+        "statement": "Jonathan and David were the worst of enemies.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-10",
+        "statement": "The women sang that Saul defeated more enemies than David.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-14",
+        "statement": "The people of Israel hated David because he won many battles.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Jonathan gave David his robe and weapons as gifts."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David won battles because the Lord was with him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Israelite women sang a joyful song about David and Saul."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul became jealous when he heard the song."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul threw his spear while David played the harp."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David dodged Saul's spear and escaped."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "JONATHAN",
+        "SAUL",
+        "ROBE",
+        "SWORD",
+        "SONG",
+        "JEALOUS",
+        "SPEAR",
+        "HARP",
+        "KINGDOM",
+        "ISRAEL",
+        "BATTLES"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "verse": "“I know that You can do all things and that no plan of Yours can be thwarted."
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JONATHAN",
+        "clue": "Saul's son who became David's close friend"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "Young man God chose to become the next king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "King who grew jealous of David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ROBE",
+        "clue": "Clothing Jonathan gave David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SWORD",
+        "clue": "Weapon Jonathan gave to David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SONG",
+        "clue": "What the women sang after the victories"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JEALOUS",
+        "clue": "How Saul felt when David received more praise"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SPEAR",
+        "clue": "Weapon Saul threw at David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "HARP",
+        "clue": "Instrument David played while Saul was angry"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "KINGDOM",
+        "clue": "What Saul feared losing to David"
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "verse": "“I know that You can do all things and that no plan of Yours can be thwarted."
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Job 42:2",
+      "verse": "“I know that You can do all things and that no plan of Yours can be thwarted."
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "DAVID",
+      "JONATHAN",
+      "SAUL",
+      "PRINCE",
+      "FRIEND",
+      "FRIENDS",
+      "ROBE",
+      "SWORD",
+      "BOW",
+      "BELT",
+      "ARMOR",
+      "SONG",
+      "WOMEN",
+      "PRAISE",
+      "VICTORY",
+      "BATTLE",
+      "BATTLES",
+      "KING",
+      "KINGDOM",
+      "HARP",
+      "SPEAR",
+      "JEALOUS",
+      "FEAR",
+      "SUCCESS",
+      "ISRAEL",
+      "SOLDIERS",
+      "TROOPS",
+      "LORD",
+      "GIFTS",
+      "ARMY",
+      "ENEMY",
+      "LOVE",
+      "JESUS",
+      "NAZARETH",
+      "CROWD",
+      "CLIFF"
+    ],
+    "unrelated": [
+      "CAMEL",
+      "LAMP",
+      "WHEAT",
+      "BOAT",
+      "CANDLE",
+      "DONKEY",
+      "PITCHER",
+      "BASKET",
+      "SCROLL",
+      "LADDER",
+      "OLIVE",
+      "NET",
+      "WELL",
+      "FISH",
+      "GOAT"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "JONATHAN",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "PRINCE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "FRIEND",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "FRIENDS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "ROBE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "SWORD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "BOW",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "BELT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "ARMOR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "SONG",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "WOMEN",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "PRAISE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "VICTORY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "BATTLE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "BATTLES",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "KING",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-19",
+        "term": "KINGDOM",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-20",
+        "term": "HARP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-21",
+        "term": "SPEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-22",
+        "term": "JEALOUS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-23",
+        "term": "FEAR",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-24",
+        "term": "SUCCESS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-25",
+        "term": "ISRAEL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-26",
+        "term": "SOLDIERS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-27",
+        "term": "TROOPS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-28",
+        "term": "LORD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-29",
+        "term": "GIFTS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-30",
+        "term": "ARMY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-31",
+        "term": "ENEMY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-32",
+        "term": "LOVE",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-33",
+        "term": "JESUS",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-34",
+        "term": "NAZARETH",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-35",
+        "term": "CROWD",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-36",
+        "term": "CLIFF",
+        "scope": "lesson"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "Jonathan, Saul's son, became David's close friend.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Jonathan gave David his robe and weapons as gifts.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "The Lord helped David succeed in battle.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "The women sang that David defeated more enemies than Saul.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "Saul was jealous because he feared David would take his kingdom.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "Saul threw a spear at David while David played his harp.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "David escaped both times Saul threw his spear.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "The people of Israel loved David because he was successful.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Jonathan and David were the worst of enemies.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "The women sang that Saul defeated more enemies than David.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "Saul was pleased when he heard the women praising David.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "David threw a spear at Saul while Saul played the harp.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "Saul gave his crown to David after hearing the women sing.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "The people of Israel hated David because he won many battles.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the young warrior God helped. Jonathan was my friend, and I escaped when Saul threw a spear at me."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Jonathan",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was Saul's son. I loved David as a friend and gave him my robe and weapons as gifts."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "Saul",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was Israel's king, but I became jealous of David and threw a spear at him as he played music."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Jesus",
+      "scope": "lesson",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "An angry crowd in my hometown tried to throw me from a cliff, but I walked through and left."
+        }
+      ]
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Jonathan giving David his robe and weapons"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "David leading soldiers in battle with great success"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "Israelite women dancing and singing after a victory"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "Saul listening angrily to the victory song"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "Saul holding a spear while David plays his harp"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "David dodging a spear thrown across the room"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "Saul sending David to lead troops into another battle"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-08",
+      "prompt": "Israelite soldiers cheering for David after his victories"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-09",
+      "prompt": "Jonathan and David talking as close friends"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-10",
+      "prompt": "Jesus walking through the angry crowd in Nazareth"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "Jonathan",
+      "right": "David's friend"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "David",
+      "right": "Won battles"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "Saul",
+      "right": "Jealous king"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Women",
+      "right": "Sang a victory song"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "Harp",
+      "right": "David played it"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "Spear",
+      "right": "Thrown by Saul"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-07",
+      "left": "Kingdom",
+      "right": "Saul feared losing"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-08",
+      "left": "Lord",
+      "right": "Helped David"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "God's plans are unstoppable.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "Jonathan and David became close friends.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "The Lord helped David succeed in battle.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "Saul's jealousy made him afraid of David.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "David escaped while Saul tried to harm him.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "God's plan for Jesus could not be stopped.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-29",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-29"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T02:39:51.879Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
