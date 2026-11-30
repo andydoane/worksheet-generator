@@ -1,0 +1,1163 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-057-jonathan-helps-david-escape",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 57
+  },
+  "lessonDetails": {
+    "title": "Jonathan Helps David Escape",
+    "scripturePassages": [
+      "1 Samuel 19",
+      "1 Samuel 20",
+      "Proverbs 17:17",
+      "John 15:13"
+    ],
+    "scriptureDisplay": "1 Samuel 19–20",
+    "bigIdeas": [
+      {
+        "text": "A true friend loves in good times and bad.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Proverbs 17:17",
+      "translation": "BSB",
+      "text": "A friend loves at all times, and a brother is born for adversity.",
+      "isExcerpt": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "requiresTextReview": false,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Proverbs 17:17",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 12
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "Jonathan shooting arrows to warn his friend David"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "Why did Jonathan warn David to hide?",
+        "correctAnswer": "Saul wanted to kill David",
+        "choices": [
+          {
+            "text": "Saul wanted to kill David",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The Philistines were after him",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Goliath was coming",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "What did Michal place in David's bed to fool Saul's men?",
+        "correctAnswer": "A statue with goat hair",
+        "choices": [
+          {
+            "text": "A statue with goat hair",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His armor and sword",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A pile of folded robes",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "Why did David skip the New Moon feast?",
+        "correctAnswer": "To see whether Saul still wanted him dead",
+        "choices": [
+          {
+            "text": "To see whether Saul still wanted him dead",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To visit his family in Bethlehem",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To lead soldiers into battle",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "How did Saul react when Jonathan spoke up for David at the feast?",
+        "correctAnswer": "He threw a spear at Jonathan",
+        "choices": [
+          {
+            "text": "He threw a spear at Jonathan",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He apologized to Jonathan",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He prayed to the Lord",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What did the far-arrow signal tell David?",
+        "correctAnswer": "He must flee because it was not safe",
+        "choices": [
+          {
+            "text": "He must flee because it was not safe",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He could safely return to Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He should join Jonathan at the feast",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "What did Jonathan and David do before David left?",
+        "correctAnswer": "They cried together",
+        "choices": [
+          {
+            "text": "They cried together",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "They went back to eat with Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "They made a plan to attack Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-02",
+      "statement": "Saul promised Jonathan that he would not kill David.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "verse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "SERVANT",
+        "ROCK",
+        "BOW",
+        "HAIR",
+        "HARP"
+      ],
+      "unrelated": [
+        "olives",
+        "Elizabeth",
+        "cucumbers",
+        "sailors",
+        "balcony"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "ARROW",
+        "FRIEND"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "SAUL",
+        "DAVID",
+        "JONATHAN",
+        "MICHAL",
+        "ARROW"
+      ],
+      "incorrect": [
+        "lavender",
+        "peacocks",
+        "rule",
+        "rudders",
+        "herbs"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I was David's wife. I helped him escape through a window and put a statue in his bed to fool Saul's men.",
+      "answer": "Michal"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "Saul",
+        "right": "Angry king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "Jonathan",
+        "right": "Loyal friend"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "David",
+        "right": "Ran away"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Michal",
+        "right": "David's wife"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "Arrows",
+        "right": "Secret signal"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-06",
+        "left": "Statue",
+        "right": "Hidden in bed"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "markedVerse": "A [friend] [loves] at all [times], and a [brother] is [born] for [adversity].",
+      "sourceVerse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "markedVerse": "A [friend] [loves] at all [times], and a [brother] is [born] for [adversity].",
+      "sourceVerse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "Saul ordered Jonathan to arrest David. Jonathan warned David that Saul was trying to hug him, so David escaped and hid. Later Saul hurled a sandal at David while he played music, but David escaped. Michal put a sheep in David's bed to fool Saul's men. David then went to the New Moon feast. At the feast, Saul threw his boomerang at Jonathan. Finally, Jonathan shot a slingshot far beyond to the servant boy to warn David to flee.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "arrest David",
+          "correction": "kill David"
+        },
+        {
+          "incorrect": "hug him",
+          "correction": "kill him"
+        },
+        {
+          "incorrect": "sandal",
+          "correction": "spear"
+        },
+        {
+          "incorrect": "sheep",
+          "correction": "statue with goat hair"
+        },
+        {
+          "incorrect": "went to the New Moon feast",
+          "correction": "stayed away from the New Moon feast"
+        },
+        {
+          "incorrect": "boomerang",
+          "correction": "spear"
+        },
+        {
+          "incorrect": "slingshot",
+          "correction": "arrows"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "SAUL",
+        "DAVID",
+        "ARROW",
+        "SPEAR",
+        "STATUE",
+        "MICHAL"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-14",
+      "statement": "Jonathan shot near his servant to warn David to run away.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "A true friend loves in good times and bad."
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "verse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "A true friend loves in good times and bad."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "Jonathan helped his best friend David escape from King Saul."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "David and [Jonathan] were best friends. King [Saul] told his son to kill David. Jonathan loved David and warned him to [hide]. Saul promised not to kill him, but later threw a [spear] while David played his harp. David [escaped], and his wife [Michal] helped him through a [window]. She put a [statue] in his bed to fool Saul's men. David stayed away from the New Moon [feast] to learn if he was safe. At the feast, Saul threw a spear at his own [son]. Jonathan knew David must leave. He shot [arrows] far beyond a servant boy as a secret signal. Then the two [friends] cried and said goodbye."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "Saul ordered Jonathan to kill David, but Jonathan warned David and pleaded with Saul."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "Saul promised Jonathan that he would not kill David."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "Saul threw a spear at David while David played his harp, but David escaped."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "Michal helped David escape through a window and hid a statue in his bed."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "David stayed away from the New Moon feast to find out if Saul still wanted to harm him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "Saul angrily threw a spear at Jonathan for defending David."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "Jonathan sent the far-arrow signal, and he and David said a tearful goodbye."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "Jonathan warned David that Saul wanted to kill him.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "Saul threw a spear at David while David played music, but David escaped.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-05",
+        "statement": "Michal put a statue and goat hair in David's bed.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-07",
+        "statement": "Saul threw a spear at Jonathan when Jonathan defended David.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-09",
+        "statement": "Jonathan obeyed Saul and tried to kill David.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-11",
+        "statement": "Michal told Saul's men where David was hiding.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-13",
+        "statement": "Jonathan ended his friendship with David after Saul became angry.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Jonathan warned David that King Saul wanted to kill him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul broke his promise and threw a spear at David."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Michal helped David escape through a window."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David stayed away from the New Moon feast."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul grew angry and threw a spear at Jonathan."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Jonathan shot arrows to warn David before they said goodbye."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "JONATHAN",
+        "MICHAL",
+        "FRIEND",
+        "FEAST",
+        "PROMISE",
+        "ESCAPE",
+        "FIELD",
+        "GOAT",
+        "JEALOUS",
+        "SECRET",
+        "KINGDOM",
+        "GOODBYE"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "verse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JONATHAN",
+        "clue": "Saul's son who stayed loyal to David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "MICHAL",
+        "clue": "David's wife who helped him escape"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "The man Saul repeatedly tried to kill"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "The jealous king who broke his promise"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ARROW",
+        "clue": "What Jonathan shot as a secret signal"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SPEAR",
+        "clue": "Weapon Saul threw at David and Jonathan"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "STATUE",
+        "clue": "Object Michal hid in David's bed"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "WINDOW",
+        "clue": "Opening through which David escaped"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "New Moon",
+        "clue": "The feast that David did not go to"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "FRIEND",
+        "clue": "Jonathan was a loyal one to David"
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "verse": "A friend loves at all times, and a brother is born for adversity."
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Proverbs 17:17",
+      "verse": "A friend loves at all times, and a brother is born for adversity."
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "SAUL",
+      "JONATHAN",
+      "DAVID",
+      "MICHAL",
+      "FRIEND",
+      "PROMISE",
+      "SPEAR",
+      "HARP",
+      "WINDOW",
+      "STATUE",
+      "GOAT",
+      "BED",
+      "FEAST",
+      "ARROW",
+      "BOW",
+      "FIELD",
+      "SERVANT",
+      "ROCK",
+      "ESCAPE",
+      "JEALOUS",
+      "SAFE",
+      "GOODBYE",
+      "KINGDOM",
+      "SON"
+    ],
+    "unrelated": [
+      "PHARAOH",
+      "MANGER",
+      "CAMEL",
+      "FISH",
+      "LADDER",
+      "NOAH",
+      "POT",
+      "RAVEN",
+      "HORSE",
+      "NET"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "JONATHAN",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "MICHAL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "FRIEND",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "PROMISE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "SPEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "HARP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "WINDOW",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "STATUE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "GOAT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "BED",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "FEAST",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "ARROW",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "BOW",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "FIELD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "SERVANT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "ROCK",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-19",
+        "term": "ESCAPE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-20",
+        "term": "JEALOUS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-21",
+        "term": "SAFE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-22",
+        "term": "GOODBYE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-23",
+        "term": "KINGDOM",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-24",
+        "term": "SON",
+        "scope": "story"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "Jonathan warned David that Saul wanted to kill him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Saul promised Jonathan that he would not kill David.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "Saul threw a spear at David while David played music, but David escaped.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "Michal helped David escape through a window.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "Michal put a statue and goat hair in David's bed.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "David skipped the New Moon feast to see how Saul would react.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "Saul threw a spear at Jonathan when Jonathan defended David.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "Jonathan shot an arrow far beyond the boy to warn David to leave.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Jonathan obeyed Saul and tried to kill David.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "Saul kept his promise and stopped trying to harm David.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "Michal told Saul's men where David was hiding.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "David sat beside Saul at the New Moon feast.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "Jonathan ended his friendship with David after Saul became angry.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "Jonathan shot near his servant to warn David to run away.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "Saul",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the king who wanted David dead, and I threw a spear at my own son when he defended David."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Jonathan",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was Saul's son and David's loyal friend. I warned David using arrows when it was unsafe to return."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "David",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I escaped from Saul, hid during the New Moon feast, and wept when I had to say goodbye to Jonathan."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Michal",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was David's wife. I helped him escape through a window and put a statue in his bed to fool Saul's men."
+        }
+      ],
+      "scope": "story"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-05",
+      "name": "Jesus",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I said that the greatest love is shown by someone who gives his life for his friends."
+        }
+      ],
+      "scope": "application"
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Jonathan warning David that Saul planned to kill him"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "Saul speaking with Jonathan and promising to spare David"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "David dodging a spear while playing his harp"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "Michal helping David climb through a window"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "a statue with goat hair lying in David's bed"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "Saul angrily confronting Jonathan at the New Moon feast"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "Jonathan shooting arrows beyond the servant boy in a field"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-08",
+      "prompt": "David and Jonathan saying a tearful goodbye"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "Saul",
+      "right": "Angry king"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "Jonathan",
+      "right": "Loyal friend"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "David",
+      "right": "Hiding from Saul"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Michal",
+      "right": "David's wife"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "Arrows",
+      "right": "Secret signal"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "Statue",
+      "right": "Hidden in bed"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "A true friend loves in good times and bad.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "Jonathan helped David even when Saul grew angry.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "Jonathan sent David a warning with arrows.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "A true friend helps in hard times.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "Jesus gave his life for his friends.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-29",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-29"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T02:54:45.686Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
