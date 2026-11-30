@@ -1,0 +1,1215 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-055-david-and-goliath",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 55
+  },
+  "lessonDetails": {
+    "title": "David and Goliath",
+    "scripturePassages": [
+      "1 Samuel 17",
+      "John 10:11",
+      "Psalm 118:6"
+    ],
+    "scriptureDisplay": "1 Samuel 17",
+    "bigIdeas": [
+      {
+        "origin": "source",
+        "teacherReviewRequired": true,
+        "text": "The God of Israel is real and he saves his people."
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Psalm 118:6",
+      "translation": "BSB",
+      "text": "The LORD is on my side; I will not be afraid. What can man do to me?",
+      "isExcerpt": false,
+      "origin": "adapted",
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Psalm 118:6",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 16
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "David holding his sling and facing the giant Goliath"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "Who was Goliath?",
+        "correctAnswer": "A giant champion of the Philistines",
+        "choices": [
+          {
+            "text": "A giant champion of the Philistines",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A soldier fighting for Israel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A shepherd who worked for Jesse",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "Why did Jesse send David to the battlefield?",
+        "correctAnswer": "To bring food and check on his brothers",
+        "choices": [
+          {
+            "text": "To bring food and check on his brothers",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To give Saul a message from Samuel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To carry armor to the soldiers",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "Why did David believe he could defeat Goliath?",
+        "correctAnswer": "God had helped him face lions and bears",
+        "choices": [
+          {
+            "text": "God had helped him face lions and bears",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His brothers promised to fight for him",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul had given him the strongest armor",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "Why didn't David wear Saul's armor?",
+        "correctAnswer": "He was not used to wearing it",
+        "choices": [
+          {
+            "text": "He was not used to wearing it",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "It belonged to a Philistine soldier",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He was too embarrassed",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What did David tell Goliath before the fight?",
+        "correctAnswer": "The Lord would give him victory",
+        "choices": [
+          {
+            "text": "The Lord would give him victory",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His sling was stronger than any sword",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The Philistine gods had helped Israel",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "What happened when David struck Goliath with a stone?",
+        "correctAnswer": "Goliath fell and the Philistines ran away",
+        "choices": [
+          {
+            "text": "Goliath fell and the Philistines ran away",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Goliath wasn't hurt at all",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The Israelites ran away",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-07",
+      "statement": "David said the Lord would give him victory over Goliath.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "verse": "The LORD is on my side; I will not be afraid. What can man do to me?"
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "GIANT",
+        "SHEEP",
+        "SLING",
+        "STONE",
+        "ARMOR"
+      ],
+      "unrelated": [
+        "BASKET",
+        "LAMP",
+        "CAMEL",
+        "SCROLL",
+        "GRAPES"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "SLING",
+        "GOLIATH"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "DAVID",
+        "GOLIATH",
+        "ISRAEL",
+        "SHEPHERD",
+        "BROTHERS"
+      ],
+      "incorrect": [
+        "LADDER",
+        "OLIVE",
+        "DONKEY",
+        "WELL",
+        "CANDLE"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I cared for my father's sheep, trusted God after facing lions and bears, and used a sling to defeat Goliath.",
+      "answer": "David"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "David",
+        "right": "Used a sling"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "Goliath",
+        "right": "Philistine giant"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "Jesse",
+        "right": "David's father"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Saul",
+        "right": "Offered armor"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "Israel's army",
+        "right": "Feared Goliath"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-06",
+        "left": "Philistines",
+        "right": "Ran away"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "sourceVerse": "The LORD is on my side; I will not be afraid. What can man do to me?",
+      "markedVerse": "The [LORD] is on my [side]; I will [not] be [afraid]. What can [man] do to [me]?"
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "sourceVerse": "The LORD is on my side; I will not be afraid. What can man do to me?",
+      "markedVerse": "The [LORD] is on my [side]; I will [not] be [afraid]. What can [man] do to [me]?"
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "Israel's army was eager to fight the giant Goliath. Jesse sent David to bring treasure to King Saul. David heard Goliath and decided to hide with the soldiers. He told Saul that God had helped him defeat lions and bears. David wore Saul's armor into battle. Goliath made fun of David and sang a song of praise to the Lord. David struck Goliath with a spear in the foot. After Goliath fell, the Philistines bravely fought the Israelites.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "eager to fight",
+          "correction": "terrified of Goliath"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "treasure to King Saul",
+          "correction": "food to his brothers"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "decided to hide with the soldiers",
+          "correction": "offered to fight Goliath"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "wore Saul's armor",
+          "correction": "took off Saul's armor"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "sang a song of praise to the Lord",
+          "correction": "cursed David by his gods"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "with a spear in the foot",
+          "correction": "with a sling stone in the forehead"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "bravely fought the Israelites",
+          "correction": "ran away after Goliath fell"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "SAUL",
+        "ARMOR",
+        "VALLEY",
+        "LIONS",
+        "GOLIATH"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-14",
+      "statement": "After Goliath fell, the Philistines chased Israel's army.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "phrase": "The Lord gave David victory over Goliath."
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "verse": "The LORD is on my side; I will not be afraid. What can man do to me?"
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "The God of Israel is real and he saves his people."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "David trusted the living God, who gave him victory over the mighty Goliath."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "The [Philistines] and Israelites stood on opposite hills. The giant Philistine champion, [Goliath], challenged someone from Israel to fight him. The soldiers were [afraid]. [Jesse] sent David with food for his brothers. David heard the challenge and went to King [Saul]. He said the [Lord] had helped him protect sheep from lions and bears. David chose to not wear Saul's [armor] because he was not used to it. Instead, he chose smooth [stones] and carried his [sling] into the battle. Goliath mocked him, but David trusted [God]. A stone struck Goliath's [forehead], and he fell down dead. The Philistines ran [away]. "
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "The giant Goliath challenged Israel to send a soldier to fight him, but the Israelites were afraid."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "Jesse sent David to the battlefield with food to check on his brothers."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "David heard Goliath's challenge and spoke up for the living God."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "David told King Saul how God had helped him defend his sheep from lions and bears."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "David took off Saul's armor and chose his familiar sling and smooth stones."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "David said the Lord would give him victory and struck Goliath with a stone from his sling."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "Goliath fell, the Philistines fled, and the Israelites chased them."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "Goliath challenged Israel to send a man to fight him.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "Jesse sent David with food to check on his brothers.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-05",
+        "statement": "David took off Saul's armor because he was not used to it.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-06",
+        "statement": "David carried a sling and stones to face Goliath.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-09",
+        "statement": "Goliath fought for Israel against the Philistines.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-11",
+        "statement": "Saul told David to wear Goliath's armor.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-13",
+        "statement": "Goliath praised the Lord when David came to fight him.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Goliath stood between the two armies and dared an Israelite to fight him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Jesse sent David to bring food to his brothers at the battlefield."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David told Saul how God had protected him from lions and bears."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David took off Saul's armor and picked up his sling and stones."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David struck Goliath on the forehead with a stone from his sling."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "The Philistines ran away as the Israelites chased them."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "GOLIATH",
+        "PHILISTINES",
+        "ISRAEL",
+        "SAUL",
+        "JESSE",
+        "BROTHERS",
+        "SHEPHERD",
+        "LION",
+        "BEAR",
+        "SLING",
+        "STONES"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "verse": "The LORD is on my side; I will not be afraid. What can man do to me?"
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "Young shepherd who fought Goliath"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "GOLIATH",
+        "clue": "Giant warrior who challenged Israel"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "King who offered David his armor"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JESSE",
+        "clue": "David's father"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ARMOR",
+        "clue": "Protective battle clothing David took off"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SLING",
+        "clue": "Weapon David used to throw a stone"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "STONE",
+        "clue": "What struck Goliath on the forehead"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "LION",
+        "clue": "Wild animal David fought to protect sheep"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SHEPHERD",
+        "clue": "This was David's job"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ISRAEL",
+        "clue": "Nation whose army was afraid of Goliath"
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "verse": "The LORD is on my side; I will not be afraid. What can man do to me?"
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 118:6",
+      "verse": "The LORD is on my side; I will not be afraid. What can man do to me?"
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "DAVID",
+      "GOLIATH",
+      "SAUL",
+      "JESSE",
+      "ISRAEL",
+      "PHILISTINES",
+      "SHEPHERD",
+      "SHEEP",
+      "LION",
+      "BEAR",
+      "SLING",
+      "STONE",
+      "STONES",
+      "ARMOR",
+      "GIANT",
+      "VALLEY",
+      "BROTHERS",
+      "SWORD",
+      "SPEAR",
+      "LORD",
+      "VICTORY",
+      "GOD",
+      "COURAGE",
+      "BATTLE",
+      "FOREHEAD",
+      "JESUS"
+    ],
+    "unrelated": [
+      "BASKET",
+      "LAMP",
+      "CAMEL",
+      "SCROLL",
+      "GRAPES",
+      "LADDER",
+      "OLIVE",
+      "DONKEY",
+      "WELL",
+      "CANDLE",
+      "HARVEST",
+      "BOAT",
+      "NET",
+      "FISH",
+      "WAGON"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "GOLIATH",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "JESSE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "ISRAEL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "PHILISTINES",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "SHEPHERD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "SHEEP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "LION",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "BEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "SLING",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "STONE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "STONES",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "ARMOR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "GIANT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "VALLEY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "BROTHERS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "SWORD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-19",
+        "term": "SPEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-20",
+        "term": "LORD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-21",
+        "term": "VICTORY",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-22",
+        "term": "GOD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-23",
+        "term": "COURAGE",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-24",
+        "term": "BATTLE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-25",
+        "term": "FOREHEAD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-26",
+        "term": "JESUS",
+        "scope": "lesson"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "Goliath challenged Israel to send a man to fight him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Israel's soldiers were afraid of Goliath.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "Jesse sent David with food to check on his brothers.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "David had defended his sheep from lions and bears.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "David took off Saul's armor because he was not used to it.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "David carried a sling and stones to face Goliath.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "David said the Lord would give him victory over Goliath.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "After Goliath fell, the Philistines fled from Israel.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Goliath fought for Israel against the Philistines.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "David went to the battlefield to join the Philistine army.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "Saul told David to wear Goliath's armor.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "David kept Saul's armor and carried a sword into the fight.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "Goliath praised the Lord when David came to fight him.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "After Goliath fell, the Philistines chased Israel's army.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was a shepherd who trusted God, refused Saul's armor, and defeated the giant Goliath with a sling."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Goliath",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the Philistine giant who challenged the Israelites and mocked the young shepherd David."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "Saul",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was Israel's king, and I offered David armor when he volunteered to fight Goliath."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Jesse",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I sent my son David with food to check on his older brothers at the battlefield."
+        }
+      ]
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Goliath standing between two armies on hills"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "frightened Israelite soldiers hiding from Goliath"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "Jesse sending David with food for his brothers"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "David telling King Saul about the lion and bear"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "David taking off Saul's armor"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "David choosing smooth stones from a stream"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "David facing Goliath with his sling"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-08",
+      "prompt": "Goliath falling after being struck by a stone"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-09",
+      "prompt": "the Philistine soldiers running away"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-10",
+      "prompt": "Jesus the Good Shepherd protecting his sheep"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "David",
+      "right": "Used a sling"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "Goliath",
+      "right": "Philistine giant"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "Jesse",
+      "right": "David's father"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Saul",
+      "right": "Offered armor"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "Israel's army",
+      "right": "Feared Goliath"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "Philistines",
+      "right": "Ran away"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-07",
+      "left": "Lions and bears",
+      "right": "Threatened sheep"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-08",
+      "left": "Five stones",
+      "right": "In a pouch"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "id": "phrase-01",
+      "text": "The God of Israel is real and he saves his people."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-02",
+      "text": "The Lord gave David victory over Goliath."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-03",
+      "text": "David trusted God more than his own strength."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-04",
+      "text": "God saved his people through a shepherd boy."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-05",
+      "text": "Jesus is the Good Shepherd who gave his life for us."
+    },
+    {
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "id": "phrase-06",
+      "text": "The Lord is on my side; I will not fear."
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-30",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-30"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T02:14:24.633Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
