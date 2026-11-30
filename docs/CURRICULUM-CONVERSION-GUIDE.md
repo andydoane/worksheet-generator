@@ -50,6 +50,40 @@ These defaults apply to newly prepared worksheet material, **not** the truth of 
 - **Keep normal content pools lean.** Approximately 7–8 TRUE facts, 6–7 FALSE facts, and six varied Multiple Choice questions are preparation targets, not requirements to pad weak material. If a source supports fewer worthwhile questions, explain the deviation in the handoff report.
 - **Give usable downloads.** Deliver a standalone unapproved lesson JSON, and optionally a ZIP containing the JSON and concise conversion handoff as a fallback for download failures. Verify that the JSON parses and the ZIP opens before linking them. A fresh file copy can remedy an expired download link; never imply a refreshed filename constitutes a new content review or an official validation run.
 
+### Approved-lesson editorial style — reduce teacher edits
+
+**Evidence, not a new technical contract:** A November 2026 review of a supplied snapshot of **53 approved OT lesson JSON files (OT01–OT53)**, including **31 lessons with an available original conversion draft for comparison**, identified the following teacher preferences. These are **quality-oriented starting points**, never quotas or proof of generator compatibility. The current JSON Schema, §4 activity rules, real puzzle engines, all four preset preflights, source lesson, and the teacher's decisions always take precedence. Approved files may be helpful *editorial examples* but do not transfer their approval, BSB verification, rights status, or source claims to another lesson.
+
+| Prepared content | Most frequent approved quantity | In the 53-lesson snapshot |
+| --- | ---: | ---: |
+| Canonical TRUE/FALSE facts | 14 | 47/53 |
+| Multiple Choice questions | 6 | 46/53 |
+| Medium Word Search words | 6 | 53/53 |
+| Large Word Search words | 12 | 49/53 |
+| Finish the Story blanks | 12 | 47/53 |
+| Crossword entries | 10 | 35/53 |
+| Matching pairs | 6 | 43/53 |
+| Story Order events | 7 | 39/53 |
+| Large Draw the Story captions | 6 | 48/53 |
+| Odd Words unrelated / Checkboxes incorrect choices | 5 per activity | 49/53 each |
+
+**Prefer complete, useful puzzle pools rather than oversized question pools.** For a sufficiently rich lesson, start with **12 Large Word Search words** (maximum 12; 2–12 letters excluding spaces), **6 Medium Word Search words** (maximum 6; 2–9 letters excluding spaces), **10 good Crossword entries** (maximum 10), **6 unequivocal matching pairs** (maximum 6), **7 Story Order events** (allowed 5–8), **6 Large Draw the Story captions** (allowed 4–6), and **12 coherent Finish the Story blanks** (allowed 6–12). Use fewer whenever print-fit, interlocking, repetition, lesson scope, or quality warrants it. Do not invent a successful crossword placement or preset pass. Keep approximately **8 TRUE / 6 FALSE canonical facts and 6 worthwhile Multiple Choice questions**, rather than filling those pools with low-value extras.
+
+**Highest-impact editorial refinements from the 31 paired comparisons:**
+
+- **Multiple Choice: strengthen distractors first.** All 31 paired lessons had some Multiple Choice edits, but **160 of 202 original question wordings were retained**; among those 160 retained questions, **103 had answer-choice changes**. Ask about main people, events, cause/effect, and the Important Idea. Use two believable, *distinct*, child-friendly wrong answers from the lesson's world or a comparable Bible context—not generic nonsense, trivial numbers, or answers that might also be correct. Preserve exactly three choices and one clearly correct answer.
+- **Match Words: use compact labels.** All 31 paired lessons had matching edits. The average approved *right-side* label was **8.8 characters**, versus **14.9** originally. Prefer short, direct labels—often **one to three words**—rather than miniature explanatory sentences. Each left/right label must still be unique, unequivocal, comma-free, and within **22 characters**. Six good pairs are preferable when available; fewer strong pairs beat padded ones.
+- **Circle the Mistakes: make each error easy to locate and correct.** The paragraphs were edited in **30/31** pairs. Write a short, coherent retelling with usually **six or seven distinct, deliberately incorrect** details and a specific factual correction for each. Use concrete wrong people, actions, objects, or locations that children can recognize as wrong; avoid ambiguity, subtle technicalities, unsupported claims, or mistakes that depend on interpretation.
+- **Canonical FALSE facts: independently verify meaning.** In the paired comparison, TRUE fact wording was rarely revised, while FALSE fact wording was more frequently changed. A FALSE sentence must unambiguously contradict the source; make it clear and comprehensible without giving away the answer through absurdity. Then check that its exact statement and truth flag are shared by every linked prepared activity and that Sort, Small True/False, and Maze use **different IDs**.
+- **Who Am I?: use two or three identifying details.** Clues changed in **25/31** pairs, increasing from about **79 to 99 characters on average**. Generally aim for a first-person clue of around **90–115 characters**, within the hard **120-character** ceiling, naming distinctive actions/relationships rather than giving a generic clue. The answer must agree with the characters pool.
+- **Finish the Story: favor smooth narrative over a fact list.** Paragraphs were edited in **27/31** pairs. Write a readable miniature version of the story with chronological transitions and usually **12 meaningful, well-spaced single-word blanks**; students should understand the surrounding narrative without already knowing every blank. Respect the 1,100-character maximum.
+- **Unscramble Words: choose central, concrete answers.** Answers changed in **21/31** pairs. Recognizable people and story objects (for example, RUTH / NAOMI, SAMUEL / ELI, or DAGON / COWS) often work better than generic or abstract terms. Prepare exactly **two** legal, scrambleable answers; avoid words already claimed by the earlier Medium Word Search in Preset 1.
+- **Odd Words / Checkboxes: prepare five good decoys per activity when possible.** The unrelated/incorrect selections changed in **27/31** pairs for each activity; random suggestion use may account for some edits. Favor familiar, single-word, Bible-plausible people, places, and things *not relevant to this particular lesson*. Double-check for accidental lesson relevance, duplicates, and decoys reused between the two activities. The repository's decoy pool provides candidates, **not guaranteed wrong answers**.
+
+**Preserve what already works.** The Large Draw the Story captions were unchanged in **31/31** pairs and Story Order selections in **27/31**. Keep chronological, clearly drawable scenes unless a real defect is found. Most edits to memory-verse activities reflect the teacher changing source wording to the **verified BSB**; do not count these as editorial failures or pretend an unreviewed draft has completed Scripture verification.
+
+**Handoff:** Report actual fact and question counts, both word-search sizes, any intentionally smaller pool, and which checks were truly run. Import remains unapproved until the teacher reviews, selects/verifies BSB, confirms rights, and completes Review Studio preflight.
+
 **Illustrative compact shape only (not 27/27 ready, and placeholder text is not Scripture):**
 
 ```json
