@@ -1,0 +1,1259 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-059-gods-promise-to-david",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 59
+  },
+  "lessonDetails": {
+    "title": "God's Promise to David",
+    "scripturePassages": [
+      "1 Samuel 31",
+      "2 Samuel 5–7",
+      "Luke 1:32–33",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "1 Samuel 31; 2 Samuel 5–7",
+    "bigIdeas": [
+      {
+        "text": "Jesus will rule on the throne of David FOREVER.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Luke 1:32",
+      "translation": "BSB",
+      "text": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Luke 1:32",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 25
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "David dancing beside the ark as it is carried toward Jerusalem",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "After Saul died, who eventually became king over all Israel?",
+        "correctAnswer": "David",
+        "choices": [
+          {
+            "text": "David",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Jonathan",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Samuel",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What sad thing happened as they brought the ark back to Israel?",
+        "correctAnswer": "Uzzah touched the ark and died",
+        "choices": [
+          {
+            "text": "Uzzah touched the ark and died",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The ark fell on the ground",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The Philistines stole the ark back",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "How did the Israelites move the ark on their second journey?",
+        "correctAnswer": "They carried it with poles",
+        "choices": [
+          {
+            "text": "They carried it with poles",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "They put it on another ox cart",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "They pulled it behind horses",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What troubled David when he lived in his palace?",
+        "correctAnswer": "The ark was still in a tent",
+        "choices": [
+          {
+            "text": "The ark was still in a tent",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His palace was too small",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The ark was missing",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "God sent Nathan to deliver what promise to David?",
+        "correctAnswer": "His royal house would last forever",
+        "choices": [
+          {
+            "text": "His royal house would last forever",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "David would never die",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "David would be the greatest king ever",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "Who was the promised forever king born into David's family?",
+        "correctAnswer": "Jesus",
+        "choices": [
+          {
+            "text": "Jesus",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Solomon",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Rehoboam",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-07",
+      "statement": "David told the prophet Nathan that he wanted to build a house for the ark.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Luke 1:32",
+      "verse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "KING",
+        "CROWN",
+        "DANCE",
+        "PARADE",
+        "PROMISE"
+      ],
+      "unrelated": [
+        "teacher",
+        "chariots",
+        "lamps",
+        "storks",
+        "squares"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "UZZAH",
+        "NATHAN"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "ARK",
+        "DAVID",
+        "NATHAN",
+        "UZZAH",
+        "THRONE"
+      ],
+      "incorrect": [
+        "camel",
+        "wife",
+        "twins",
+        "diamond",
+        "armies"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I was a prophet. God sent me to tell David that his family would rule over God's people forever.",
+      "answer": "Nathan",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "Saul",
+        "right": "Died",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "David",
+        "right": "New King",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Uzzah",
+        "right": "Touched ark",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Oxen",
+        "right": "Pulled ark",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Nathan",
+        "right": "Prophet",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Jesus",
+        "right": "King forever",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Luke 1:32",
+      "sourceVerse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "markedVerse": "He will be [great] and will be called the [Son] of the Most [High]. The Lord [God] will give Him the [throne] of His father [David],",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Luke 1:32",
+      "sourceVerse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "markedVerse": "He will be [great] and will be called the [Son] of the Most [High]. The Lord [God] will give Him the [throne] of His father [David],",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "After Saul died, Samuel became king of Israel. David led a parade to bring the ark toward Jerusalem. When the oxen stumbled, Uzzah touched the ark and lived forever. When they brought the ark back a second time, David cried. Later, David was troubled because he lived in a tent while the ark stood in a palace. He told Nathan he wanted to build a barn for the ark. God promised David that his royal house would end when David died.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Samuel became king",
+          "correction": "David became king",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "lived forever",
+          "correction": "died",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "David cried",
+          "correction": "David celebrated",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "he lived in a tent",
+          "correction": "David lived in a palace",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "ark stood in a palace",
+          "correction": "ark remained in a tent",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "barn",
+          "correction": "house",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "would end when David died",
+          "correction": "would last forever",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "DAVID",
+        "ARK",
+        "UZZAH",
+        "POLES",
+        "NATHAN",
+        "JESUS"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-14",
+      "statement": "God didn't keep his promise to David.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Jesus will rule on the throne of David FOREVER.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Luke 1:32",
+      "verse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "Jesus will rule on the throne of David FOREVER.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God promised David a lasting kingdom, fulfilled by Jesus the King.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "The Philistines fought Israel, and King [Saul] died with three of his sons, including [Jonathan]. A little while later, all of Israel anointed [David] as their king. David wanted to bring the [ark] back to Jerusalem. During the first trip, the ark rode on a [cart]. When the oxen stumbled, [Uzzah] touched it and died. Later, the people carried the ark using [poles]. David danced as they brought back the ark. Later, David was troubled  because he lived in a beautiful [palace], but the ark stayed in a tent. He told the prophet [Nathan] that he wanted to build a house for the ark. God promised David a royal [kingdom] that would last [forever]. The promised King was [Jesus], who rose from the dead and will rule forever as king over God's people",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Saul and three of his sons died in a battle with the Philistines.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "After a period of divided rule, the people anointed David king over all Israel.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "David tried to bring the ark to Jerusalem on a cart pulled by oxen.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Uzzah touched the ark when the oxen nearly fell, and he died.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Later, the people carried the ark with poles as David danced and celebrated.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "David told Nathan that he lived in a palace while the ark stayed in a tent.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Through Nathan, God promised that David's royal house would last forever.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "Saul and three of his sons died in battle with the Philistines.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "David wanted to bring the Ark of the Covenant to Jerusalem.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "Later, people carried the ark with poles as David celebrated.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-08",
+        "statement": "God promised David a royal house and a kingdom that would last forever.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "The Ark of the Covenant was carried back by horses.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "God promised David that his family would never have another king.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Saul and three of his sons died in battle against the Philistines.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The people gathered around David and anointed him king of Israel.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The oxen nearly stumbled as Uzzah reached out and touched the ark.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "David danced as the people carried the ark to Jerusalem on poles.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "David spoke to Nathan about the ark staying in a tent.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Nathan told David that God promised his royal house would last forever.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "SAUL",
+        "JONATHAN",
+        "ISRAEL",
+        "JERUSALEM",
+        "OXEN",
+        "KINGDOM",
+        "PALACE",
+        "THRONE",
+        "UZZAH",
+        "TABERNACLE",
+        "PHILISTINES",
+        "DAVID"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Luke 1:32",
+      "verse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "DAVID",
+        "clue": "The man who became king after Saul",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SAUL",
+        "clue": "Israel's first king who died in battle",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ARK",
+        "clue": "Special gold-covered chest brought to Jerusalem",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "UZZAH",
+        "clue": "Man who touched the ark during the first journey",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "POLES",
+        "clue": "Objects used to carry the ark on its second trip",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "NATHAN",
+        "clue": "Prophet who brought God's promise to David",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HOUSE",
+        "clue": "David wanted to build this for the ark",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "King who will reign forever",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PALACE",
+        "clue": "Beautiful home where King David lived",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "OXEN",
+        "clue": "Animals pulling the cart carrying the ark",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Luke 1:32",
+      "verse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Luke 1:32",
+      "verse": "He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "SAUL",
+      "DAVID",
+      "JONATHAN",
+      "PHILISTINES",
+      "ISRAEL",
+      "KING",
+      "OIL",
+      "ARK",
+      "JERUSALEM",
+      "UZZAH",
+      "OXEN",
+      "CART",
+      "POLES",
+      "NATHAN",
+      "PALACE",
+      "HOUSE",
+      "TABERNACLE",
+      "TEMPLE",
+      "TENT",
+      "PROMISE",
+      "FOREVER",
+      "THRONE",
+      "SON",
+      "JESUS",
+      "SOLOMON",
+      "PEACE",
+      "KINGDOM",
+      "PROPHET",
+      "DANCE",
+      "PARADE",
+      "CROWN",
+      "MARY"
+    ],
+    "unrelated": [
+      "FISH",
+      "LADDER",
+      "GRAPES",
+      "CAMEL",
+      "NET",
+      "BREAD",
+      "DOVE",
+      "WELL",
+      "BOAT",
+      "LANTERN",
+      "ROOSTER",
+      "FISHERMAN",
+      "SHIELD",
+      "RIVER",
+      "LION"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "SAUL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "DAVID",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "JONATHAN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "PHILISTINES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "ISRAEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "KING",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "OIL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "ARK",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "JERUSALEM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "UZZAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "OXEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "CART",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "POLES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "NATHAN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "PALACE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "HOUSE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "TABERNACLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "TEMPLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "TENT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "PROMISE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "FOREVER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "THRONE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "SON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "JESUS",
+        "scope": "lesson",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "SOLOMON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "PEACE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "KINGDOM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "DANCE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "PARADE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-31",
+        "term": "CROWN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-32",
+        "term": "MARY",
+        "scope": "lesson",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Saul and three of his sons died in battle with the Philistines.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "After a time of divided rule, all Israel anointed David as king.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "David wanted to bring the Ark of the Covenant to Jerusalem.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Uzzah touched the ark when the oxen nearly fell, and he died.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Later, people carried the ark with poles as David celebrated.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "David lived in a palace while the ark remained in a tent.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "David told the prophet Nathan that he wanted to build a house for the ark.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "God promised David a royal house and a kingdom that would last forever.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Jonathan became king after Saul died.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "The Ark of the Covenant was carried back by horses.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "After Uzzah touched the ark, he lived forever.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "God ordered David to build a fancy house for the ark.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "God promised David that his family would never have another king.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "God didn't keep his promise to David.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was anointed as the new king of Israel. God promised that my royal house would last forever.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Saul",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the first king of Israel and died in battle against the Philistines.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Uzzah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I touched the ark when the oxen stumbled during the first journey to Jerusalem.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "Nathan",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the prophet who told David about God's promise that his royal house would last forever.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-05",
+      "name": "Jesus",
+      "scope": "lesson",
+      "clues": [
+        {
+          "text": "I am descended from David and will reign forever on the throne God promised his family.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-06",
+      "name": "Jonathan",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was Saul's son and David's close friend. I died in the battle with the Philistines.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Saul and his sons on a battlefield with Philistine soldiers",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "The people pouring oil on David as he becomes king",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "An ox cart carrying the Ark of the Covenant as the oxen stumble",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Uzzah reaching toward the ark near a cart",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "People carrying the ark on poles while David dances",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "David in his palace looking at the tabernacle tent",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "Nathan telling King David about God's promise",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "Jesus wearing a crown to represent his everlasting kingdom",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "amp-01",
+      "left": "Philistines",
+      "right": "Defeated Saul",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-02",
+      "left": "David",
+      "right": "New king of Israel",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-03",
+      "left": "Uzzah",
+      "right": "Touched the ark",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-04",
+      "left": "Poles",
+      "right": "Carried the ark",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-05",
+      "left": "Nathan",
+      "right": "Brought God's message",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-06",
+      "left": "Jesus",
+      "right": "Rules forever",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Jesus will rule on the throne of David FOREVER.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "God promised that David's royal house would last forever.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "God told David that one of his sons would build a house for his name.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "People carried the ark with poles on the second journey.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "Jesus is the forever King promised to David.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "The Lord God will give Jesus the throne of his father David.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-30",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-30"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T19:54:50.478Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}

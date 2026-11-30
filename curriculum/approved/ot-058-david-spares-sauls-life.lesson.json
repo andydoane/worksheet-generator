@@ -1,0 +1,1242 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-058-david-spares-sauls-life",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 58
+  },
+  "lessonDetails": {
+    "title": "David Spares Saul's Life",
+    "scripturePassages": [
+      "1 Samuel 22:1–2",
+      "1 Samuel 24",
+      "1 Samuel 26",
+      "Colossians 1:21",
+      "Luke 6:27–28"
+    ],
+    "scriptureDisplay": "1 Samuel 22, 24, 26",
+    "bigIdeas": [
+      {
+        "origin": "source",
+        "teacherReviewRequired": true,
+        "text": "We should LOVE our enemies, just like Jesus!"
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Luke 6:27",
+      "translation": "BSB",
+      "text": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,",
+      "isExcerpt": false,
+      "origin": "adapted",
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Luke 6:27",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 19
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "David holding a piece of Saul's robe outside the cave"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "What did David do when he snuck up behind Saul in the cave?",
+        "correctAnswer": "Cut a corner off Saul's robe",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "Cut a corner off Saul's robe",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "Took Saul's sword and shield",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "Attacked Saul",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "Why did David refuse to harm King Saul?",
+        "correctAnswer": "Saul was the Lord's anointed king",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "Saul was the Lord's anointed king",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "He was jealous of Saul",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "Saul was kind to him",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "How did David prove he had been close enough to hurt Saul?",
+        "correctAnswer": "He showed a piece of Saul's robe",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "He showed a piece of Saul's robe",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "He held up Saul's crown",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "He swung Saul's sword",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "What did Abishai want to do while Saul was sleeping?",
+        "correctAnswer": "Kill Saul with a spear",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "Kill Saul with a spear",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "Steal Saul's crown",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "Kidnap King Saul",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What did David carry away from the sleeping camp?",
+        "correctAnswer": "Saul's spear and water jug",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "Saul's spear and water jug",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "Saul's crown and shield",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "Saul's robe and sandals",
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "What did Jesus tell his followers to do for their enemies?",
+        "correctAnswer": "Love them and do good to them",
+        "choices": [
+          {
+            "origin": "suggested",
+            "text": "Love them and do good to them",
+            "isCorrect": true
+          },
+          {
+            "origin": "suggested",
+            "text": "Ignore them",
+            "isCorrect": false
+          },
+          {
+            "origin": "suggested",
+            "text": "Get revenge on them",
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-04",
+      "statement": "David refused to hurt Saul because he was the Lord's anointed king.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "verse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,"
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "HUNT",
+        "FAMILY",
+        "CLOTH",
+        "CAMP",
+        "KING"
+      ],
+      "unrelated": [
+        "priest",
+        "helpers",
+        "flower",
+        "springs",
+        "crows"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "CAVE",
+        "KING"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "DAVID",
+        "SAUL",
+        "ABISHAI",
+        "SPEAR",
+        "WATER JUG"
+      ],
+      "incorrect": [
+        "Herod",
+        "fog",
+        "Bethlehem",
+        "raisin",
+        "bucket"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I hid in a cave and spared King Saul. Later I took his spear and water jug without hurting him.",
+      "answer": "David"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "David",
+        "right": "Spared Saul"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "Saul",
+        "right": "Anointed king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "Cave",
+        "right": "Hiding place"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Robe",
+        "right": "Cut by David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "Abishai",
+        "right": "Wanted to attack"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "sourceVerse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,",
+      "markedVerse": "But to [those] of you who will [listen], I say: [Love] your [enemies], do [good] to those who [hate] you,"
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "sourceVerse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,",
+      "markedVerse": "But to [those] of you who will [listen], I say: [Love] your [enemies], do [good] to those who [hate] you,"
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "David hid in a tree with his men. When Saul entered a cave, David cut off part of Saul's beard to show he could have hurt him. David would not harm Saul because Saul was kind to him. Later, David and Abishai snuck in and found Saul awake in his camp. Abishai urged David to kidnap Saul. David took Saul's shield and helmet, then left without waking him. When David showed him what he had taken, Saul laughed.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "a tree",
+          "correction": "a cave"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Saul's beard",
+          "correction": "Saul's robe"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "kind to him",
+          "correction": "the Lord's anointed king"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "awake",
+          "correction": "asleep"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "kidnap Saul",
+          "correction": "kill Saul"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Saul's shield and helmet",
+          "correction": "Saul's spear and water jug"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "laughed",
+          "correction": "admitted he had sinned"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "SAUL",
+        "CAVE",
+        "SPEAR",
+        "WATER",
+        "ANOINTED"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-14",
+      "statement": "Jesus told people to hate their enemies and seek revenge.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "phrase": "Love your enemies and do good to them."
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "verse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,"
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "We should LOVE our enemies, just like Jesus!"
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "David spared his enemy Saul and showed mercy instead of revenge."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "King [Saul] hunted [David], who hid in a [cave] with his family and other men. Later Saul went inside another cave without knowing David was there. David's men wanted him to [kill] the king, but David cut off a corner of Saul's [robe] instead. He promised not to hurt the Lord's [anointed] king. He showed the cloth to Saul to prove he had spared the king's [life]. Later Saul searched for David again. That night David and [Abishai] entered Saul's [camp], where the Lord had put the soldiers into a deep [sleep]. Abishai wanted to strike down King Saul, but David refused. Instead, David took his [spear] and water jug. Later, he called out to Saul to let the king know he has spared his life for a [second] time."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "David hid in a cave with his family and other men while Saul hunted him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "Later Saul entered another cave where David and his men were hidden."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "David cut off a corner of Saul's robe but refused to kill him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "David showed Saul the piece of cloth to prove he did not want to hurt him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "Saul hunted David again and slept with his soldiers in a desert camp."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "Abishai wanted to kill Saul, but David took the king's spear and water jug instead."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "David called to Saul from far away, and Saul admitted he had sinned and went home."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "David and his family hid in a cave while Saul hunted him.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-02",
+        "statement": "Saul entered a cave without knowing David and his men were there.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "David cut a corner from Saul's robe instead of hurting him.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-06",
+        "statement": "The Lord put Saul and the soldiers in his camp into a deep sleep.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-09",
+        "statement": "David's men urged him to protect Saul when the king entered the cave.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-12",
+        "statement": "David and Abishai snuck into King Saul's camp in the middle of the day.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David and his family hid in a cave with other men."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "King Saul entered a cave while David hid in the shadows."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David quietly cut off a corner of Saul's robe."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David held up a piece of cloth and spoke to Saul outside the cave."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul slept near his spear and water jug while David and Abishai approached."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David showed Saul the spear and water jug from far away."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "SAUL",
+        "CAVE",
+        "ROBE",
+        "SPEAR",
+        "JUG",
+        "ABISHAI",
+        "SLEEP",
+        "KINDNESS",
+        "ENEMIES",
+        "SOLDIERS",
+        "JESUS"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "verse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,"
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "Man who refused to kill his enemy"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "King who kept hunting David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ABISHAI",
+        "clue": "Man who wanted to strike the sleeping king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ROBE",
+        "clue": "Clothing David cut while hiding in a cave"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "CAVE",
+        "clue": "Dark place where David hid from Saul"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SPEAR",
+        "clue": "Weapon David carried away from the sleeping king"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "CAMP",
+        "clue": "David and Abishai snuck into the middle of this"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "WATER",
+        "clue": "What was in the jug David took from the camp"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ENEMY",
+        "clue": "What Saul became to David"
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "verse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,"
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 6:27",
+      "verse": "But to those of you who will listen, I say: Love your enemies, do good to those who hate you,"
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "DAVID",
+      "SAUL",
+      "ABISHAI",
+      "CAVE",
+      "ROBE",
+      "SPEAR",
+      "WATER",
+      "JUG",
+      "CAMP",
+      "SLEEP",
+      "ENEMY",
+      "ENEMIES",
+      "JESUS",
+      "KING",
+      "FAMILY",
+      "CLOTH",
+      "KINDNESS",
+      "LORD",
+      "ANOINTED",
+      "MERCY",
+      "DESERT",
+      "SOLDIERS",
+      "HUNT",
+      "FRIEND",
+      "PEACE",
+      "PROMISE",
+      "PROVE",
+      "SAVE",
+      "LOVE",
+      "PRAY",
+      "GOOD",
+      "LIFE",
+      "SIN",
+      "CROSS"
+    ],
+    "unrelated": [
+      "BARLEY",
+      "DOVE",
+      "LANTERN",
+      "FISH",
+      "DONKEY",
+      "TRUMPET",
+      "CAMEL",
+      "BASKET",
+      "OLIVE",
+      "LADDER",
+      "HARP",
+      "WAGON",
+      "GRAPES",
+      "SCROLL",
+      "SHEEP",
+      "GOAT"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "ABISHAI",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "CAVE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "ROBE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "SPEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "WATER",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "JUG",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "CAMP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "SLEEP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "ENEMY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "ENEMIES",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "JESUS",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "KING",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "FAMILY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "CLOTH",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "KINDNESS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "LORD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-19",
+        "term": "ANOINTED",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-20",
+        "term": "MERCY",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-21",
+        "term": "DESERT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-22",
+        "term": "SOLDIERS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-23",
+        "term": "HUNT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-24",
+        "term": "FRIEND",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-25",
+        "term": "PEACE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-26",
+        "term": "PROMISE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-27",
+        "term": "PROVE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-28",
+        "term": "SAVE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-29",
+        "term": "LOVE",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-30",
+        "term": "PRAY",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-31",
+        "term": "GOOD",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-32",
+        "term": "LIFE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-33",
+        "term": "SIN",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-34",
+        "term": "CROSS",
+        "scope": "lesson"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "David and his family hid in a cave while Saul hunted him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Saul entered a cave without knowing David and his men were there.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "David cut a corner from Saul's robe instead of hurting him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "David refused to hurt Saul because he was the Lord's anointed king.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "David showed Saul the cloth to prove he had spared his life.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "The Lord put Saul and the soldiers in his camp into a deep sleep.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "David took Saul's spear and water jug while the king slept.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "Saul admitted that he had sinned after David spared him again.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "David's men urged him to protect Saul when the king entered the cave.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "David snuck up behind King Saul and cut off a piece of his belt.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "King Saul cut off a corner of David's robe.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "David and Abishai snuck into King Saul's camp in the middle of the day.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "As Saul slept, David stole his crown and shield.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "Jesus told people to hate their enemies and seek revenge.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I hid in a cave and spared the life of the king who wanted to kill me. Later, I took his spear and water jug."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Saul",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was Israel's king, and I hunted David. David spared my life twice when he could have harmed me."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "Abishai",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I went into Saul's camp with David. I asked to strike Saul with a spear, but David refused."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Jesus",
+      "scope": "lesson",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I taught my followers to love their enemies and do good to people who hate them."
+        }
+      ]
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "David hiding in the cave of Adullam with his family"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "David's men urging him to attack Saul inside the cave"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "David cutting a small corner from Saul's robe in the cave"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "David calling to Saul and holding up a piece of the robe"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "Saul sleeping with a spear and jug beside his head"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "Abishai and David standing near Saul's sleeping soldiers"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "David carrying away a spear and water jug at night"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-08",
+      "prompt": "Saul listening to David from a distant hill"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-09",
+      "prompt": "Jesus teaching people to love their enemies"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "David",
+      "right": "Spared Saul"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "Saul",
+      "right": "Anointed king"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "Cave",
+      "right": "Hiding place"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Robe",
+      "right": "Cut by David"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "Abishai",
+      "right": "Wanted to attack"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "Jesus",
+      "right": "Loved his enemies"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "We should LOVE our enemies, just like Jesus!",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "David spared Saul when he had the chance to hurt him.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "Love your enemies and do good to them.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "The Lord put Saul and the soldiers into a deep sleep.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "David honored the Lord's anointed king.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "Jesus showed love to his enemies by dying for sinners.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-30",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-30"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T19:24:06.312Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
