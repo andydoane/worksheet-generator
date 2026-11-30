@@ -23,7 +23,10 @@ import {replaceWithSuggestedDecoys} from './decoySuggestions.ts';
 import {reviewChoiceOrder} from './multipleChoiceEditor.ts';
 import {sharedVerseBlankIssues} from './verseBlankSharing.ts';
 import {MODULE_REPAIR_REGISTRY} from './repairRegistry.ts';
-import {markRequiredTasksReviewed} from './reviewProgress.ts';
+import {
+ clearMultipleChoiceQuestionReview,markMultipleChoiceQuestionReviewed,
+ markRequiredTasksReviewed,multipleChoiceReviewProblems,
+} from './reviewProgress.ts';
 import {cleanReviewExport} from './exportCleanup.ts';
 import {contentFirstLesson} from './contentFirstLesson.ts';
 import {cryptogramLetters} from '../cryptograms.ts';
@@ -143,6 +146,7 @@ export default function ReviewApp(){
  const factValid=(id:string)=>!lesson?false:
   id==='true-false'?factSelectionIssues(lesson,'trueFalse').length===0:
   id==='true-false-maze'?factSelectionIssues(lesson,'trueFalseMaze').length===0:
+  id.startsWith('mc:')?multipleChoiceReviewProblems(lesson,id.slice(3)).length===0:
   true;
  const isReviewed=(id:string)=>reviewed.includes(id)&&factValid(id);
  const requiredTasks=tasks.filter(t=>!t.optional);
@@ -288,10 +292,20 @@ export default function ReviewApp(){
   setReviewed(previous=>previous.filter(id=>id!==active?.id));
   setError('');
  }
- function applyMultipleChoiceBankReview(next:Lesson){
+ function applyMultipleChoiceBankReview(next:Lesson,changedQuestionId?:string){
   setModuleEditorText(JSON.stringify(next.preparedActivities?.multipleChoice??[],null,2));
   setLesson(next);setPreflight(null);setError('');
-  setReviewed(previous=>previous.filter(id=>!id.startsWith('mc:')));
+  // Adding/removing/editing one question does not undo the teacher's
+  // approval of a different, untouched question.
+  if(changedQuestionId)setReviewed(previous=>
+   clearMultipleChoiceQuestionReview(previous,changedQuestionId));
+ }
+ function markChoiceReviewed(questionId:string){
+  if(!lesson)return;
+  try{
+   const next=markMultipleChoiceQuestionReviewed(lesson,reviewed,questionId);
+   setReviewed(next);setError('');
+  }catch(e){setError(e instanceof Error?e.message:String(e));}
  }
  function applyIntegrityReview(next:Lesson){
   setLesson(next);setPreflight(null);setError('');
@@ -395,7 +409,10 @@ export default function ReviewApp(){
    const next=structuredClone(lesson);
    next.preparedActivities[activePreparedKey]=nextValue;
    setLesson(next);setPreflight(null);setError('');
-   setReviewed(prev=>prev.filter(id=>id!==active?.id));
+   // Scoped JSON replacement may rewrite several questions at once;
+   // unlike a single-row edit, every saved MC review must be rechecked.
+   setReviewed(prev=>prev.filter(id=>activePreparedKey==='multipleChoice'?
+    !id.startsWith('mc:'):id!==active?.id));
   }catch(e){setError('Could not apply activity data: '+String((e as Error).message??e));}
  }
  function findPassage(){
@@ -440,12 +457,20 @@ export default function ReviewApp(){
   setPreflight(null);setRightsConfirmed(false);
  }
  function approveActive(){
-  if(!active)return;
+  if(!active||!lesson)return;
   if(!factValid(active.id)){
-   setError('This canonical fact selection has blocking errors. Fix it before marking reviewed.');
+   setError(active.id.startsWith('mc:')?
+    'Fix all printable question/answer errors before marking this Multiple Choice question reviewed.':
+    'This canonical fact selection has blocking errors. Fix it before marking reviewed.');
    return;
   }
-  setReviewed(prev=>prev.includes(active.id)?prev:[...prev,active.id]);
+  if(active.id.startsWith('mc:')){
+   try{
+    setReviewed(previous=>markMultipleChoiceQuestionReviewed(
+     lesson,previous,active.id.slice(3)));
+   }catch(e){setError(e instanceof Error?e.message:String(e));return;}
+  }else setReviewed(prev=>prev.includes(active.id)?prev:[...prev,active.id]);
+  setError('');
   const next=tasks.find(t=>!t.optional&&t.id!==active.id&&!reviewed.includes(t.id));
   if(next)setSelectedId(next.id);
  }
@@ -578,6 +603,17 @@ export default function ReviewApp(){
          {c.isCorrect?'Correct answer (from source)':'Suggested incorrect answer '+position}
          <input value={c.text} onChange={e=>change(['preparedActivities','multipleChoice',mcIndex,'choices',i,'text'],e.target.value)}/></label>)}
         <SourceContext lesson={lesson} ids={mc.sourceIds??[]} questionIds={mc.sourceQuestionIds??[]}/>
+        <div className="review-mc-inline-actions">
+         <p className="review-source">Edits save automatically in this browser.
+          After correcting the question, mark it reviewed separately.</p>
+         <button type="button" className="review-approve" disabled={!factValid(active.id)}
+          onClick={approveActive}>
+          {isReviewed(active.id)?'Question reviewed ✓':'Mark this question reviewed'}
+         </button>
+         {!factValid(active.id)&&<p className="review-warning" role="status">
+          {multipleChoiceReviewProblems(lesson,mc.id).join(' ')}
+         </p>}
+        </div>
        </div>;
       })()}
       {factIndex>=0&&(()=>{
@@ -647,7 +683,8 @@ export default function ReviewApp(){
       {active.id==='pixel-picture'&&<PixelPictureReviewEditor
        lesson={lesson} onChange={applyStoryFactReview} onError={setError}/>}
       {active.id==='multiple-choice-bank'&&<MultipleChoiceBankReviewEditor
-       lesson={lesson} onChange={applyMultipleChoiceBankReview} onError={setError}/>}
+       lesson={lesson} reviewed={reviewed} onChange={applyMultipleChoiceBankReview}
+       onMarkReviewed={markChoiceReviewed} onError={setError}/>} 
       {active.id==='story-order'&&<StoryOrderReviewEditor
        lesson={lesson} onChange={applyStoryFactReview} onError={setError}/>}
       {active.id==='sort-story'&&<SortStoryReviewEditor
