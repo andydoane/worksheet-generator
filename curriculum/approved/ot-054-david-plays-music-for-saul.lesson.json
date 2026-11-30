@@ -1,0 +1,1165 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-054-david-plays-music-for-saul",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 54
+  },
+  "lessonDetails": {
+    "title": "David Plays Music for Saul",
+    "scripturePassages": [
+      "1 Samuel 16:13-23",
+      "Psalm 98:4-6",
+      "Psalm 23:1-4",
+      "Psalm 22",
+      "Matthew 27:46"
+    ],
+    "scriptureDisplay": "1 Samuel 16",
+    "bigIdeas": [
+      {
+        "origin": "source",
+        "teacherReviewRequired": true,
+        "text": "God is pleased when his people SING to him."
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Psalm 98:4",
+      "translation": "BSB",
+      "text": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!",
+      "isExcerpt": false,
+      "origin": "adapted",
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Psalm 98:4",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 19
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "David playing a harp beside King Saul"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "What happened to David after Samuel anointed him?",
+        "correctAnswer": "God's Spirit came powerfully upon him",
+        "choices": [
+          {
+            "text": "God's Spirit came powerfully upon him",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He became king that same day",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul attacked him",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "What frightened King Saul after the Spirit of the Lord left him?",
+        "correctAnswer": "An evil spirit",
+        "choices": [
+          {
+            "text": "An evil spirit",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A spooky ghost",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A scary dog",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "What did Saul's servants suggest to help him feel better?",
+        "correctAnswer": "To find someone to play music",
+        "choices": [
+          {
+            "text": "To find someone to play music",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To eat a snack",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To take a nap",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "Who came to play the harp for King Saul?",
+        "correctAnswer": "David",
+        "choices": [
+          {
+            "text": "David",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Samuel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Jesse",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What happened when David played his harp for Saul?",
+        "correctAnswer": "Saul felt better",
+        "choices": [
+          {
+            "text": "Saul felt better",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul became more angry",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul started dancing",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "Who wrote many of the songs in the Bible",
+        "correctAnswer": "Saul",
+        "choices": [
+          {
+            "text": "Saul",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "David",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Samuel",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-07",
+      "statement": "Psalm 23 describes the Lord as a shepherd.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "verse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!"
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "verse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!"
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "verse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!"
+    },
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "verse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!"
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "verse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!"
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "JESSE",
+        "SHEEP",
+        "KING",
+        "SONG",
+        "ARMOR"
+      ],
+      "unrelated": [
+        "pomegranate",
+        "shark",
+        "salt",
+        "weeds",
+        "bamboo"
+      ],
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "DAVID",
+        "HARP"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "SAUL",
+        "DAVID",
+        "HARP",
+        "PSALMS",
+        "MUSIC"
+      ],
+      "incorrect": [
+        "seal",
+        "flasks",
+        "beads",
+        "sand",
+        "ravens"
+      ],
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I was a young shepherd. I was anointed to be king. I played the harp for King Saul to help him feel better.",
+      "answer": "David"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-01",
+        "left": "David",
+        "right": "Played harp"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-02",
+        "left": "Saul",
+        "right": "Frightened"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-03",
+        "left": "Servants",
+        "right": "Suggested music"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-04",
+        "left": "Jesse",
+        "right": "David's dad"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-05",
+        "left": "Psalm",
+        "right": "Song"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mp-06",
+        "left": "Shepherd",
+        "right": "Psalm 23"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "sourceVerse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!",
+      "markedVerse": "Make a joyful [noise] to the [LORD], all the [earth]; break forth—let your [cry] ring [out], and [sing] praises!"
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Psalm 98:4",
+      "sourceVerse": "Make a joyful noise to the LORD, all the earth; break forth—let your cry ring out, and sing praises!",
+      "markedVerse": "Make a joyful [noise] to the [LORD], all the [earth]; break forth—let your [cry] ring [out], and [sing] praises!"
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "Samuel anointed Jesse to become king. After that, God's Spirit came powerfully on David. Saul was terrified by a friendly angel. His servants decided that a painter could help calm his fears. Jesse sent David to play a trumpet for King Saul. When David played, Saul felt even angrier than before. David also wrote songs that became part of the Bible book of Proverbs.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "anointed Jesse",
+          "correction": "anointed David"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "friendly angel",
+          "correction": "evil spirit"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "a painter",
+          "correction": "a harp player"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "trumpet",
+          "correction": "harp"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "felt even angrier",
+          "correction": "felt better"
+        },
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "incorrect": "Proverbs",
+          "correction": "Psalms"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "JESSE",
+        "SHEEP",
+        "KING",
+        "SONG",
+        "DAVID",
+        "PSALMS"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-14",
+      "statement": "David did a dance to calm King Saul.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God is pleased when his people SING to him."
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "God is pleased when his people SING to him."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "David played his harp for Saul, and the frightened king felt better."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "To show that David had been chosen to become king, Samuel anointed [David] with oil. When he did, God's [Spirit] came powerfully upon him. The Spirit of the Lord had left King [Saul], and an evil spirit [terrified] him. Saul's [servants] suggested that music might help. They found David, the son of [Jesse], who knew how to play the [harp]. When David played, Saul felt [better]. David had cared for [sheep] and wrote [psalms], which are about God. In Psalm 23 he described God as a [shepherd]. In Psalm 22, David wrote a song about [Jesus] hundreds of years before he came to save us."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "Samuel anointed David, and God's Spirit came powerfully upon David."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "The Spirit of the Lord left Saul, and an evil spirit frightened him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "Saul's servants suggested finding someone to play calming music."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "A servant told Saul about David, a son of Jesse who could play the harp."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "Saul sent for David and asked him to serve at the palace."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "David played his harp when Saul was troubled, and Saul felt better."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "The lesson explained how the Psalms praise God and point to Jesus."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "After Samuel anointed David, God's Spirit came powerfully on him.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "An evil spirit terrified King Saul.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-05",
+        "statement": "Saul sent for David, the son of Jesse.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-10",
+        "statement": "Saul's servants told him to stop listening to music.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-11",
+        "statement": "When David played the harp, Saul became angrier.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-13",
+        "statement": "King Saul wrote many of the psalms in the Bible.",
+        "isTrue": false
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Samuel anointed David, and God's Spirit came upon him."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "An evil spirit frightened King Saul."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul's servants suggested finding someone to play calming music."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Saul sent for David, the son of Jesse."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "David played his harp, and Saul felt better."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "The lesson explored songs in Psalms that praised God and pointed toward Jesus."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "DAVID",
+        "SAUL",
+        "HARP",
+        "MUSIC",
+        "PSALMS",
+        "SPIRIT",
+        "SHEPHERD",
+        "PRAISE",
+        "ANGELS",
+        "CALM",
+        "SAMUEL",
+        "SHEEP"
+      ]
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "DAVID",
+        "clue": "Young shepherd who played music for Saul"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SAUL",
+        "clue": "King who felt better when David played"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "HARP",
+        "clue": "Stringed instrument David played"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JESSE",
+        "clue": "David's father"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "PSALMS",
+        "clue": "Bible book filled with songs"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "MUSIC",
+        "clue": "What Saul's servants thought might help him"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SPIRIT",
+        "clue": "God's ___ came powerfully upon David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SHEEP",
+        "clue": "Animals David cared for as a young shepherd"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SHEPHERD",
+        "clue": "Psalm 23 compares God to this"
+      }
+    ]
+  },
+  "vocabulary": {
+    "related": [
+      "DAVID",
+      "SAUL",
+      "SAMUEL",
+      "JESSE",
+      "HARP",
+      "MUSIC",
+      "PSALMS",
+      "SONG",
+      "SHEEP",
+      "KING",
+      "SPIRIT",
+      "EVIL",
+      "SERVANT",
+      "ARMOR",
+      "SHEPHERD",
+      "PRAISE",
+      "ANGELS",
+      "JESUS",
+      "FEAR",
+      "CALM",
+      "HORN",
+      "TRUMPET"
+    ],
+    "unrelated": [
+      "BOAT",
+      "CAMEL",
+      "POT",
+      "BRICK",
+      "LADDER",
+      "WELL",
+      "BASKET",
+      "NET",
+      "WAGON",
+      "FISH",
+      "ANCHOR",
+      "CUP"
+    ],
+    "entries": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-01",
+        "term": "DAVID",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-02",
+        "term": "SAUL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-03",
+        "term": "SAMUEL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-04",
+        "term": "JESSE",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-05",
+        "term": "HARP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-06",
+        "term": "MUSIC",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-07",
+        "term": "PSALMS",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-08",
+        "term": "SONG",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-09",
+        "term": "SHEEP",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-10",
+        "term": "KING",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-11",
+        "term": "SPIRIT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-12",
+        "term": "EVIL",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-13",
+        "term": "SERVANT",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-14",
+        "term": "ARMOR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-15",
+        "term": "SHEPHERD",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-16",
+        "term": "PRAISE",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-17",
+        "term": "ANGELS",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-18",
+        "term": "JESUS",
+        "scope": "lesson"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-19",
+        "term": "FEAR",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-20",
+        "term": "CALM",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-21",
+        "term": "HORN",
+        "scope": "story"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "voc-22",
+        "term": "TRUMPET",
+        "scope": "lesson"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "After Samuel anointed David, God's Spirit came powerfully on him.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "The Spirit of the Lord had left Saul.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "An evil spirit terrified King Saul.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "Saul's servants suggested music to help him feel better.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "Saul sent for David, the son of Jesse.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "David's harp music helped Saul feel better.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "Psalm 23 describes the Lord as a shepherd.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "The lesson connects Psalm 22 with Jesus' suffering.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Saul anointed David to be the next king of Israel.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "Saul's servants told him to stop listening to music.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "When David played the harp, Saul became angrier.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "David's trumpet music made Saul feel calm.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "King Saul wrote many of the psalms in the Bible.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "David did a dance to calm King Saul.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I cared for sheep, played the harp for Saul, and wrote psalms to praise God."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-02",
+      "name": "Saul",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I was the king of Israel who felt better when David played his harp."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-03",
+      "name": "Jesse",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "David was my son, and I sent him to serve King Saul."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-04",
+      "name": "Samuel",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I anointed David, and the Spirit of the Lord came powerfully on him."
+        }
+      ]
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-05",
+      "name": "Saul's servant",
+      "scope": "story",
+      "clues": [
+        {
+          "origin": "suggested",
+          "teacherReviewRequired": true,
+          "text": "I suggested finding a harp player to help the frightened king."
+        }
+      ]
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Samuel pouring oil on David in front of his family"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "King Saul sitting sadly on his throne"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "Saul's servants discussing how music might help"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "Jesse sending David toward the palace with his harp"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-05",
+      "prompt": "David playing a harp beside King Saul"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-06",
+      "prompt": "Saul smiling as he listens to the music"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-07",
+      "prompt": "David caring for his sheep in a field"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-08",
+      "prompt": "a group of children singing praise songs to God"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-01",
+      "left": "David",
+      "right": "Played a harp"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-02",
+      "left": "Saul",
+      "right": "Felt better"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-03",
+      "left": "Jesse",
+      "right": "David's father"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-04",
+      "left": "Samuel",
+      "right": "Anointed David"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-05",
+      "left": "A harp",
+      "right": "Stringed instrument"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-06",
+      "left": "Psalms",
+      "right": "Songs about God"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-07",
+      "left": "Psalm 23",
+      "right": "God our shepherd"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "amp-08",
+      "left": "Psalm 22",
+      "right": "Points to Jesus"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "id": "phrase-01",
+      "text": "God is pleased when his people SING to him."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-02",
+      "text": "David played his harp, and Saul felt better."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-03",
+      "text": "The Lord is my shepherd."
+    },
+    {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "id": "phrase-04",
+      "text": "Sing praises to the Lord."
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "phrase-05",
+      "text": "The Psalms contain songs about God."
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "phrase-06",
+      "text": "The lesson connects Psalm 22 with Jesus."
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-11-30",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-11-30"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-11-30T02:03:16.085Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
