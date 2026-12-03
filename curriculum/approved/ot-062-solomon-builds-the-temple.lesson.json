@@ -1,0 +1,1267 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-062-solomon-builds-the-temple",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 62
+  },
+  "lessonDetails": {
+    "title": "Solomon Builds the Temple",
+    "scripturePassages": [
+      "1 Chronicles 28",
+      "1 Kings 5",
+      "1 Kings 6",
+      "1 Kings 8",
+      "Romans 15:4",
+      "1 Corinthians 3:16"
+    ],
+    "scriptureDisplay": "1 Chronicles 28; 1 Kings 5–6, 8",
+    "bigIdeas": [
+      {
+        "text": "Because of JESUS we no longer need a temple to meet with God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "If we believe in Jesus, our BODIES are living temples of God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "1 Corinthians 3:16",
+      "translation": "BSB",
+      "text": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "1 Corinthians 3:16",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 16
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Solomon's beautiful temple filled with a cloud of God's glory",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did God choose Solomon instead of David to build the temple?",
+        "correctAnswer": "David had shed blood in battles",
+        "choices": [
+          {
+            "text": "David had shed blood in battles",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Solomon was wiser than David",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "David was a bad builder",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What did David give Solomon to help him build the temple?",
+        "correctAnswer": "Detailed plans for the building",
+        "choices": [
+          {
+            "text": "A golden hammer",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Detailed plans for the building",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A box of nails",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "Which material did Solomon bring from Lebanon for the temple?",
+        "correctAnswer": "Cedar wood",
+        "choices": [
+          {
+            "text": "Stone blocks",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Gold bars",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Cedar wood",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What happened after the priests carried the ark into the temple?",
+        "correctAnswer": "A cloud filled the temple",
+        "choices": [
+          {
+            "text": "A cloud filled the temple",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The temple fell down",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Angels sang",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "What did Solomon say about God and the temple?",
+        "correctAnswer": "Even heaven cannot hold Him",
+        "choices": [
+          {
+            "text": "God would fit neatly inside it",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Even heaven cannot hold Him",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "God was not allowed inside",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "Why do Christians not need a temple to meet with God?",
+        "correctAnswer": "Jesus paid for our sins",
+        "choices": [
+          {
+            "text": "God doesn't want to meet with us",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "We have churches instead",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Jesus paid for our sins",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-06",
+      "statement": "A dark cloud filled the temple with God's glory.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-14",
+      "statement": "Solomon said the temple was big enough to hold God.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "1 Corinthians 3:16",
+      "verse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "finishVerse": {
+      "reference": "1 Corinthians 3:16",
+      "sourceVerse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "markedVerse": "[Do] you not [know] that [you] yourselves are God’s [temple], and that God’s [Spirit] dwells in [you]?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "1 Corinthians 3:16",
+      "sourceVerse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "markedVerse": "[Do] you not [know] that [you] yourselves are God’s [temple], and that God’s [Spirit] dwells in [you]?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "1 Corinthians 3:16",
+      "verse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "1 Corinthians 3:16",
+      "verse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "spiralVerse": {
+      "reference": "1 Corinthians 3:16",
+      "verse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "1 Corinthians 3:16",
+      "verse": "Do you not know that you yourselves are God’s temple, and that God’s Spirit dwells in you?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "PLANS",
+        "WOOD",
+        "BREAD",
+        "ANGELS",
+        "ALTAR"
+      ],
+      "unrelated": [
+        "glove",
+        "hair",
+        "beach",
+        "flies",
+        "nose"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "SOLOMON",
+        "TEMPLE"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "DAVID",
+        "SOLOMON",
+        "PRIESTS",
+        "CLOUD",
+        "LEBANON"
+      ],
+      "incorrect": [
+        "Abigail",
+        "pearl",
+        "grain",
+        "statues",
+        "hook"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "My father David gave me plans to build God's house. I used cedar and gold, and I prayed when the temple was complete.",
+      "answer": "Solomon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "David",
+        "right": "Made plans",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Solomon",
+        "right": "Built temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Lebanon",
+        "right": "Cedar wood",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Priests",
+        "right": "Carried ark",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Most Holy Place",
+        "right": "Temple Room",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Dark cloud",
+        "right": "God's glory",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "circleMistakes": {
+      "paragraph": "God chose King David to build the temple. Before he died, David threw his temple plans into a river. Solomon ordered cedar wood from the moon. His workers covered the temple walls with silver. The priests brought the statue of God into the Most Holy Place. Then a thunderstorm filled the temple. Solomon said that God would fit nicely inside the temple.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "King David",
+          "correction": "Solomon",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "threw his temple plans into a river",
+          "correction": "gave the plans to Solomon",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "the moon",
+          "correction": "Lebanon",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "silver",
+          "correction": "gold",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "statue of God",
+          "correction": "the Ark of the Covenant",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "a thunderstorm",
+          "correction": "a dark cloud",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "would fit nicely",
+          "correction": "even heaven could not contain God",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "SOLOMON",
+        "CEDAR",
+        "GOLD",
+        "ARK",
+        "CLOUD",
+        "PRIESTS"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "wordSearch": {
+      "words": [
+        "SOLOMON",
+        "TEMPLE",
+        "CEDAR",
+        "LEBANON",
+        "ARK",
+        "PRIESTS",
+        "CLOUD",
+        "GOLD",
+        "DAVID",
+        "GLORY",
+        "HEAVEN",
+        "SPIRIT"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "God's glory filled the temple like a cloud.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "Because of JESUS we no longer need a temple to meet with God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God's glory filled Solomon's temple when the ark came inside.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "King [David] wanted to build a beautiful house for the Lord's ark, but God chose his son [Solomon] to do the work. With God's help, David made the [plans] and gave them to his son. Solomon ordered strong [cedar] wood from [Lebanon]. Workers built the [temple] and covered much of it with [gold]. When it was finished, the [priests] carried the Ark of the Covenant into the Most Holy Place. A dark [cloud] filled the building with God's [glory]. Solomon prayed, saying that even the [heavens] could not contain God. Because of [Jesus], Christians no longer need a temple. Instead, God's Spirit dwells in them.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "God told David that his son Solomon would build the temple.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "David wrote the temple plans with God's help and gave them to Solomon.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Solomon ordered beautiful cedar wood from Lebanon.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Workers built the temple and covered much of its inside with gold.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "The priests carried the ark and other sacred items into the temple.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "A dark cloud filled the temple with God's glory.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Solomon prayed and said that even heaven could not contain God.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "God chose Solomon, not David, to build the temple.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "David made plans for the temple with God's help.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Solomon ordered cedar wood from Lebanon.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "Solomon covered much of the temple with gold.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "God chose David, not Solomon, to build the temple.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Solomon made to make his own plans for the temple.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "Solomon ordered cedar wood from America.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "The priests left the ark outside the temple.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "David gave Solomon the plans for God's temple.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Solomon brought cedar wood from Lebanon for the temple.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Builders covered the beautiful temple with gold.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The priests carried the ark into the Most Holy Place.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "A dark cloud filled the temple with God's glory.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Solomon prayed with his hands lifted toward heaven.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "crossword": [
+      {
+        "answer": "SOLOMON",
+        "clue": "King who built the temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DAVID",
+        "clue": "Father who gave Solomon the temple plans",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "TEMPLE",
+        "clue": "Building Solomon made for worshiping God",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CEDAR",
+        "clue": "Wood brought from Lebanon for the temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "LEBANON",
+        "clue": "Country where Solomon ordered wood",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "GOLD",
+        "clue": "Precious metal covering much of the temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PRIESTS",
+        "clue": "Men who carried the ark into the temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ARK",
+        "clue": "Special gold-covered chest carried into the temple",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CLOUD",
+        "clue": "What filled the temple after the ark arrived",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HEAVEN",
+        "clue": "Even this large space cannot contain God",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "vocabulary": {
+    "related": [
+      "SOLOMON",
+      "DAVID",
+      "TEMPLE",
+      "TABERNACLE",
+      "ARK",
+      "CEDAR",
+      "LEBANON",
+      "HIRAM",
+      "WOOD",
+      "STONE",
+      "GOLD",
+      "PRIEST",
+      "PRIESTS",
+      "HOLY PLACE",
+      "MOST HOLY PLACE",
+      "CHERUBIM",
+      "CLOUD",
+      "GLORY",
+      "HEAVEN",
+      "SPIRIT",
+      "INCENSE",
+      "LAMPSTAND",
+      "BREAD",
+      "ALTAR",
+      "PLANS",
+      "BUILDERS",
+      "JESUS",
+      "PRAYER",
+      "KING",
+      "ROOM",
+      "ARK OF THE COVENANT",
+      "WORSHIP",
+      "PEOPLE"
+    ],
+    "unrelated": [
+      "JERICHO",
+      "MANGER",
+      "BOAT",
+      "DONKEY",
+      "SHEPHERD",
+      "NOAH",
+      "RUTH",
+      "BETHLEHEM",
+      "RIVER",
+      "BASKET"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "SOLOMON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "DAVID",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "TEMPLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "TABERNACLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "ARK",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "CEDAR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "LEBANON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "HIRAM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "WOOD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "STONE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "GOLD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "PRIEST",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "PRIESTS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "HOLY PLACE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "MOST HOLY PLACE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "CHERUBIM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "CLOUD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "GLORY",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "HEAVEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "SPIRIT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "INCENSE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "LAMPSTAND",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "BREAD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "ALTAR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "PLANS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "BUILDERS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "JESUS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "PRAYER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "KING",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "ROOM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-31",
+        "term": "ARK OF THE COVENANT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-32",
+        "term": "WORSHIP",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-33",
+        "term": "PEOPLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God chose Solomon, not David, to build the temple.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "David made plans for the temple with God's help.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Solomon ordered cedar wood from Lebanon.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Solomon covered much of the temple with gold.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "The priests brought the ark into the temple.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "A dark cloud filled the temple with God's glory.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Solomon said even heaven could not contain God.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "The lesson says believers are living temples of God.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "God chose David, not Solomon, to build the temple.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Solomon made to make his own plans for the temple.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Solomon ordered cedar wood from America.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "The priests left the ark outside the temple.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "When God came down, the temple caught on fire.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Solomon said the temple was big enough to hold God.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Solomon",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "My father David shared his temple plans with me. I built the house and prayed when God's glory filled it.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I wanted a house for the ark, but God chose my son to build it. I gave my son the plans.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Hiram",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was a king from whom Solomon requested cedar wood for the temple.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "A priest",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I carried the ark and other sacred things into the temple Solomon built.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "David showing Solomon plans for a beautiful temple",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Solomon sending for tall cedar trees from Lebanon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Workers building the temple with blocks of stone and cedar wood",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "The beautiful temple shining with gold",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "Priests carrying the ark into the Most Holy Place",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "A dark cloud filling Solomon's temple",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "Solomon praying with his hands raised toward heaven",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "Children reading the Bible and learning about God",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "mp-01",
+      "left": "David",
+      "right": "Made plans",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-02",
+      "left": "Solomon",
+      "right": "Built temple",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-03",
+      "left": "Lebanon",
+      "right": "Cedar wood",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-04",
+      "left": "Priests",
+      "right": "Carried ark",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-05",
+      "left": "Most Holy Place",
+      "right": "Held the ark",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-06",
+      "left": "Dark cloud",
+      "right": "God's glory",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Because of JESUS we no longer need a temple to meet with God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "If we believe in Jesus, our BODIES are living temples of God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "God chose Solomon to build the temple.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "David made the temple plans with God's help.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "God's glory filled the temple like a cloud.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "Even the heavens cannot contain God.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "Jesus makes it possible for us to meet with God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-08",
+      "text": "God's Spirit lives in those who believe in Jesus.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-03",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-03"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-03T23:21:16.865Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
