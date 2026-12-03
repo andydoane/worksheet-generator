@@ -1,0 +1,1214 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-061-god-gives-solomon-wisdom",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 61
+  },
+  "lessonDetails": {
+    "title": "God Gives Solomon Wisdom",
+    "scripturePassages": [
+      "1 Kings 1",
+      "1 Kings 2",
+      "1 Kings 3",
+      "1 Kings 4",
+      "1 Kings 10",
+      "Proverbs 16:16",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "1 Kings 1–4, 10",
+    "bigIdeas": [
+      {
+        "text": "We can gain wisdom by STUDYING the Bible.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Proverbs 16:16",
+      "translation": "BSB",
+      "text": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Proverbs 16:16",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 15
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Solomon dreaming in his bed",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Who became king after David?",
+        "correctAnswer": "Solomon",
+        "choices": [
+          {
+            "text": "Solomon",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Rehoboam",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Saul",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Before he died, what did David tell Solomon to do?",
+        "correctAnswer": "Obey God's commands",
+        "choices": [
+          {
+            "text": "Go to war",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Keep his treasure safe",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Obey God's commands",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "How did God speak to Solomon?",
+        "correctAnswer": "In a dream",
+        "choices": [
+          {
+            "text": "From a cloud",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "In a dream",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He sent a prophet",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Solomon ask God to give him?",
+        "correctAnswer": "A wise heart",
+        "choices": [
+          {
+            "text": "A wise heart",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Great riches",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A long life",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "How did God respond to Solomon asking for wisdom?",
+        "correctAnswer": "He also gave wisdom and other gifts",
+        "choices": [
+          {
+            "text": "He was disappointed",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He laughed",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He also gave wisdom and other gifts",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "Why did the queen of Sheba come to visit Solomon?",
+        "correctAnswer": "To test him with hard questions",
+        "choices": [
+          {
+            "text": "To steal his treasure",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To test him with hard questions",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To marry Solomon",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-07",
+      "statement": "God gave Solomon wisdom, wealth, and honor.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Proverbs 16:16",
+      "verse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "MULE",
+        "OIL",
+        "FLUTES",
+        "DREAM",
+        "SILVER"
+      ],
+      "unrelated": [
+        "grass",
+        "boat",
+        "farmer",
+        "whale",
+        "boulder"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "SOLOMON",
+        "WISDOM"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "SOLOMON",
+        "DAVID",
+        "ZADOK",
+        "QUEEN",
+        "PROVERBS"
+      ],
+      "incorrect": [
+        "prophet",
+        "dog",
+        "zebra",
+        "fly",
+        "belt"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "My father David chose me to be king. God spoke to me in a dream, and I asked for a wise heart to lead his people.",
+      "answer": "Solomon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "David",
+        "right": "Died",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Adonijah",
+        "right": "Wanted throne",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Solomon",
+        "right": "Had dream",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Lord God",
+        "right": "Gave wisdom",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Hard Questions",
+        "right": "Queen of Sheba",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Proverbs 16:16",
+      "sourceVerse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "markedVerse": "How much [better] to acquire [wisdom] than [gold]! To [gain] understanding is [more] desirable than [silver].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Proverbs 16:16",
+      "sourceVerse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "markedVerse": "How much [better] to acquire [wisdom] than [gold]! To [gain] understanding is [more] desirable than [silver].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "David chose Adonijah to be king after him. Solomon rode on David's camel in front of all the people. Before dying, David told Solomon to ignore God's commands. God spoke to Solomon from a fiery cloud and offered him a gift. Solomon asked to live forever. God was angry about Solomon's answer. Later, the queen of Sheba visited to listen to Solomon's jokes.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Adonijah",
+          "correction": "Solomon",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "camel",
+          "correction": "mule",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "ignore",
+          "correction": "obey",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "fiery cloud",
+          "correction": "a dream",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "live forever",
+          "correction": "a wise heart",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "angry",
+          "correction": "pleased",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "listen to Solomon's jokes",
+          "correction": "test Solomon with hard questions",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "DAVID",
+        "QUEEN",
+        "SOLOMON",
+        "DREAM",
+        "PROVERBS",
+        "WISDOM"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-12",
+      "statement": "When God spoke in his dream, Solomon asked for riches.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Wisdom is better than gold or silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Proverbs 16:16",
+      "verse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "We can gain wisdom by STUDYING the Bible.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God gave Solomon wisdom to lead his people with a wise heart.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "As King [David] grew old, one of his sons, Adonijah, wanted to become the next [king]. But David had chosen [Solomon] instead. Solomon rode on David's [mule] and was anointed with [oil]. Before David died, he told his son to [obey] God's commands. Later, the Lord God spoke to Solomon in a [dream] and invited him to ask for a gift. Solomon asked for a [wise] heart so he could lead God's [people] and know right from wrong. God was [pleased] with Solomon's answer, so he gave Solomon wisdom, wealth, and honor. Solomon became famous for his [wisdom]. The queen of [Sheba] came with hard questions, and Solomon answered them.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "David chose Solomon instead of Adonijah to become the next king.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Solomon rode on David's mule and was anointed with oil as the people celebrated.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "David told Solomon to obey God's commands, and later David died.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "God spoke to Solomon in a dream and invited him to ask for a gift.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Solomon asked for a wise heart to lead God's people.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "God gave Solomon wisdom, wealth, and honor.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "The queen of Sheba visited Solomon to test him with hard questions.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "David chose Solomon to be the next king of Israel.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "Solomon was anointed with oil while the people celebrated.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Before he died, David told Solomon to obey God's commands.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "God spoke to Solomon in a dream and offered him a gift.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "Solomon asked God for a wise heart to lead the people.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "David chose Adonijah to rule after him.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "David told Solomon to ignore God's commands.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "God was angry that Solomon asked for wisdom.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "David chose Solomon to become the next king.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Solomon rode David's mule while people cheered.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "David told Solomon to obey God before he died.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "God spoke to Solomon in a dream.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Solomon asked God for a wise heart to lead his people.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The queen of Sheba asked Solomon hard questions.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "SOLOMON",
+        "WISDOM",
+        "DAVID",
+        "KING",
+        "GOD",
+        "GOLD",
+        "HONOR",
+        "SHEBA",
+        "PROVERBS",
+        "HEART",
+        "COMMANDS",
+        "BIBLE"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Proverbs 16:16",
+      "verse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "SOLOMON",
+        "clue": "Son David chose to become the next king",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DAVID",
+        "clue": "King who told Solomon to follow God’s commands",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DREAM",
+        "clue": "How God spoke to Solomon at night",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "WISDOM",
+        "clue": "Gift Solomon asked God to give him",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HEART",
+        "clue": "What Solomon asked God to make wise",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "QUEEN",
+        "clue": "Royal visitor who came from Sheba",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SHEBA",
+        "clue": "Land of the queen who tested Solomon",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "MULE",
+        "clue": "Animal that King Solomon rode",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "OIL",
+        "clue": "Liquid used to anoint Solomon",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "COMMANDS",
+        "clue": "Rules David told Solomon to obey",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Proverbs 16:16",
+      "verse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Proverbs 16:16",
+      "verse": "How much better to acquire wisdom than gold! To gain understanding is more desirable than silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "SOLOMON",
+      "DAVID",
+      "ADONIJAH",
+      "BATHSHEBA",
+      "ZADOK",
+      "NATHAN",
+      "MULE",
+      "OIL",
+      "KING",
+      "DREAM",
+      "HEART",
+      "WISDOM",
+      "GOLD",
+      "SILVER",
+      "QUEEN",
+      "SHEBA",
+      "PROVERBS",
+      "BIBLE",
+      "COMMANDS",
+      "HONOR",
+      "PEOPLE",
+      "GOD",
+      "RICHES",
+      "FLUTES",
+      "ANOINT"
+    ],
+    "unrelated": [
+      "BASKET",
+      "HAMMER",
+      "ROPE",
+      "BOAT",
+      "LANTERN",
+      "DOVE",
+      "CART",
+      "RIVER",
+      "STABLE",
+      "AXE"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "SOLOMON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "DAVID",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "ADONIJAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "BATHSHEBA",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "ZADOK",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "NATHAN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "MULE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "OIL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "KING",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "DREAM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "HEART",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "WISDOM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "GOLD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "SILVER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "QUEEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "SHEBA",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "PROVERBS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "BIBLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "COMMANDS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "HONOR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "PEOPLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "GOD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "RICHES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "FLUTES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "ANOINT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "David chose Solomon to be the next king of Israel.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Solomon was anointed with oil while the people celebrated.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Before he died, David told Solomon to obey God's commands.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "God spoke to Solomon in a dream and offered him a gift.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Solomon asked God for a wise heart to lead the people.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "God was pleased that Solomon asked for wisdom.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "God gave Solomon wisdom, wealth, and honor.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "The queen of Sheba tested Solomon with hard questions.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "David chose Adonijah to rule after him.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "David told Solomon to ignore God's commands.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "God spoke to Solomon from a burning bush.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "When God spoke in his dream, Solomon asked for riches.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "God was angry that Solomon asked for wisdom.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "The queen of Sheba wasn't very impressed with Solomon's wisdom.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Solomon",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "My father David chose me as king. I asked God for a wise heart so I could lead his people.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I chose Solomon to be king after me and told him to follow the Lord’s commands.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Adonijah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I tried to make myself king even though David had chosen another son.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "Zadok",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the priest who anointed Solomon with oil as the people celebrated.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-05",
+      "name": "Nathan",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the prophet who helped David arrange for Solomon to be made king.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-06",
+      "name": "Queen of Sheba",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I came from far away to test King Solomon with hard questions.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "David pointing to Solomon as his chosen successor",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Solomon riding David's mule as people cheer",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Zadok pouring oil on Solomon while a trumpet blows",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "David speaking to Solomon beside a royal throne",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "Solomon resting as God speaks to him in a dream",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "Solomon praying to God for a wise heart",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "The queen of Sheba asking Solomon a question",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "Solomon studying a scroll of wise sayings",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "amp-01",
+      "left": "David",
+      "right": "Chose Solomon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-02",
+      "left": "Adonijah",
+      "right": "Wanted throne",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-03",
+      "left": "Zadok",
+      "right": "Anointed Solomon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-04",
+      "left": "Solomon",
+      "right": "Asked for wisdom",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-05",
+      "left": "The Lord",
+      "right": "Gave wisdom",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-06",
+      "left": "Queen of Sheba",
+      "right": "Tested Solomon",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "We can gain wisdom by STUDYING the Bible.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "God gave Solomon a wise and understanding heart.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "David told Solomon to obey the Lord.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "God was pleased that Solomon asked for wisdom.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "Wisdom is better than gold or silver.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "We can learn wisdom by studying the Bible.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "God helps us know the difference between right and wrong.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-03",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-03"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-03T21:19:02.588Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
