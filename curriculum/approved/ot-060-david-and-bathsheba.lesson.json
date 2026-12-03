@@ -1,0 +1,1258 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-060-david-and-bathsheba",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 60
+  },
+  "lessonDetails": {
+    "title": "David and Bathsheba",
+    "scripturePassages": [
+      "2 Samuel 11",
+      "2 Samuel 12",
+      "Proverbs 15:3",
+      "1 John 1:9",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "2 Samuel 11–12",
+    "bigIdeas": [
+      {
+        "text": "God SEES everything we do, both the good and the bad.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Proverbs 15:3",
+      "translation": "BSB",
+      "text": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Proverbs 15:3",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 14
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Nathan telling King David a story about a lamb",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "What was the name of Bathsheba's husband?",
+        "correctAnswer": "Uriah",
+        "choices": [
+          {
+            "text": "Uriah",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Joab",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Abner",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Why did David order Joab's men to leave Uriah all long?",
+        "correctAnswer": "So Uriah would die in battle",
+        "choices": [
+          {
+            "text": "So Uriah would die in battle",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Because Uriah was a mighty soldier",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To play a prank on Uriah",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What happened in the story Nathan told David?",
+        "correctAnswer": "A poor man's lamb was stolen",
+        "choices": [
+          {
+            "text": "A poor man's lamb was stolen",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A rich man's lamb ran away",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "David's donkey became sick",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "Why did God send Nathan to King David?",
+        "correctAnswer": "To show that God knew about his sin",
+        "choices": [
+          {
+            "text": "To show that God knew about his sin",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Because David liked bedtime stories",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To reward David's bad behavior",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "When Nathan exposed David's sin, how did the king respond?",
+        "correctAnswer": "He confessed his sin",
+        "choices": [
+          {
+            "text": "He confessed his sin",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "He blamed Uriah",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He punished Nathan",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What sad consequence did Nathan tell David would happen?",
+        "correctAnswer": "David’s child would die",
+        "choices": [
+          {
+            "text": "David’s child would die",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "David would no longer be king",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "David would become poor",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-08",
+      "statement": "David confessed his sin, and God forgave him.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Proverbs 15:3",
+      "verse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "ROOF",
+        "WIFE",
+        "PREGNANT",
+        "SOLDIER",
+        "SHEEP"
+      ],
+      "unrelated": [
+        "raisin",
+        "onions",
+        "thrones",
+        "praise",
+        "fish"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "BATHSHEBA",
+        "URIAH"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "DAVID",
+        "URIAH",
+        "JOAB",
+        "NATHAN",
+        "LAMB"
+      ],
+      "incorrect": [
+        "Esther",
+        "wagon",
+        "cucumber",
+        "rocks",
+        "sunshine"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I was a prophet who told David a story about a rich man stealing a lamb. I told him God knew his secret sin.",
+      "answer": "Nathan",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "David",
+        "right": "King",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Bathsheba",
+        "right": "Uriah’s wife",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Uriah",
+        "right": "Died in battle",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Nathan",
+        "right": "Told story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Rich man",
+        "right": "Stole lamb",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "God",
+        "right": "Sees all",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Proverbs 15:3",
+      "sourceVerse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "markedVerse": "The [eyes] of the [LORD] are in [every] place, observing the [evil] and the [good].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Proverbs 15:3",
+      "sourceVerse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "markedVerse": "The [eyes] of the [LORD] are in [every] place, observing the [evil] and the [good].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "King Saul saw Bathsheba from his palace roof. She was married to Nathan. When she said she was pregnant, David told Joab to protect Uriah in battle. Uriah returned home alive. God sent the prophet Nathan to David. The prophet told a story about a rich man stealing a poor man's pig. After hearing Nathan's story, David refused to admit what he had done.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "incorrect": "King Saul",
+          "correction": "King David",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "married to Nathan",
+          "correction": "married to Uriah",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "protect Uriah",
+          "correction": "leave Uriah exposed to enemy soldiers",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "returned home alive",
+          "correction": "died in battle",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "pig",
+          "correction": "lamb",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "refused to admit what he had done",
+          "correction": "confessed his sin",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "DAVID",
+        "URIAH",
+        "JOAB",
+        "LAMB",
+        "SIN",
+        "ROOF"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-12",
+      "statement": "God did not know about David’s secret sins.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "God SEES everything we do, both the good and the bad.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Proverbs 15:3",
+      "verse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "God SEES everything we do, both the good and the bad.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God knows what we do even when no one else sees.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "King [David] saw [Bathsheba] from his palace roof. She was already married to a soldier named [Uriah]. But David took her into his home and committed [adultery]. Later she said she was [pregnant]. David sent an order to [Joab] to leave Uriah all alone in during the next [battle], and Uriah died. After mourning him, Bathsheba married David. He thought he had hidden his [sin], but God knew everything. God sent the prophet [Nathan], who told a story about a rich man stealing a poor man’s [lamb]. Nathan showed David that the story was about his own actions. David [confessed] to the Lord, and God [forgave] him. As a consequence of David's king, Bathsheba's child did not live.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "David saw Bathsheba from his palace roof and brought the married woman to his home.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Bathsheba sent David word that she was pregnant.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "David ordered Joab to leave Uriah in deadly fighting, and Uriah was killed.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Bathsheba mourned Uriah, then became David’s wife.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "God sent Nathan to tell David the story of a rich man stealing a poor man’s lamb.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Nathan told David that the story revealed his own sin, and David confessed.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Nathan told David that God forgave him, but David’s child would die.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "David saw Bathsheba from the roof of his palace.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "Bathsheba was married to a soldier named Uriah.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Bathsheba sent David a message that she was pregnant.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "David ordered Joab to leave Uriah in dangerous fighting.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-06",
+        "statement": "God sent the prophet Nathan because he knew David’s secret sins.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "When David first saw her, Bathsheba was not married.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "David ordered Joab to keep Uriah safe during the battle.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "Nathan told a story about a rich man stealing a poor man's pig.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "David stood on the roof of his palace and saw Bathsheba.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Bathsheba sent a message to King David that she was pregnant.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "David wrote an order for Joab about Uriah and the battle.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Bathsheba mourned when she learned Uriah had died in battle.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Nathan told David a story about a rich man stealing a poor man’s lamb.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "David confessed his sin when Nathan told him God knew what he had done.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "DAVID",
+        "BATHSHEBA",
+        "URIAH",
+        "JOAB",
+        "NATHAN",
+        "PALACE",
+        "SECRET",
+        "CONFESS",
+        "LAMB",
+        "PROPHET",
+        "BATTLE",
+        "FORGIVEN"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Proverbs 15:3",
+      "verse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "DAVID",
+        "clue": "King who tried to hide his sin",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BATHSHEBA",
+        "clue": "Wife of Uriah",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "URIAH",
+        "clue": "Soldier married to Bathsheba",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JOAB",
+        "clue": "Commander who received David’s battle order",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "NATHAN",
+        "clue": "Prophet sent to confront King David",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "LAMB",
+        "clue": "Animal taken from a poor man in Nathan’s story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ADULTERY",
+        "clue": "Sin that David committed",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PROPHET",
+        "clue": "This was Nathan's job",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FORGAVE",
+        "clue": "What God did when David confessed his sin",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BATTLE",
+        "clue": "Where Uriah died after David’s order",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Proverbs 15:3",
+      "verse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Proverbs 15:3",
+      "verse": "The eyes of the LORD are in every place, observing the evil and the good.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "DAVID",
+      "BATHSHEBA",
+      "URIAH",
+      "JOAB",
+      "NATHAN",
+      "KING",
+      "PALACE",
+      "ROOF",
+      "WIFE",
+      "SOLDIER",
+      "PREGNANT",
+      "BABY",
+      "ADULTERY",
+      "SIN",
+      "SECRET",
+      "BATTLE",
+      "LETTER",
+      "DEATH",
+      "PROPHET",
+      "RICH",
+      "POOR",
+      "LAMB",
+      "SHEEP",
+      "CONFESS",
+      "CONFESSION",
+      "FORGIVE",
+      "FORGIVEN",
+      "JESUS",
+      "GOD",
+      "COMMANDMENT"
+    ],
+    "unrelated": [
+      "BOAT",
+      "CANDLE",
+      "GRAPES",
+      "DONKEY",
+      "LADDER",
+      "RIVER",
+      "TRUMPET",
+      "BASKET",
+      "ROOSTER",
+      "MOUNTAIN",
+      "FISH",
+      "HARP",
+      "WELL",
+      "HORSE",
+      "SANDALS"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "DAVID",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "BATHSHEBA",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "URIAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "JOAB",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "NATHAN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "KING",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "PALACE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "ROOF",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "WIFE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "SOLDIER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "PREGNANT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "BABY",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "ADULTERY",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "SIN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "SECRET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "BATTLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "LETTER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "DEATH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "RICH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "POOR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "LAMB",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "SHEEP",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "CONFESS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "CONFESSION",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "FORGIVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "FORGIVEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "JESUS",
+        "scope": "lesson",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "GOD",
+        "scope": "lesson",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "COMMANDMENT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "David saw Bathsheba from the roof of his palace.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Bathsheba was married to a soldier named Uriah.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Bathsheba sent David a message that she was pregnant.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "David ordered Joab to leave Uriah in dangerous fighting.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Uriah died in battle, and Bathsheba later married David.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "God sent the prophet Nathan because he knew David’s secret sins.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Nathan told David a story about a rich man taking a poor man’s lamb.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "David confessed his sin, and God forgave him.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "When David first saw her, Bathsheba was not married.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "David ordered Joab to keep Uriah safe during the battle.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Bathsheba’s husband returned safely from the battle.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "God did not know about David’s secret sins.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Nathan told a story about a rich man stealing a poor man's pig.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "David never confessed his sin to Nathan.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "David",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the king who sinned, tried to hide it, and finally confessed to God.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Bathsheba",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was Uriah’s wife. I sent a message to the king that I was pregnant.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Uriah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was Bathsheba’s husband and a soldier who died after David’s order in battle.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "Joab",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I commanded the army and received the king’s deadly instructions about Uriah.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-05",
+      "name": "Nathan",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "God sent me to confront David. I told him a story about a rich man taking a poor man’s lamb.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-06",
+      "name": "Jesus",
+      "scope": "lesson",
+      "clues": [
+        {
+          "text": "The lesson teaches that I was punished on the cross to save sinners.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "David on the roof of his palace",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Bathsheba sending King David a message",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "David writing his battle order for Joab",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Joab receiving a message from King David",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "Bathsheba mourning after hearing about Uriah’s death",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "Nathan telling David about a rich man and a lamb",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "Nathan pointing toward King David after his story",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "David kneeling and confessing his wrongdoing to God",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "amp-01",
+      "left": "David",
+      "right": "King of Israel",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-02",
+      "left": "Bathsheba",
+      "right": "Uriah’s wife",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-03",
+      "left": "Uriah",
+      "right": "Died in battle",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-04",
+      "left": "Joab",
+      "right": "Army commander",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-05",
+      "left": "Nathan",
+      "right": "Told a lamb story",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "amp-06",
+      "left": "Poor man",
+      "right": "Had one lamb",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "God SEES everything we do, both the good and the bad.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "God knows what we do even when no one else sees.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "David tried to hide his sins from others.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "Nathan showed David that his hidden sin was known to God.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "David confessed his sin and God forgave him.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "The lesson teaches that Jesus died to save sinners.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "The Lord sees both good and evil.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-03",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-03"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-03T19:51:14.861Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
