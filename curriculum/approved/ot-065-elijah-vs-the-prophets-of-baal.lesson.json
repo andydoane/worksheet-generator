@@ -1,0 +1,1319 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-065-elijah-vs-the-prophets-of-baal",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 65
+  },
+  "lessonDetails": {
+    "title": "Elijah vs. the Prophets of Baal",
+    "scripturePassages": [
+      "1 Kings 17",
+      "1 Kings 18",
+      "Romans 15:4",
+      "Psalm 96:5",
+      "Isaiah 45:5"
+    ],
+    "scriptureDisplay": "1 Kings 18",
+    "bigIdeas": [
+      {
+        "text": "The Lord is the one and ONLY God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "All other gods are worthless idols.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Isaiah 45:5",
+      "translation": "BSB",
+      "text": "I am the LORD, and there is no other; there is no God but Me.",
+      "isExcerpt": true,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Isaiah 45:5",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 14
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "God sending fire down to Elijah's altar",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did Elijah want to meet on Mount Carmel?",
+        "correctAnswer": "To show who was real: the Lord or Baal",
+        "choices": [
+          {
+            "text": "To show who was real: the Lord or Baal",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To choose a new king for Israel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To build a new temple to Baal",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What false God did the people worship during Elijah's time?",
+        "correctAnswer": "Baal",
+        "choices": [
+          {
+            "text": "Jezebel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Baal",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Ahab",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What happened when the prophets of Baal called to their god?",
+        "correctAnswer": "No one answered their prayers",
+        "choices": [
+          {
+            "text": "Rain fell on their altar",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Fire burned up their sacrifice",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "No one answered their prayers",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Elijah have poured over the Lord's altar?",
+        "correctAnswer": "Water",
+        "choices": [
+          {
+            "text": "Water",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Olive oil",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Wine",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "What happened when Elijah prayed to the Lord?",
+        "correctAnswer": "God answered with fire from heaven",
+        "choices": [
+          {
+            "text": "Nothing happened",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "God answered with fire from heaven",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Baal answered from the sky",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What happened after the Lord sent fire on Mount Carmel?",
+        "correctAnswer": "The people said, \"The Lord is God!\"",
+        "choices": [
+          {
+            "text": "Ahab believed in the Lord",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Baal sent fire from heaven",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The people said, \"The Lord is God!\"",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-07",
+      "statement": "The people declared that the Lord is the only God.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-12",
+      "statement": "Elijah had the men pour milk over the altar.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Isaiah 45:5",
+      "verse": "I am the LORD, and there is no other; there is no God but Me.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Isaiah 45:5",
+      "verse": "I am the LORD, and there is no other; there is no God but Me.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Isaiah 45:5",
+      "verse": "I am the LORD, and there is no other; there is no God but Me.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "spiralVerse": {
+      "reference": "Isaiah 45:5",
+      "verse": "I am the LORD, and there is no other; there is no God but Me.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Isaiah 45:5",
+      "verse": "I am the LORD, and there is no other; there is no God but Me.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "AHAB",
+        "WOOD",
+        "STONES",
+        "DITCH",
+        "BULL"
+      ],
+      "unrelated": [
+        "wires",
+        "spring",
+        "gates",
+        "apples",
+        "pig"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "ELIJAH",
+        "CARMEL"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "ELIJAH",
+        "CARMEL",
+        "ALTAR",
+        "FIRE",
+        "WATER"
+      ],
+      "incorrect": [
+        "singers",
+        "cave",
+        "mitten",
+        "princess",
+        "Cana"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I challenged Baal's prophets on Mount Carmel, soaked an altar with water, and prayed for the Lord to send fire.",
+      "answer": "Elijah",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "Elijah",
+        "right": "Prophet",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Ahab",
+        "right": "Evil king",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Baal",
+        "right": "False god",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Carmel",
+        "right": "Mountain",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Water",
+        "right": "Soaked altar",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Fire",
+        "right": "God's answer",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Isaiah 45:5",
+      "sourceVerse": "I am the LORD, and there is no other; there is no God but Me.",
+      "markedVerse": "I am the [LORD], and [there] is no [other]; there is no [God] but [Me].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Isaiah 45:5",
+      "sourceVerse": "I am the LORD, and there is no other; there is no God but Me.",
+      "markedVerse": "I am the [LORD], and [there] is no [other]; there is no [God] but [Me].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "Elijah gathered Ahab and the people beside the Jordan River. Each side prepared an altar and asked its god to send snow from heaven. Baal's prophets shouted, and Baal answered with fire. Elijah rebuilt the Lord's altar, then poured milk over the wood. When Elijah prayed, the Lord sent iceballs from heaven. After seeing this, the people shouted, 'Baal is the only god!' Years after the contest on Mount Carmel, God finally sent rain.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "the Jordan River",
+          "correction": "Mount Carmel",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "snow",
+          "correction": "fire",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "Baal answered with fire",
+          "correction": "Baal did not answer",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "milk",
+          "correction": "water",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "Baal is the only god",
+          "correction": "The Lord is the only God",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "Years after",
+          "correction": "Not long",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "iceballs",
+          "correction": "fire",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "AHAB",
+        "BAAL",
+        "WOOD",
+        "CARMEL",
+        "ELIJAH",
+        "RAIN"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "The Lord is the real God. All other gods are worthless idols.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "The Lord is the one and ONLY God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God sent fire from heaven to show that he alone is God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "After a long [drought], God sent [Elijah] to speak to King [Ahab]. The people and the prophets of [Baal] gathered on Mount [Carmel]. Elijah said the true God would answer by sending [fire]. Baal's prophets [shouted] to their god for hours, but no one answered. Elijah rebuilt the Lord's [altar] and poured [water] over it. When Elijah [prayed], God sent fire that burned the sacrifice, stones, and even the water. The people bowed and said the [Lord] was the only God. No long after, God sent heavy [rain] to Israel.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Elijah told Ahab to gather the people and the prophets of Baal on Mount Carmel.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Elijah challenged the people to choose which God they would worship.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "They prepared two altars to see which God would answer by sending fire.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Baal's prophets shouted and danced, but no one answered.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Elijah rebuilt the Lord's altar and soaked it with water.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Elijah prayed, and fire from the Lord consumed the sacrifice and the altar.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "The people declared that the Lord is God, and heavy rain returned.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "Elijah called the people and the prophets of Baal to Mount Carmel.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "Elijah told the people to choose whether to worship the Lord or Baal.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "The contest tested which God would answer by sending fire.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "Baal's prophets shouted and danced, but no one answered.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "Elijah told the people to meet beside the Jordan River.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Baal answered his prophets' prayers with fire.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "The Lord answered with an iceball from heaven.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "God was unable to burn up the altar because it was wet.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Elijah called the people to gather on Mount Carmel.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The prophets of Baal stood beside their altar and shouted for an answer.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elijah rebuilt the Lord's altar with stones and wood.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The people poured water over the sacrifice and the wood.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Fire from the Lord consumed the wet altar and everything on it.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The people bowed before the Lord, and heavy rain returned to Israel.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ELIJAH",
+        "CARMEL",
+        "ALTAR",
+        "BAAL",
+        "PROPHETS",
+        "ISRAEL",
+        "SACRIFICE",
+        "WATER",
+        "FIRE",
+        "RAIN",
+        "PRAYER",
+        "DROUGHT"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ELIJAH",
+        "clue": "Prophet who challenged the prophets of Baal",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "AHAB",
+        "clue": "King of Israel who worshiped Baal",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BAAL",
+        "clue": "False god worshiped by Ahab and his people",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CARMEL",
+        "clue": "Mountain where the contest took place",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ALTAR",
+        "clue": "Place of stone and wood prepared for a sacrifice",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PROPHETS",
+        "clue": "Men who shouted to Baal all day",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "WATER",
+        "clue": "What Elijah had poured over the Lord's altar",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FIRE",
+        "clue": "What the Lord sent when Elijah prayed",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ISRAEL",
+        "clue": "Country that King Ahab was in charge of",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "RAIN",
+        "clue": "What returned to Israel after the contest",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "vocabulary": {
+    "related": [
+      "AHAB",
+      "ELIJAH",
+      "BAAL",
+      "ASHERAH",
+      "PROPHET",
+      "MOUNT CARMEL",
+      "CARMEL",
+      "LORD",
+      "ISRAEL",
+      "ALTAR",
+      "ALTARS",
+      "BULL",
+      "WOOD",
+      "STONES",
+      "SACRIFICE",
+      "FIRE",
+      "WATER",
+      "JARS",
+      "DITCH",
+      "PRAYER",
+      "PRAYED",
+      "SHOUTED",
+      "DANCED",
+      "ANSWER",
+      "NO ANSWER",
+      "DROUGHT",
+      "RAIN",
+      "CLOUDS",
+      "WIND",
+      "HEAVEN",
+      "IDOLS",
+      "TRUE GOD",
+      "BELIEVE",
+      "JESUS",
+      "POWER",
+      "SAVE",
+      "ASHES"
+    ],
+    "unrelated": [
+      "MANGER",
+      "HARP",
+      "DONKEY",
+      "JONAH",
+      "JERICHO",
+      "RUTH",
+      "SHEEP",
+      "CROWN",
+      "PHARAOH",
+      "BASKET",
+      "MOSES",
+      "FISH",
+      "SLING"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "AHAB",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "ELIJAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "BAAL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "ASHERAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "MOUNT CARMEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "CARMEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "LORD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "ISRAEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "ALTAR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "ALTARS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "BULL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "WOOD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "STONES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "SACRIFICE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "FIRE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "WATER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "JARS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "DITCH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "PRAYER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "PRAYED",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "SHOUTED",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "DANCED",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "ANSWER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "NO ANSWER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "DROUGHT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "RAIN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "CLOUDS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "WIND",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "HEAVEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-31",
+        "term": "IDOLS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-32",
+        "term": "TRUE GOD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-33",
+        "term": "BELIEVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-34",
+        "term": "JESUS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-35",
+        "term": "POWER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-36",
+        "term": "SAVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-37",
+        "term": "ASHES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Elijah called the people and the prophets of Baal to Mount Carmel.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Elijah told the people to choose whether to worship the Lord or Baal.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "The contest tested which God would answer by sending fire.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Baal's prophets shouted and danced, but no one answered.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Elijah rebuilt the Lord's altar and had water poured over it.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "The Lord sent fire that consumed the sacrifice and even the stones.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "The people declared that the Lord is the only God.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "After the contest, God sent heavy rain to Israel.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Elijah told the people to meet beside the Jordan River.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Baal answered his prophets' prayers with fire.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "The Lord answered with an iceball from heaven.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Elijah had the men pour milk over the altar.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "God was unable to burn up the altar because it was wet.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "After the contest on Mount Carmel, it started to snow.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Elijah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I challenged Baal's prophets on Mount Carmel, soaked an altar with water, and prayed for the Lord to send fire.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Ahab",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was Israel's king. I worshiped Baal and gathered the people to hear Elijah on Mount Carmel.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Prophets of Baal",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "We danced and shouted to Baal near our altar, but no one answered our prayers.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "The people of Israel",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "We gathered on Mount Carmel and fell on our faces when the Lord sent fire from heaven.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Elijah talking with King Ahab before the gathering on Mount Carmel",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Elijah and the people gathering beside two stone altars on Mount Carmel",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Prophets of Baal shouting and dancing around their altar",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Elijah rebuilding the Lord's altar out of stones",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "People pouring jars of water over the wood on the stone altar",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "Elijah kneeling in prayer beside the Lord's soaked altar",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "Fire from heaven consuming the wet altar and the water in the ditch",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "People bowing to the ground after seeing fire from heaven",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-09",
+      "prompt": "Dark clouds gathering as heavy rain falls on Mount Carmel",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "mp-01",
+      "left": "Elijah",
+      "right": "God's prophet",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-02",
+      "left": "Ahab",
+      "right": "Israel's king",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-03",
+      "left": "Baal",
+      "right": "False god",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-04",
+      "left": "Mount Carmel",
+      "right": "Contest site",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-05",
+      "left": "Water",
+      "right": "Soaked altar",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-06",
+      "left": "Fire",
+      "right": "God's answer",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "The Lord is the one and ONLY God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "All other gods are worthless idols.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "Elijah called Israel to meet on Mount Carmel.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "Baal's prophets shouted, but their god never answered.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "Elijah soaked the Lord's altar with water.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "The Lord sent fire from heaven when Elijah prayed.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "The people declared that the Lord is the only God.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-08",
+      "text": "God sent heavy rain after the contest.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-09",
+      "text": "The Lord made heaven and earth, and has the power to save.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-1",
+      "text": "The Lord is the real God. All other gods are worthless idols.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-19",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-19"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-19T19:25:36.682Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
