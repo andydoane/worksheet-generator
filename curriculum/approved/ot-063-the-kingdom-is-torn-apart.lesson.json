@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-063-the-kingdom-is-torn-apart",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 63
+  },
+  "lessonDetails": {
+    "title": "The Kingdom Is Torn Apart",
+    "scripturePassages": [
+      "1 Kings 11",
+      "1 Kings 12",
+      "Deuteronomy 6:5",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "1 Kings 11–12",
+    "bigIdeas": [
+      {
+        "text": "God wants us to worship him with ALL our heart.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "When God PROMISES to do something, he always does it.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Deuteronomy 6:5",
+      "translation": "BSB",
+      "text": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Deuteronomy 6:5",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 21
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Ahijah tearing a new robe into twelve pieces in front of Jeroboam",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did God promise to take much of the kingdom from Solomon?",
+        "correctAnswer": "Solomon worshiped other gods",
+        "choices": [
+          {
+            "text": "Solomon worshiped other gods",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Solomon's temple was ugly",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Solomon was too strong",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What did Ahijah tear as a sign that Israel would be divided?",
+        "correctAnswer": "A new robe",
+        "choices": [
+          {
+            "text": "A scroll of God's laws",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A map of the land",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A new robe",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "Who became king immediately after Solomon died?",
+        "correctAnswer": "His son Rehoboam",
+        "choices": [
+          {
+            "text": "The prophet Ahijah",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "His son Rehoboam",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "His worker Jeroboam",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Jeroboam and the people ask King Rehoboam to do?",
+        "correctAnswer": "Make their hard work easier",
+        "choices": [
+          {
+            "text": "Make their hard work easier",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Make their work even harder",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Go to war with their enemies",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "After the people asked for their work to be easier, what did Rehoboam do?",
+        "correctAnswer": "Said he'd make their work harder",
+        "choices": [
+          {
+            "text": "Listened to his people",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Asked the people for a compromise",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Said he'd make their work harder",
+            "isCorrect": true,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What happened after Rehoboam refused to listen to the people?",
+        "correctAnswer": "Ten tribes chose Jeroboam as king",
+        "choices": [
+          {
+            "text": "The people threw him a parade",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Ten tribes chose Jeroboam as king",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The people attacked Rehoboam",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "statement": "Ten tribes made Jeroboam their king.",
+      "isTrue": true,
+      "factId": "tf-08",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Deuteronomy 6:5",
+      "verse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "SHIRT",
+        "ELDERS",
+        "WORK",
+        "WIVES",
+        "WHIPS"
+      ],
+      "unrelated": [
+        "camps",
+        "sea",
+        "rooftop",
+        "mirrors",
+        "spoons"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "REHOBOAM",
+        "JEROBOAM"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "SOLOMON",
+        "AHIJAH",
+        "JEROBOAM",
+        "REHOBOAM",
+        "JUDAH"
+      ],
+      "incorrect": [
+        "Joshua",
+        "lamb",
+        "juice",
+        "rabbits",
+        "tabernacle"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "A prophet gave me ten pieces of a torn robe. Later, ten tribes left Solomon's son and made me their king.",
+      "answer": "Jeroboam",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "Solomon",
+        "right": "Worshiped idols",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Ahijah",
+        "right": "Tore robe",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Jeroboam",
+        "right": "King of 10 Tribes",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Rehoboam",
+        "right": "Solomon's son",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Old men",
+        "right": "Make work easier",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "Young men",
+        "right": "Make work harder",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Deuteronomy 6:5",
+      "sourceVerse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "markedVerse": "And you shall [love] the LORD your [God] with all your [heart] and with [all] your [soul] and with all your [strength].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Deuteronomy 6:5",
+      "sourceVerse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "markedVerse": "And you shall [love] the LORD your [God] with all your [heart] and with [all] your [soul] and with all your [strength].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "In his later years, King Solomon only worshiped the Lord God. God promised to punish his sin by completely destroying the kingdom. The prophet Ahijah tore an old belt and gave ten pieces to Jeroboam. After Solomon died, Rehoboam became king. The people asked the new king to make their work harder. Rehoboam followed the older advisers and promised to make work easier. So all twelve tribes chose to make Jeroboam their new king.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "incorrect": "only worshiped the Lord God",
+          "correction": "began to worship the false gods of his wives",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "completely destroying the kingdom",
+          "correction": "tearing most of the kingdom from his family",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "old belt",
+          "correction": "new rob",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "make their work harder",
+          "correction": "make their work easier",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "followed the older advisers and promised to make work easier",
+          "correction": "followed the younger men and announced harder work",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "all twelve tribes",
+          "correction": "ten of the tribes",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "JEROBOAM",
+        "KING",
+        "TRIBES",
+        "ROBE",
+        "REHOBOAM",
+        "KINGDOM"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-14",
+      "statement": "The ten northern tribes stayed with Rehoboam as king.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "When God PROMISES to do something, he always does it.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Deuteronomy 6:5",
+      "verse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "God wants us to worship him with ALL our heart.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God wants us to worship him with ALL our heart.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "Near the end of his life, King [Solomon] turned away from the Lord and worshiped [idols]. God promised to [divide] his kingdom after his death. The prophet [Ahijah] tore a new [robe] into twelve pieces and gave ten to [Jeroboam]. This was a picture of what would happen to Solomon's kingdom. After Solomon died, his son [Rehoboam] became king. The people begged him to make their [work] easier. The older men advised him to [serve] the people, but the younger men told him to be [harsh]. Rehoboam listened to the younger men. He told his people they would be made to work even [harder]. So ten [tribes] left him and chose Jeroboam as king.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Solomon turned from the Lord and worshiped the idols of his wives.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "God promised to take most of the kingdom from Solomon's family.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Ahijah tore a robe and gave ten pieces to Jeroboam.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Solomon died, and his son Rehoboam became king.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Jeroboam and the people asked Rehoboam to make their work easier.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Rehoboam rejected the elders' advice and announced harder work.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Ten tribes left Rehoboam and made Jeroboam their king.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "Solomon began worshiping the false gods of his wives.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "God promised to take most of the kingdom from Solomon's family.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Ahijah tore his robe to show that Israel would be divided.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "Ahijah gave Jeroboam ten torn pieces of the robe.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "Solomon worshiped only the Lord God and no other gods.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Ahijah gave all twelve robe pieces to Rehoboam.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "The kingdom split in two during the time of King Solomon.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Rehoboam told the people he would make their work easier.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Solomon bowed before an idol instead of worshiping only the Lord.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Ahijah tore a new robe to show that Israel would be divided.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Rehoboam became king after his father Solomon died.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The people asked Rehoboam to make their work easier.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Rehoboam listened to young men instead of the older advisers.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Ten tribes left and made Jeroboam their king.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "SOLOMON",
+        "JEROBOAM",
+        "REHOBOAM",
+        "AHIJAH",
+        "KINGDOM",
+        "ISRAEL",
+        "JUDAH",
+        "TRIBES",
+        "IDOLS",
+        "ROBE",
+        "ADVICE",
+        "PROMISE"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Deuteronomy 6:5",
+      "verse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "SOLOMON",
+        "clue": "King who worshiped other gods in his later years",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PROPHET",
+        "clue": "This was Ahijah's job",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JEROBOAM",
+        "clue": "Man who received ten torn pieces and later became king",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "REHOBOAM",
+        "clue": "Solomon's son who became king",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ROBE",
+        "clue": "Clothing Ahijah tore into pieces",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "TRIBES",
+        "clue": "Groups of Israel that split into two kingdoms",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ISRAEL",
+        "clue": "Name of Jeroboam's northern kingdom",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JUDAH",
+        "clue": "Name of the kingdom ruled by David's family",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "KINGDOM",
+        "clue": "This was divided because of Solomon's sin",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "IDOLS",
+        "clue": "False gods Solomon worshiped",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Deuteronomy 6:5",
+      "verse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Deuteronomy 6:5",
+      "verse": "And you shall love the LORD your God with all your heart and with all your soul and with all your strength.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "SOLOMON",
+      "REHOBOAM",
+      "JEROBOAM",
+      "AHIJAH",
+      "DAVID",
+      "KING",
+      "KINGDOM",
+      "ISRAEL",
+      "JUDAH",
+      "BENJAMIN",
+      "TRIBES",
+      "IDOLS",
+      "FALSE GODS",
+      "WIVES",
+      "HEART",
+      "WORSHIP",
+      "PROMISE",
+      "PROPHET",
+      "ROBE",
+      "SHIRT",
+      "TORN",
+      "TEN",
+      "TWELVE",
+      "WORK",
+      "ELDERS",
+      "ADVICE",
+      "SERVE",
+      "HEAVIER",
+      "WHIPS",
+      "DIVIDED",
+      "YOUNG MEN",
+      "OLDER MEN",
+      "JERUSALEM",
+      "PEOPLE",
+      "JESUS"
+    ],
+    "unrelated": [
+      "LAMB",
+      "MANGER",
+      "BOAT",
+      "CAVE",
+      "DONKEY",
+      "MOSES",
+      "RUTH",
+      "GALILEE",
+      "FISH",
+      "SHEPHERD"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "SOLOMON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "REHOBOAM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "JEROBOAM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "AHIJAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "DAVID",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "KING",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "KINGDOM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "ISRAEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "JUDAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "BENJAMIN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "TRIBES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "IDOLS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "FALSE GODS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "WIVES",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "HEART",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "WORSHIP",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "PROMISE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "ROBE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "SHIRT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "TORN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "TEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "TWELVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "WORK",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "ELDERS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "ADVICE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "SERVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "HEAVIER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "WHIPS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "DIVIDED",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-31",
+        "term": "YOUNG MEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-32",
+        "term": "OLDER MEN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-33",
+        "term": "JERUSALEM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-34",
+        "term": "PEOPLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-35",
+        "term": "JESUS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Solomon began worshiping the false gods of his wives.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "God promised to take most of the kingdom from Solomon's family.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Ahijah tore his robe to show that Israel would be divided.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Ahijah gave Jeroboam ten torn pieces of the robe.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Solomon's son Rehoboam became king after Solomon died.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "The people asked Rehoboam to make their work easier.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "The older advisers told Rehoboam to serve the people.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Ten tribes made Jeroboam their king.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Solomon worshiped only the Lord God and no other gods.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Ahijah gave all twelve robe pieces to Rehoboam.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "The kingdom split in two during the time of King Solomon.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Rehoboam told the people he would make their work easier.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Rehoboam followed the wise advice of his older advisors.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "The ten northern tribes stayed with Rehoboam as king.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Solomon",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was David's son and the king who worshiped the idols of my many wives. God said the kingdom would be torn apart.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Ahijah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was a prophet. I tore a new robe into twelve pieces and gave ten to Jeroboam to show how Israel would divide.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Jeroboam",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "A prophet gave me ten pieces of a torn robe. Later, ten tribes left Solomon's son and made me their king.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "Rehoboam",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I succeeded my father Solomon as king. I ignored the older advisers, made work harder, and lost most of the tribes.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "King Solomon bowing before a false idol",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "God speaking to Solomon about his divided kingdom",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Ahijah tearing a new robe into twelve pieces",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Ahijah giving ten pieces of the torn robe to Jeroboam",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "Rehoboam sitting on the throne after Solomon died",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "The people asking Rehoboam to make work easier",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "Older advisers giving Rehoboam kind advice",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "Younger men telling Rehoboam to increase the work",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-09",
+      "prompt": "Ten tribes leaving Rehoboam and choosing Jeroboam as king",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "mp-01",
+      "left": "Solomon",
+      "right": "Worshiped idols",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-02",
+      "left": "Ahijah",
+      "right": "Tore a robe",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-03",
+      "left": "Jeroboam",
+      "right": "Got ten pieces",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-04",
+      "left": "Rehoboam",
+      "right": "Solomon's son",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-05",
+      "left": "Older advisers",
+      "right": "Serve the people",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-06",
+      "left": "Younger men",
+      "right": "Make work harder",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "God wants us to worship him with ALL our heart.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "When God PROMISES to do something, he always does it.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "Ahijah tore his robe to show that Israel would divide.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "The older men told Rehoboam to serve the people.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "Rehoboam made hard work even harder.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "Ten tribes chose Jeroboam as their king.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "God kept his promise to David's family.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-08",
+      "text": "We should love the Lord with all our hearts.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-19",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-19"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-19T17:41:54.191Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
