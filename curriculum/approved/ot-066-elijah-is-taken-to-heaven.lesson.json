@@ -1,0 +1,1103 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-066-elijah-is-taken-to-heaven",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 66
+  },
+  "lessonDetails": {
+    "title": "Elijah Is Taken to Heaven",
+    "scripturePassages": [
+      "1 Kings 19",
+      "2 Kings 2",
+      "Acts 2:38–39"
+    ],
+    "scriptureDisplay": "1 Kings 19; 2 Kings 2",
+    "bigIdeas": [
+      {
+        "text": "God gives the gift of his Holy Spirit to everyone who believes in Jesus.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Acts 2:38-39",
+      "translation": "BSB",
+      "text": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "isExcerpt": true,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Acts 2:38-39",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 23,
+        "endWord": 46
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Elijah going to heaven in a chariot of fire",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "What did God tell Elijah to do after he fled from Jezebel?",
+        "correctAnswer": "Choose Elisha as the next prophet",
+        "choices": [
+          {
+            "text": "Lead God's people in battle",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Choose Elisha as the next prophet",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "Build a temple atop Mount Carmel",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What was Elisha doing when Elijah placed his cloak on him?",
+        "correctAnswer": "Plowing a field",
+        "choices": [
+          {
+            "text": "Fishing in the Jordan River",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Plowing a field",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "Sleeping",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What did Elisha say when Elijah told him to stay behind?",
+        "correctAnswer": "I will not leave you.",
+        "choices": [
+          {
+            "text": "Are you mad at me?",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "I will not leave you.",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "I want to go back home.",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "How did Elijah and Elisha cross the Jordan River?",
+        "correctAnswer": "The water parted when Elijah struck it.",
+        "choices": [
+          {
+            "text": "They swam across",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The water parted when Elijah struck it.",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "They built a boat",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "What did Elisha ask Elijah to give him?",
+        "correctAnswer": "A double share of his spirit",
+        "choices": [
+          {
+            "text": "His staff",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A double share of his spirit",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "His money",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What miracle did Elisha do after Elijah went to heaven?",
+        "correctAnswer": "He parted the river with his cloak.",
+        "choices": [
+          {
+            "text": "He made fire fall from the sky",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "He parted the river with his cloak.",
+            "isCorrect": true,
+            "origin": "adapted"
+          },
+          {
+            "text": "He rode a chariot of fire",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-04",
+      "statement": "Elisha refused to leave Elijah behind.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Acts 2:38-39",
+      "verse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "JEZEBEL",
+        "PLOW",
+        "FIRE",
+        "RIVER",
+        "HORSES"
+      ],
+      "unrelated": [
+        "moth",
+        "worm",
+        "pearls",
+        "brooms",
+        "apple"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "ELISHA",
+        "ELIJAH"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "ELIJAH",
+        "ELISHA",
+        "CHARIOT",
+        "JORDAN",
+        "CLOAK"
+      ],
+      "incorrect": [
+        "wilderness",
+        "fishermen",
+        "door",
+        "fleas",
+        "belt"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "clue": "I was plowing when Elijah chose me to be the next prophet. I saw God take him to heaven in a whirlwind.",
+      "answer": "Elisha",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "left": "Elijah",
+        "right": "Old prophet",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "left": "Elisha",
+        "right": "New prophet",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "left": "Jezebel",
+        "right": "Evil queen",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "left": "Fiery ride",
+        "right": "chariot",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "left": "Cloak",
+        "right": "Struck river",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "left": "Whirlwind",
+        "right": "Took Elijah up",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Acts 2:38-39",
+      "sourceVerse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "markedVerse": "you will [receive] the [gift] of the Holy [Spirit]. This [promise] belongs to you and your [children] and to [all] who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Acts 2:38-39",
+      "sourceVerse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "markedVerse": "you will [receive] the [gift] of the Holy [Spirit]. This [promise] belongs to you and your [children] and to [all] who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "King Jezebel wanted to kill Elijah. God sent Elijah to choose Elisha to become the next prophet. Elijah found Elisha fishing beside a lake. Elijah placed his own sandals on Elisha. Elisha decided to stay at home instead of following Elijah. At the Jordan River, Elijah crossed in a wooden boat. A chariot of ice appeared, and a whirlwind carried Elijah into heaven. Later, Elisha struck the river with Elijah's cloak, and the waters parted.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "incorrect": "King",
+          "correction": "Queen"
+        },
+        {
+          "incorrect": "fishing beside a lake",
+          "correction": "plowing in a field"
+        },
+        {
+          "incorrect": "sandals",
+          "correction": "cloak"
+        },
+        {
+          "incorrect": "stay at home",
+          "correction": "follow Elijah"
+        },
+        {
+          "incorrect": "in a wooden boat",
+          "correction": "on dry ground"
+        },
+        {
+          "incorrect": "of ice",
+          "correction": "of fire"
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "JORDAN",
+        "ELISHA",
+        "HORSES",
+        "ELIJAH",
+        "HEAVEN",
+        "PROPHET"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-13",
+      "statement": "Elisha asked Elijah for a triple portion of his spirit.",
+      "isTrue": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "God gives his Holy Spirit to those who believe in Him.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Acts 2:38-39",
+      "verse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "God gives the Holy Spirit to everyone who believes in Jesus.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "God gives the Holy Spirit to people who believe in Jesus.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "After Queen [Jezebel] threatened [Elijah], God told his prophet to choose [Elisha] to be the next prophet. Elijah found Elisha [plowing] in the field. Elijah placed his [cloak] around him. Elisha left his old work to follow Elijah. On their journey, Elijah repeatedly asked Elisha to [stay] behind, but Elisha would not leave. At the [Jordan] River, Elijah struck the water with his coat, and it [parted]. Elisha asked for a [double] share of Elijah's spirit. Suddenly, fiery [horses] and a chariot appeared. A [whirlwind] carried Elijah to heaven. Elisha picked up Elijah's coat and struck the river. The waters parted again, showing that God's [Spirit] was with Elisha.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "God told Elijah to choose Elisha as the next prophet.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Elijah placed his cloak on Elisha as he worked in a field.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Elisha left his work and followed Elijah on his journey.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Elisha refused to stay behind when Elijah asked him to wait.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Elijah struck the Jordan River with his cloak, and the water parted.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Elisha asked for a double share of Elijah's spirit.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "A fiery chariot appeared, and a whirlwind took Elijah to heaven.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 8,
+        "text": "Elisha picked up the cloak and parted the Jordan River again.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "God told Elijah to choose Elisha as the next prophet.",
+        "isTrue": true,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Elisha left his old work to follow Elijah.",
+        "isTrue": true,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "Elijah struck the Jordan River, and the waters parted.",
+        "isTrue": true,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-07",
+        "statement": "God took Elijah to heaven in a whirlwind.",
+        "isTrue": true,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "God told Elijah to choose Ahab as the next prophet.",
+        "isTrue": false,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "When Elijah arrived, Elisha was taking care of sheep.",
+        "isTrue": false,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Elijah and Elisha crossed the Jordan River in a boat.",
+        "isTrue": false,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "Elijah went to heaven in a chariot of snow.",
+        "isTrue": false,
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Elijah placed his cloak around Elisha as he worked in a field.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha left his plow and oxen to follow Elijah.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elijah struck the Jordan River with his cloak, and the water parted.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha asked Elijah for a double share of his spirit.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "A fiery chariot appeared, and a whirlwind took Elijah to heaven.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha used Elijah's cloak, and the Jordan River parted again.",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ELIJAH",
+        "ELISHA",
+        "JORDAN",
+        "CHARIOT",
+        "WHIRLWIND",
+        "PROPHET",
+        "JEZEBEL",
+        "JERICHO",
+        "CLOAK",
+        "SPIRIT",
+        "OXEN",
+        "HEAVEN"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Acts 2:38-39",
+      "verse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ELIJAH",
+        "clue": "The prophet taken to heaven in a whirlwind",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ELISHA",
+        "clue": "The man chosen to follow Elijah as prophet",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "QUEEN",
+        "clue": "Jezebel's job",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JORDAN",
+        "clue": "The river both prophets crossed on dry ground",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CLOAK",
+        "clue": "Garment Elijah used to part the water",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HORSES",
+        "clue": "Fiery creatures that pulled the chariot",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "OXEN",
+        "clue": "Animals Elisha worked with in the field",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CHARIOT",
+        "clue": "A fiery vehicle that took Elijah to heaven",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SPIRIT",
+        "clue": "Elisha asked for a double share of this",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HEAVEN",
+        "clue": "Where Elijah was taken",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Acts 2:38-39",
+      "verse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Acts 2:38-39",
+      "verse": "you will receive the gift of the Holy Spirit. This promise belongs to you and your children and to all who are far off—",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "ELIJAH",
+      "ELISHA",
+      "JORDAN",
+      "CHARIOT",
+      "WHIRLWIND",
+      "PROPHET",
+      "BETHEL",
+      "JERICHO",
+      "CLOAK",
+      "SPIRIT",
+      "OXEN",
+      "HEAVEN",
+      "COAT",
+      "PLOW",
+      "HORSES",
+      "RIVER",
+      "JEZEBEL",
+      "FIRE",
+      "FIELD",
+      "JOURNEY"
+    ],
+    "unrelated": [
+      "CROWN",
+      "SHEEP",
+      "BASKET",
+      "CAMEL",
+      "GRAPES",
+      "DOVE",
+      "TENT",
+      "WELL",
+      "BREAD",
+      "SWORD",
+      "VINEYARD",
+      "LION",
+      "FISH",
+      "SANDALS"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "ELIJAH",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "ELISHA",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "JORDAN",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "CHARIOT",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "WHIRLWIND",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "BETHEL",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "JERICHO",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "CLOAK",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "SPIRIT",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "OXEN",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "HEAVEN",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "COAT",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "PLOW",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "HORSES",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "RIVER",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "JEZEBEL",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "FIRE",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "FIELD",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "JOURNEY",
+        "scope": "story",
+        "origin": "adapted",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God told Elijah to choose Elisha as the next prophet.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Elijah placed his cloak on Elisha while he was plowing.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Elisha left his old work to follow Elijah.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Elisha refused to leave Elijah behind.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Elijah struck the Jordan River, and the waters parted.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Elisha asked for a double share of Elijah's spirit.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "God took Elijah to heaven in a whirlwind.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Elisha used Elijah's cloak to part the Jordan River.",
+      "isTrue": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Queen Jezebel praised Elijah for defeating Baal.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "God told Elijah to choose Ahab as the next prophet.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "When Elijah arrived, Elisha was taking care of sheep.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Elijah and Elisha crossed the Jordan River in a boat.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Elisha asked Elijah for a triple portion of his spirit.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Elijah went to heaven in a chariot of snow.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Elijah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I served as a prophet, chose Elisha to follow me, and was taken to heaven in a whirlwind.",
+          "origin": "adapted",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Elisha",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was plowing when Elijah chose me. I followed him, asked for a double share, and used his cloak at the river.",
+          "origin": "adapted",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Jezebel",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was the queen who threatened to kill Elijah after the contest on Mount Carmel.",
+          "origin": "adapted",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Elijah putting his cloak on Elisha while Elisha works in a field",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Elisha leaving his plow and oxen to follow Elijah",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Elijah striking the Jordan River and parting the water",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Elisha asking Elijah for a double share of his spirit",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "fiery horses and a chariot appearing as Elijah rises in a whirlwind",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "Elisha using Elijah's cloak to part the Jordan River again",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Elijah",
+      "right": "Older prophet",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Elisha",
+      "right": "Next prophet",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Jezebel",
+      "right": "Threatened Elijah",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Jordan River",
+      "right": "Parted waters",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Cloak",
+      "right": "Struck the river",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "Whirlwind",
+      "right": "Took Elijah up",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "God gives the gift of his Holy Spirit to everyone who believes in Jesus.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "God gives his Holy Spirit to believers.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "God was with Elisha, just as he was with Elijah.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "The Holy Spirit helps believers follow God.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-1",
+      "text": "God gives his Holy Spirit to those who believe in Him.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-2",
+      "text": "God gives the Holy Spirit to everyone who believes in Jesus.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-19",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-19"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-19T19:43:31.339Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
