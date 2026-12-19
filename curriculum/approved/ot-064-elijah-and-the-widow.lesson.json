@@ -1,0 +1,1294 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-064-elijah-and-the-widow",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 64
+  },
+  "lessonDetails": {
+    "title": "Elijah and the Widow",
+    "scripturePassages": [
+      "1 Kings 16:29–33",
+      "1 Kings 17",
+      "Psalm 96:5",
+      "Psalm 119:160",
+      "Numbers 23:19"
+    ],
+    "scriptureDisplay": "1 Kings 17",
+    "bigIdeas": [
+      {
+        "text": "The Lord God is the only real God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "The word of the Lord is always true.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Numbers 23:19",
+      "translation": "BSB",
+      "text": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "isExcerpt": true,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "bsbSource": {
+        "reference": "Numbers 23:19",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 19
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Elijah sitting beside a brook as ravens bring him bread and meat",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did God send Elijah to tell Ahab that the rain would stop?",
+        "correctAnswer": "To show the Lord ruled the rain, not Baal",
+        "choices": [
+          {
+            "text": "To show the Lord ruled the rain, not Baal",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To reward Ahab for worshiping Baal",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To play a trick on Ahab",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "How did God feed Elijah while he stayed by the stream?",
+        "correctAnswer": "Ravens brought him bread and meat",
+        "choices": [
+          {
+            "text": "Ravens brought him bread and meat",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Chickens laid eggs for him",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Bears brought him burgers",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "Where did God send Elijah after the brook dried up?",
+        "correctAnswer": "To a widow who would feed him",
+        "choices": [
+          {
+            "text": "To a widow who would feed him",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To a cave where he could rest",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To the palace of King Ahab",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did the widow say she had left to eat?",
+        "correctAnswer": "A little flour and olive oil",
+        "choices": [
+          {
+            "text": "A little flour and olive oil",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Several loaves of fresh bread",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A large pile of meat",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "How did God provide food for Elijah and the widow?",
+        "correctAnswer": "Her flour and oil did not run out",
+        "choices": [
+          {
+            "text": "Her flour and oil did not run out",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "The brook filled with fish",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Ravens fed everyone in her house",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What happened when Elijah prayed for the widow's son?",
+        "correctAnswer": "God gave the boy his life back",
+        "choices": [
+          {
+            "text": "God gave the boy his life back",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Rain began to fall across Israel",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "The boy went to heaven",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ],
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-07",
+      "statement": "God kept the widow's flour and oil from running out.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "MEAT",
+        "STICKS",
+        "JUG",
+        "LORD",
+        "WATER"
+      ],
+      "unrelated": [
+        "moth",
+        "cricket",
+        "smoke",
+        "village",
+        "butter"
+      ],
+      "unrelatedOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "ELIJAH",
+        "AHAB"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "ELIJAH",
+        "BROOK",
+        "RAVENS",
+        "FLOUR",
+        "WIDOW"
+      ],
+      "incorrect": [
+        "Elizabeth",
+        "cloth",
+        "roof",
+        "crocodile",
+        "pickaxe"
+      ],
+      "incorrectOrigin": "suggested",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I warned a king that rain would stop. Ravens fed me beside a brook, and I prayed for a widow's son to live.",
+      "answer": "Elijah",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "mp-01",
+        "left": "Ahab",
+        "right": "Evil king",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-02",
+        "left": "Elijah",
+        "right": "Prophet",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-03",
+        "left": "Ravens",
+        "right": "Brought food",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-04",
+        "left": "Baal",
+        "right": "false god",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-05",
+        "left": "Widow",
+        "right": "Shared flour",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mp-06",
+        "left": "israel",
+        "right": "no rain",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Numbers 23:19",
+      "sourceVerse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "markedVerse": "[God] is not a [man], that He should [lie], or a son of [man], that He should [change] His [mind].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Numbers 23:19",
+      "sourceVerse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "markedVerse": "[God] is not a [man], that He should [lie], or a son of [man], that He should [change] His [mind].",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "King Ahab worshiped the Lord alone. God sent Moses to warn him that there would be no rain. At a brook, chickens brought Elijah bread and meat. When the brook dried up, Elijah went to live with a queen. She said she had plenty of food to share. When she made bread for Elijah, her flour and oil ran out. Later, her son became sick and died. Elijah refused to do anything to help her out.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "the Lord alone",
+          "correction": "Baal",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "Moses",
+          "correction": "Elijah",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "chickens",
+          "correction": "ravens",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "a queen",
+          "correction": "a widow",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "plenty of food",
+          "correction": "only a little flour and oil",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "ran out",
+          "correction": "did not run out",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        },
+        {
+          "incorrect": "refused to do anything",
+          "correction": "prayed",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "AHAB",
+        "BAAL",
+        "OIL",
+        "BREAD",
+        "ELIJAH",
+        "RAVENS"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-12",
+      "statement": "The widow's flour and oil ran out after Elijah ate.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "The word of the Lord is always true.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "The Lord God is the only real God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Ravens brought Elijah bread and meat beside the brook.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "King [Ahab] worshiped the false god Baal. God sent [Elijah] to warn the evil king that there would be no [rain] in Israel. Elijah hid by a [brook], where God sent [ravens] to bring him bread and meat. When the water dried up, God sent Elijah to a [widow]. She had very little [flour] and [oil] left. Elijah told her to make bread for him first. When she did what Elijah asked, God kept her flour and oil from running [empty]. Later the widow's [son] grew sick and died. Elijah [prayed] that God would give him life again. God answered, and the boy came back to [life]. ",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Ahab and Jezebel worshiped Baal rather than the Lord.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Elijah told King Ahab that there would be no more rain until he said so.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Elijah hid by a brook, and ravens brought him bread and meat.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "After the brook dried up, God sent Elijah to a widow.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "God kept the widow's flour and oil from running out.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "The widow's son became sick and died.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Elijah prayed, and God brought the boy back to life.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "King Ahab worshiped Baal instead of the Lord.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "Elijah warned Ahab that the rain would stop.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "God sent ravens to bring Elijah bread and meat.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "God sent Elijah to a widow after the brook dried up.",
+        "isTrue": true,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-09",
+        "statement": "Ahab tore down the temple of Baal to honor the Lord.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Sheep brought Elijah bread and meat beside the brook.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "The widow had plenty of food for Elijah and her son.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "God sent Elijah to tell Ahab it would not snow in Israel.",
+        "isTrue": false,
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Ahab and Jezebel worshiped the false god Baal.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elijah warned Ahab that the rain would stop.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Ravens brought bread and meat to Elijah beside the brook.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elijah met a widow with a little flour and oil.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The widow kept finding flour and oil in her jars.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elijah prayed, and God brought the widow's son back to life.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ELIJAH",
+        "JEZEBEL",
+        "RAVENS",
+        "BROOK",
+        "WIDOW",
+        "FLOUR",
+        "DROUGHT",
+        "PRAYER",
+        "MIRACLE",
+        "AHAB",
+        "PROMISE",
+        "RAIN"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ELIJAH",
+        "clue": "Prophet who warned Ahab that the rain would stop",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "AHAB",
+        "clue": "King of Israel who worshiped Baal",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BAAL",
+        "clue": "False god worshiped by Ahab and Jezebel",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "RAVENS",
+        "clue": "Birds God sent to bring Elijah food",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BREAD",
+        "clue": "What the ravens brought to Elijah",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "WIDOW",
+        "clue": "Woman whose husband had died",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FLOUR",
+        "clue": "Powder the widow used to make bread",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PRAYED",
+        "clue": "What Elijah did when the widow's son died",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DROUGHT",
+        "clue": "A long time without rain",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "MIRACLE",
+        "clue": "Amazing wonder only God can do",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "ELIJAH",
+      "AHAB",
+      "JEZEBEL",
+      "BAAL",
+      "IDOLS",
+      "LORD",
+      "PROPHET",
+      "DROUGHT",
+      "RAIN",
+      "BROOK",
+      "KERITH",
+      "RAVENS",
+      "BREAD",
+      "MEAT",
+      "WATER",
+      "WIDOW",
+      "SON",
+      "ZAREPHATH",
+      "FLOUR",
+      "OIL",
+      "JAR",
+      "JUG",
+      "STICKS",
+      "FOOD",
+      "HUNGER",
+      "MIRACLE",
+      "PRAYER",
+      "LIFE",
+      "PROMISE",
+      "TRUE",
+      "PSALM",
+      "JESUS",
+      "BELIEVE",
+      "RESCUE"
+    ],
+    "unrelated": [
+      "MANGER",
+      "HARP",
+      "DONKEY",
+      "CAVE",
+      "SHEPHERD",
+      "PHARAOH",
+      "TABERNACLE",
+      "JOSEPH",
+      "BETHLEHEM",
+      "SLING"
+    ],
+    "entries": [
+      {
+        "id": "voc-01",
+        "term": "ELIJAH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-02",
+        "term": "AHAB",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-03",
+        "term": "JEZEBEL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-04",
+        "term": "BAAL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-05",
+        "term": "IDOLS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-06",
+        "term": "LORD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-07",
+        "term": "PROPHET",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-08",
+        "term": "DROUGHT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-09",
+        "term": "RAIN",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-10",
+        "term": "BROOK",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-11",
+        "term": "KERITH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-12",
+        "term": "RAVENS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-13",
+        "term": "BREAD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-14",
+        "term": "MEAT",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-15",
+        "term": "WATER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-16",
+        "term": "WIDOW",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-17",
+        "term": "SON",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-18",
+        "term": "ZAREPHATH",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-19",
+        "term": "FLOUR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-20",
+        "term": "OIL",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-21",
+        "term": "JAR",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-22",
+        "term": "JUG",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-23",
+        "term": "STICKS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-24",
+        "term": "FOOD",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-25",
+        "term": "HUNGER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-26",
+        "term": "MIRACLE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-27",
+        "term": "PRAYER",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-28",
+        "term": "LIFE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-29",
+        "term": "PROMISE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-30",
+        "term": "TRUE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-31",
+        "term": "PSALM",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-32",
+        "term": "JESUS",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-33",
+        "term": "BELIEVE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "voc-34",
+        "term": "RESCUE",
+        "scope": "story",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "King Ahab worshiped Baal instead of the Lord.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Elijah warned Ahab that the rain would stop.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "God sent ravens to bring Elijah bread and meat.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Elijah drank water from a brook while he hid.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "God sent Elijah to a widow after the brook dried up.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "The widow had only a little flour and oil left.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "God kept the widow's flour and oil from running out.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "God brought the widow's son back to life after Elijah prayed.",
+      "isTrue": true,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Ahab tore down the temple of Baal to honor the Lord.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Sheep brought Elijah bread and meat beside the brook.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "The widow had plenty of food for Elijah and her son.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "The widow's flour and oil ran out after Elijah ate.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "When the widow's son died, Elijah ran away.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "God sent Elijah to tell Ahab it would not snow in Israel.",
+      "isTrue": false,
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Ahab",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I ruled the northern kingdom of Israel and worshiped Baal with my wife Jezebel, angering the Lord.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-02",
+      "name": "Jezebel",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I was Ahab's wife. My family worshiped Baal, and my husband joined me in worshiping this false god.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-03",
+      "name": "Elijah",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I warned a king that rain would stop. Ravens fed me beside a brook, and I prayed for a widow's son to live.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-04",
+      "name": "Widow",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I had almost no flour or oil for my son. God fed our family, and later Elijah prayed for my son to live.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "ch-05",
+      "name": "Widow's son",
+      "scope": "story",
+      "clues": [
+        {
+          "text": "I became sick and died. Elijah prayed to God, and I was brought back to life and returned to my mother.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "King Ahab and Queen Jezebel worshiping a statue of Baal",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Elijah speaking to King Ahab about the coming drought",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Ravens bringing Elijah bread and meat beside a small brook",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Elijah drinking water from a brook as ravens fly overhead",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-05",
+      "prompt": "The widow gathering sticks near the town gate",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-06",
+      "prompt": "The widow showing Elijah a small jar of flour and jug of oil",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-07",
+      "prompt": "The widow making bread while her flour and oil remain",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-08",
+      "prompt": "Elijah praying beside the widow's sick son",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-09",
+      "prompt": "The widow embracing her son after God restores his life",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "mp-01",
+      "left": "Ahab",
+      "right": "Worshiped Baal",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-02",
+      "left": "Elijah",
+      "right": "Warned the king",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-03",
+      "left": "Ravens",
+      "right": "Brought food",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-04",
+      "left": "Brook",
+      "right": "Provided water",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-05",
+      "left": "Widow",
+      "right": "Shared her flour",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "mp-06",
+      "left": "The Lord",
+      "right": "Raised the boy",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "The Lord God is the only real God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "The word of the Lord is always true.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-03",
+      "text": "God told Elijah to warn Ahab that the rain would stop.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-04",
+      "text": "Ravens brought Elijah bread and meat beside the brook.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-05",
+      "text": "God provided flour and oil for the widow.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-06",
+      "text": "The Lord raised the widow's son when Elijah prayed.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-07",
+      "text": "The widow learned that the word of the Lord was true.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-08",
+      "text": "God keeps every promise he makes.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-19",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-19"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-19T19:12:10.475Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
