@@ -6,7 +6,7 @@
     "lessonNumber": 3
   },
   "lessonDetails": {
-    "title": "THE BIRTH OF JESUS",
+    "title": "The Birth of Jesus",
     "scripturePassages": [
       "Luke 2",
       "Romans 15:4"
@@ -782,6 +782,24 @@
       "teacherReviewRequired": true,
       "id": "scene-01",
       "prompt": "Mary and Joseph with baby Jesus lying in a manger"
+    },
+        {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-02",
+      "prompt": "Mary and Joseph traveling to Bethlehem"
+    },
+        {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-03",
+      "prompt": "an angel appearing to frightened shepherds"
+    },
+        {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-04",
+      "prompt": "the shepherds gathered around the manger"
     }
   ],
   "matchingPairs": [
