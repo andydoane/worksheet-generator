@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "id": "nt-001-zechariah-and-elizabeth",
+  "curriculum": {
+    "series": "NT",
+    "lessonNumber": 1
+  },
+  "lessonDetails": {
+    "title": "Zechariah and Elizabeth",
+    "scripturePassages": [
+      "Luke 1",
+      "Numbers 23:19a"
+    ],
+    "scriptureDisplay": "Luke 1",
+    "bigIdeas": [
+      {
+        "text": "God always means what he says.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Numbers 23:19",
+      "translation": "BSB",
+      "text": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "isExcerpt": true,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Numbers 23:19",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 19
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "the angel Gabriel appearing to Zechariah in the temple",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did Zechariah have trouble believing Gabriel's message?",
+        "correctAnswer": "He and Elizabeth were very old.",
+        "choices": [
+          {
+            "text": "He and Elizabeth were very old.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He couldn't hear.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Elizabeth already had many children.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Who would fill John even before he was born?",
+        "correctAnswer": "The Holy Spirit",
+        "choices": [
+          {
+            "text": "The Holy Spirit",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "The angel Gabriel",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "The angel Michael",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "How did Zechariah communicate when he came out of the temple?",
+        "correctAnswer": "By making gestures",
+        "choices": [
+          {
+            "text": "By making gestures",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "By whispering quietly",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "By writing a letter",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Elizabeth's neighbors do when her baby was born?",
+        "correctAnswer": "They celebrated with her.",
+        "choices": [
+          {
+            "text": "They celebrated with her.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "They laughed at her.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "They stayed away from her.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "What did the people want to name Elizabeth's baby?",
+        "correctAnswer": "Zechariah",
+        "choices": [
+          {
+            "text": "Zechariah",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Gabriel",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Jesus",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What was Zechariah's job?",
+        "correctAnswer": "A priest",
+        "choices": [
+          {
+            "text": "A priest",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "A king",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "A soldier",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-04",
+      "statement": "The angel said John would prepare people for Jesus.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Angel",
+        "baby",
+        "silence",
+        "Elizabeth",
+        "Zechariah"
+      ],
+      "unrelated": [
+        "lightning",
+        "streams",
+        "net",
+        "singer",
+        "blankets"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "GABRIEL",
+        "ELIZABETH"
+      ],
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Zechariah",
+        "Elizabeth",
+        "Gabriel",
+        "John",
+        "incense"
+      ],
+      "incorrect": [
+        "Jonah",
+        "Pharaoh",
+        "Bethlehem",
+        "slingshot",
+        "manna"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I was a priest who doubted an angel's message. I could not speak again until I wrote down my son's name.",
+      "answer": "Zechariah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Zechariah",
+        "right": "Couldn't speak",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Elizabeth",
+        "right": "John's mom",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Gabriel",
+        "right": "Angel",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Mary",
+        "right": "Jesus' mom",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-06",
+        "left": "John",
+        "right": "Jumped for joy",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Numbers 23:19",
+      "markedVerse": "[God] is not a [man], that He should [lie], or a [son] of man, that He should [change] His [mind].",
+      "sourceVerse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Numbers 23:19",
+      "markedVerse": "[God] is not a [man], that He should [lie], or a [son] of man, that He should [change] His [mind].",
+      "sourceVerse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "Zechariah was a young priest. An angel appeared to him in the palace and said Elizabeth would have a baby girl. Zechariah doubted the angel and could not see. Elizabeth became pregnant. When Mary visited Elizabeth, baby John jumped for fear inside her. After John was born, Zechariah whispered the baby's name. When Zechariah could speak again, he complained to God.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "young",
+          "correction": "old"
+        },
+        {
+          "incorrect": "palace",
+          "correction": "temple"
+        },
+        {
+          "incorrect": "girl",
+          "correction": "boy"
+        },
+        {
+          "incorrect": "see",
+          "correction": "speak"
+        },
+        {
+          "incorrect": "fear",
+          "correction": "joy"
+        },
+        {
+          "incorrect": "whispered",
+          "correction": "wrote down"
+        },
+        {
+          "incorrect": "complained to",
+          "correction": "gave praise to"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "ZECHARIAH",
+        "ELIZABETH",
+        "JOHN",
+        "GABRIEL",
+        "JESUS",
+        "TEMPLE"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-08",
+      "statement": "Zechariah praised God as soon as he could speak again.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "God always means what he says.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "God always means what he says.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Elizabeth became pregnant in her old age, just like the angel said.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "Zechariah was an old [priest]. His wife, [Elizabeth], was unable to have a baby. One day, Zechariah met an [angel] inside the [temple]. The angel told him that Elizabeth would have a [baby] who would prepare the Lord's way. When Zechariah doubted, the angel said he wouldn't be able to [speak] until John was born. Elizabeth soon became [pregnant], just like the angel said. When [Mary] visited Elizabeth, baby John jumped for joy inside her because [Jesus] was near. Elizabeth gave birth to a baby boy, and all her [neighbors] rejoiced with her. The people wanted to name the baby after his father, but Zechariah wrote down the name [John]. Right away, Zechariah could speak again and gave [praise] to God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Zechariah was an old priest. His wife, Elizabeth, was unable to have a baby.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "An angel told Zechariah inside the temple that Elizabeth would have a baby who would prepare the Lord’s way.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "When Zechariah doubted, the angel said he wouldn't be able to speak until John was born.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Elizabeth soon became pregnant, just like the angel said.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "When Mary visited Elizabeth, baby John jumped for joy inside her because Jesus was near.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Elizabeth gave birth to a baby boy. All her neighbors rejoiced with her.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "After Zechariah wrote down the baby’s name, he could speak. Right away, he gave praise to God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-09",
+        "statement": "Zechariah and Elizabeth were young when God promised them a baby.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-02",
+        "statement": "Zechariah was chosen to burn incense in the temple.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "The angel Gabriel told Zechariah that Elizabeth would have a baby boy.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Zechariah could not walk because he did not believe the angel.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-06",
+        "statement": "Baby John jumped for joy inside Elizabeth when Mary visited.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "Zechariah whispered John's name.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Zechariah went into the temple to burn incense.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The angel Gabriel told Zechariah that Elizabeth would have a baby boy.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Zechariah came out of the temple and made gestures because he could not speak.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "When Mary greeted Elizabeth, baby John jumped for joy inside Elizabeth.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elizabeth gave birth to a baby boy, and her neighbors rejoiced with her.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Zechariah wrote down John's name and was able to speak and praise God again.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ZECHARIAH",
+        "ELIZABETH",
+        "JOHN",
+        "GABRIEL",
+        "MARY",
+        "JESUS",
+        "PRIEST",
+        "TEMPLE",
+        "INCENSE",
+        "HOLY SPIRIT",
+        "PROMISE",
+        "PRAISE"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ZECHARIAH",
+        "clue": "The old priest who could not speak after doubting God's message.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ELIZABETH",
+        "clue": "She became pregnant even though she was very old.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "GABRIEL",
+        "clue": "The angel who delivered God's message to Zechariah.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JOHN",
+        "clue": "The miracle baby who would prepare people for the Lord.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "MARY",
+        "clue": "She visited Elizabeth while carrying baby Jesus.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "TEMPLE",
+        "clue": "The special building where Zechariah met an angel.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "INCENSE",
+        "clue": "Zechariah was chosen to burn this sweet-smelling substance.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HOLY SPIRIT",
+        "clue": "John would be filled with _____ even before he was born.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JOY",
+        "clue": "Baby John jumped for _____ when Jesus was near.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "PRAISE",
+        "clue": "Zechariah gave _____ to God when he could speak again.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Numbers 23:19",
+      "verse": "God is not a man, that He should lie, or a son of man, that He should change His mind.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "ZECHARIAH",
+      "ELIZABETH",
+      "JOHN",
+      "GABRIEL",
+      "MARY",
+      "JESUS",
+      "PRIEST",
+      "TEMPLE",
+      "INCENSE",
+      "HOLY SPIRIT",
+      "PROMISE",
+      "PRAISE",
+      "Angel",
+      "baby",
+      "silence",
+      "neighbors",
+      "prophet"
+    ],
+    "unrelated": [
+      "Noah",
+      "ark",
+      "Goliath",
+      "lions",
+      "Jericho",
+      "Jonah",
+      "Pharaoh",
+      "Bethlehem",
+      "slingshot",
+      "manna"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Zechariah and Elizabeth were old when God promised them a baby.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Zechariah was chosen to burn incense in the temple.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "The angel Gabriel told Zechariah that Elizabeth would have a baby boy.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "The angel said John would prepare people for Jesus.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Zechariah could not speak because he did not believe the angel.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Baby John jumped for joy inside Elizabeth when Mary visited.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Zechariah wrote down John's name.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Zechariah praised God as soon as he could speak again.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Zechariah and Elizabeth were young when God promised them a baby.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Zechariah was chosen to burn incense on a mountaintop.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "The angel Gabriel told Zechariah that Elizabeth would have a baby girl.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Zechariah could not walk because he did not believe the angel.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Baby Jesus jumped for joy inside Mary when she visited Elizabeth.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Zechariah whispered John's name.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Zechariah",
+      "clues": [
+        {
+          "text": "I was a priest who doubted an angel's message. I could not speak again until I wrote down my son's name.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "the angel Gabriel appearing to Zechariah in the temple",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Zechariah making gestures to the people outside the temple",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Mary visiting Elizabeth while they were both pregnant",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Zechariah writing down the name John",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Zechariah",
+      "right": "Priest",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Elizabeth",
+      "right": "John's mother",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Gabriel",
+      "right": "Angel",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Mary",
+      "right": "Jesus' mother",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Temple",
+      "right": "Incense",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "John",
+      "right": "Prepare the way",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "God always means what he says.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "Elizabeth soon became pregnant, just like the angel said.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-21",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-21"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-21T20:24:10.677Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
