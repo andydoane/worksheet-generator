@@ -1,0 +1,883 @@
+{
+  "schemaVersion": 1,
+  "id": "nt-002-an-angel-visits-mary-and-joseph",
+  "curriculum": {
+    "series": "NT",
+    "lessonNumber": 2
+  },
+  "lessonDetails": {
+    "title": "An Angel Visits Mary and Joseph",
+    "scripturePassages": [
+      "Luke 1",
+      "Matthew 1",
+      "Isaiah 7:14"
+    ],
+    "scriptureDisplay": "Luke 1; Matthew 1",
+    "bigIdeas": [
+      {
+        "text": "Jesus was the promised messiah, born to save us from our sins.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Matthew 1:21",
+      "translation": "BSB",
+      "text": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "isExcerpt": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "BSB",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Matthew 1:21",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 24
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Gabriel telling Mary that she would have a baby named Jesus",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "How long did Gabriel say Jesus would rule as king?",
+        "correctAnswer": "Forever",
+        "choices": [
+          {
+            "text": "Forever",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "40 years",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "12 years",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Why did Mary wonder how she could have a baby?",
+        "correctAnswer": "She was a virgin.",
+        "choices": [
+          {
+            "text": "She was a virgin.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "She was very old.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "She was too sick.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What did Mary say after Gabriel explained how she would have a baby?",
+        "correctAnswer": "May it happen as you said.",
+        "choices": [
+          {
+            "text": "May it happen as you said.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Please choose someone else.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "I need more time to decide.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Joseph first plan to do when he learned Mary was pregnant?",
+        "correctAnswer": "Divorce her quietly",
+        "choices": [
+          {
+            "text": "Divorce her quietly",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Marry her right away",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Put her to shame in public",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "What clue did Isaiah give about the promised Messiah?",
+        "correctAnswer": "He would be born to a virgin.",
+        "choices": [
+          {
+            "text": "He would be born to a virgin.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He would be born to a queen.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He would be born to an elderly woman.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "Why is Jesus called the God-Man?",
+        "correctAnswer": "He is both fully God and fully human.",
+        "choices": [
+          {
+            "text": "He is both fully God and fully human.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He is both an angel and a human.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He is a human who became God.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-08",
+      "statement": "Jesus was born to save us from our sins.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Matthew 1:21",
+      "verse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Nazareth",
+        "Isaiah",
+        "divorce",
+        "God-Man",
+        "Elizabeth"
+      ],
+      "unrelated": [
+        "Noah",
+        "Goliath",
+        "Egypt",
+        "lions",
+        "manna"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "unscrambleWords": {
+      "answers": [
+        "MARY",
+        "JOSEPH"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Mary",
+        "Joseph",
+        "Gabriel",
+        "Holy Spirit",
+        "Messiah"
+      ],
+      "incorrect": [
+        "Moses",
+        "Jonah",
+        "Jericho",
+        "rainbow",
+        "golden calf"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I planned to end my promise to marry Mary, but an angel visited me in a dream and told me to marry her.",
+      "answer": "Joseph",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Gabriel",
+        "right": "Angel",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Mary",
+        "right": "Jesus' mother",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Joseph",
+        "right": "Dream",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "David",
+        "right": "King",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-05",
+        "left": "Isaiah",
+        "right": "Prophet",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-06",
+        "left": "Messiah",
+        "right": "Promised Savior",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Matthew 1:21",
+      "markedVerse": "She will give [birth] to a [Son], and you are to give Him the name [Jesus], because He will [save] His [people] from their [sins].”",
+      "sourceVerse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Matthew 1:21",
+      "markedVerse": "She will give [birth] to a [Son], and you are to give Him the name [Jesus], because He will [save] His [people] from their [sins].”",
+      "sourceVerse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "God sent Gabriel to visit Mary in Bethlehem. Gabriel told Mary to name her baby John. Her son would be a king like Moses and would rule for ten years. Mary refused to believe Gabriel's message. When Joseph learned Mary was pregnant, he planned to divorce her quietly. An angel appeared to Joseph while he worked and explained that Mary's baby was from the Holy Spirit. The angel said Jesus would save his people from hunger. Joseph obeyed and married Mary.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Bethlehem",
+          "correction": "Nazareth"
+        },
+        {
+          "incorrect": "John",
+          "correction": "Jesus"
+        },
+        {
+          "incorrect": "Moses ",
+          "correction": "David"
+        },
+        {
+          "incorrect": "for ten years",
+          "correction": "forever"
+        },
+        {
+          "incorrect": "refused to believe",
+          "correction": "believed"
+        },
+        {
+          "incorrect": "while he worked",
+          "correction": "a dream"
+        },
+        {
+          "incorrect": "hunger",
+          "correction": "their sins"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "MARY",
+        "JOSEPH",
+        "GABRIEL",
+        "JESUS",
+        "ANGEL",
+        "MESSIAH"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-04",
+      "statement": "Mary became pregnant by the power of the Holy Spirit.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Jesus was the promised Messiah, born to save us from our sins.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Matthew 1:21",
+      "verse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "Jesus was the promised messiah, born to save us from our sins.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Jesus was the promised messiah, born to save us from our sins.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "God sent the angel [Gabriel] to tell a young woman named [Mary] that she would have a son. Gabriel told Mary to name her baby [Jesus]. Her child would be the Son of the Most High God and a king like [David]. He would rule [forever]. Mary asked how this could happen since she was a [virgin]. Gabriel explained that the Holy [Spirit] would come to her, so her child would be the Son of God. Mary trusted God and said, “May this happen just like you said it would.” When [Joseph] saw that Mary was pregnant, he planned to [divorce] her quietly. In a [dream], an angel told Joseph to marry Mary because her child was from the Holy Spirit. The angel explained that Jesus would save his people from their [sins]. Joseph obeyed the angel and took Mary home as his wife. Jesus was the promised [Messiah] God's people had been waiting for.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "God sent the angel Gabriel to tell a young woman named Mary that she would have a son.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Gabriel told Mary, “Your child will be Son of the Most High God and a king like David.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Mary asked, “How can this happen, since I am a virgin?”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Gabriel said, “The Holy Spirit will come to you. So, your child will be the Son of God.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Mary said, “May this happen just like you said it would.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "When he saw that Mary was pregnant, Joseph planned to divorce her quietly.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "In a dream, an angel told Joseph to marry Mary because her child was from the Holy Spirit.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 8,
+        "text": "Joseph obeyed the angel and took Mary home as his wife.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "God sent the angel Gabriel to visit Mary.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Gabriel told Mary to name her baby John.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Jesus would be a king like David.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Mary refused to believe the message Gabriel gave her.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-06",
+        "statement": "An angel appeared to Joseph in a dream.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "Joseph disobeyed the angel and divorced Mary.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "God sent the angel Gabriel to tell Mary that she would have a son.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Gabriel told Mary that Jesus would be a great king who would rule forever.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Mary asked Gabriel how she could have a baby since she was a virgin.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Gabriel explained that Mary would have a baby by the power of the Holy Spirit.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "An angel appeared to Joseph in a dream and told him to marry Mary.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Joseph obeyed the angel and took Mary home as his wife.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "MARY",
+        "JOSEPH",
+        "GABRIEL",
+        "JESUS",
+        "ANGEL",
+        "MESSIAH",
+        "HOLY SPIRIT",
+        "SON OF GOD",
+        "DREAM",
+        "VIRGIN",
+        "KING DAVID",
+        "SAVIOR"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Matthew 1:21",
+      "verse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "MARY",
+        "clue": "The young woman God chose to be Jesus' mother.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "GABRIEL",
+        "clue": "The angel God sent to tell Mary she would have a son.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JOSEPH",
+        "clue": "Who planned to divorce Mary quietly?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "The name Mary was told to give her baby.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DAVID",
+        "clue": "Jesus would be a great king like this giant-slayer.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DREAM",
+        "clue": "How did Joseph receive a message from an angel while he slept?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HOLY SPIRIT",
+        "clue": "By whose power did Mary become pregnant?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "VIRGIN",
+        "clue": "Isaiah foretold that the Messiah would be born to a _____.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FOREVER",
+        "clue": "How long would Jesus rule as king?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "MESSIAH",
+        "clue": "God's people had waited many years for this promised Savior.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Matthew 1:21",
+      "verse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Matthew 1:21",
+      "verse": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "MARY",
+      "JOSEPH",
+      "GABRIEL",
+      "JESUS",
+      "ANGEL",
+      "MESSIAH",
+      "HOLY SPIRIT",
+      "SON OF GOD",
+      "DREAM",
+      "VIRGIN",
+      "KING DAVID",
+      "SAVIOR",
+      "Nazareth",
+      "Isaiah",
+      "divorce",
+      "God-Man",
+      "Elizabeth"
+    ],
+    "unrelated": [
+      "Noah",
+      "Goliath",
+      "Egypt",
+      "lions",
+      "manna",
+      "Moses",
+      "Jonah",
+      "Jericho",
+      "rainbow",
+      "golden calf"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God sent the angel Gabriel to visit Mary.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Gabriel told Mary to name her baby Jesus.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Jesus would be a king like David.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Mary became pregnant by the power of the Holy Spirit.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Mary believed the message Gabriel gave her.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "An angel appeared to Joseph in a dream.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Joseph obeyed the angel and married Mary.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Jesus was born to save us from our sins.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "God sent the angel Gabriel to visit Elizabeth.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Gabriel told Mary to name her baby John.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Jesus would be a king like Pharaoh.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Mary refused to believe the message Gabriel gave her.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "An angel appeared to Joseph while he was working.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Joseph disobeyed the angel and divorced Mary.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Joseph",
+      "clues": [
+        {
+          "text": "I planned to end my promise to marry Mary, but an angel visited me in a dream and told me to marry her.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Gabriel telling Mary that she would have a baby named Jesus",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Mary asking Gabriel how she could have a baby",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "an angel appearing to Joseph in a dream",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Joseph taking Mary home as his wife",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Gabriel",
+      "right": "Angel",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Mary",
+      "right": "Jesus' mother",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Joseph",
+      "right": "Dream",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "David",
+      "right": "King",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Isaiah",
+      "right": "Prophet",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "Messiah",
+      "right": "Promised Savior",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Jesus was the promised messiah, born to save us from our sins.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-1",
+      "text": "Jesus was the promised Messiah, born to save us from our sins.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-21",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-21"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-21T20:54:41.374Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
