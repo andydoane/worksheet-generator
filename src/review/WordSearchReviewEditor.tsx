@@ -8,8 +8,8 @@ import {
  type SearchKind,
 } from './wordSearchEditor.ts';
 
-export default function WordSearchReviewEditor({lesson,kind,conflicts=[],onChange,onError}:{
- lesson:Lesson;kind:SearchKind;conflicts?:string[];
+export default function WordSearchReviewEditor({lesson,kind,onChange,onError}:{
+ lesson:Lesson;kind:SearchKind;
  onChange:(lesson:Lesson)=>void;onError:(message:string)=>void;
 }){
  const words=searchWords(lesson,kind),medium=kind==='mediumWordSearch';
@@ -23,8 +23,6 @@ export default function WordSearchReviewEditor({lesson,kind,conflicts=[],onChang
  const module=medium?
   {type:'medium-word-search' as const,words:words.join('\n'),seed:1}:
   {type:'word-search' as const,words:words.join('\n'),seed:1};
- const odd=[...(lesson.preparedActivities?.oddWords?.related??[]),
-  ...(lesson.preparedActivities?.oddWords?.unrelated??[])];
  return <div id={'review-field-'+(medium?'medium-word-search':'word-search')}
   tabIndex={-1} className="review-fields">
   <div className="review-note">
@@ -33,13 +31,6 @@ export default function WordSearchReviewEditor({lesson,kind,conflicts=[],onChang
     {medium?' 2–9':' 2–12'} letters after removing spaces. Edit directly or choose existing curriculum vocabulary. A worksheet only uses approved content after teacher signoff.</p>
    <p>Edits preserve the original lesson vocabulary bank and mark this puzzle's new wording for teacher review.</p>
   </div>
-  {conflicts.length>0&&<div className="review-warning" role="status">
-   <strong>Preset vocabulary conflict</strong>
-   <p>The generator found repeated printed words after considering alternatives. It will try different word banks and smaller valid searches automatically. If no combination fits, review the terms below.</p>
-   <p>Reported duplicates: <strong>{conflicts.map(s=>s.replace(/^vocab:/u,'').toUpperCase()).join(', ')}</strong></p>
-   {odd.length>0&&<p>What Doesn't Belong? currently includes: {odd.join(', ')}.
-    Avoid repeating these unless the generator can choose a different approved combination.</p>}
-  </div>}
   {issues.length>0&&<div className="review-warning" role="status">
    <strong>Word-search issues</strong>
    <ul>{issues.map((problem,i)=><li key={i}>{problem.message}</li>)}</ul>
@@ -86,6 +77,6 @@ export default function WordSearchReviewEditor({lesson,kind,conflicts=[],onChang
     <WordSearchPrintPreview module={{type:'word-search',words:module.words,seed:1}}/>):
     <p className="review-warning">Fix the word list before generating its printable grid.</p>}
   </section>
-  <p className="review-source">After adjusting the vocabulary, rerun preflight. Every numbered preset must still build without repeating printed material.</p>
+  <p className="review-source">After adjusting the vocabulary, rerun preflight. Words must be distinct within this search; other activity types may use the same words.</p>
  </div>;
 }

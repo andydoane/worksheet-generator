@@ -29,7 +29,7 @@ test('Elementary decoy pool is large, easy to read, one word each, and printable
   assert.ok(!REVIEW_DECOY_POOL.some(w=>lower(w)===lower(obscure)),obscure);
 });
 
-test('Five random suggestions are unique, valid and avoid related and other decoy choices',()=>{
+test('Five random suggestions are unique, valid and avoid known related words',()=>{
  for(const kind of ['oddWords','checkboxes']){
   const words=suggestDecoyWords(fixture,kind,generator());
   assert.equal(words.length,5);
@@ -37,8 +37,6 @@ test('Five random suggestions are unique, valid and avoid related and other deco
   const reserved=[
    ...fixture.preparedActivities.oddWords.related,
    ...fixture.preparedActivities.checkboxes.correct,
-   ...(kind==='oddWords'?fixture.preparedActivities.checkboxes.incorrect:
-      fixture.preparedActivities.oddWords.unrelated),
    ...fixture.vocabulary.entries.map(entry=>entry.term),
   ].map(lower);
   for(const word of words){
@@ -49,7 +47,7 @@ test('Five random suggestions are unique, valid and avoid related and other deco
  }
 });
 
-test('Generating Checkboxes after approved Odd Words avoids overlap without changing Odd Words',()=>{
+test('Generating Checkboxes after approved Odd Words may reuse decoys without changing Odd Words',()=>{
  const before=JSON.stringify(fixture),random=generator();
  const odd=replaceWithSuggestedDecoys(fixture,'oddWords',random);
  assert.equal(odd.lesson.preparedActivities.oddWords.unrelatedOrigin,'suggested');
@@ -59,7 +57,7 @@ test('Generating Checkboxes after approved Odd Words avoids overlap without chan
  const checks=replaceWithSuggestedDecoys(odd.lesson,'checkboxes',random);
  assert.equal(checks.lesson.preparedActivities.checkboxes.incorrectOrigin,'suggested');
  assert.equal(checks.words.length,5);
- assert.ok(checks.words.every(w=>!odd.words.map(lower).includes(lower(w))));
+ assert.deepEqual(suggestDecoyWords(odd.lesson,'checkboxes',()=>0,odd.words),odd.words);
  assert.deepEqual(wordBankIssues(checks.lesson,'checkboxes'),[]);
  assert.deepEqual(checks.lesson.preparedActivities.oddWords,checkedOddWords);
  assert.deepEqual(checks.lesson.preparedActivities.checkboxes.incorrect,checks.words);
@@ -69,10 +67,10 @@ test('Generating Checkboxes after approved Odd Words avoids overlap without chan
  assert.deepEqual(checks.lesson.storyNotes,fixture.storyNotes);
  assert.deepEqual(checks.lesson.preparedActivities.oddWords.related,
                   fixture.preparedActivities.oddWords.related);
- // Symmetry: generating Odd Words second also must exclude Checkboxes.
+ // Symmetry: the same incorrect choices may be suggested in Odd Words.
  const reversed=replaceWithSuggestedDecoys(fixture,'checkboxes',generator());
  const newOdd=replaceWithSuggestedDecoys(reversed.lesson,'oddWords',generator());
- assert.ok(newOdd.words.every(w=>!reversed.words.map(lower).includes(lower(w))));
+ assert.deepEqual(suggestDecoyWords(reversed.lesson,'oddWords',()=>0,reversed.words),reversed.words);
 });
 
 test('Insufficient eligible suggestions fail atomically, before any teacher data changes',()=>{

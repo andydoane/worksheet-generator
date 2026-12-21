@@ -165,23 +165,17 @@ test('Sort the Story copies canonical answers and offers distinct, balanced alte
  assert.equal(JSON.stringify(ot32),before);
 });
 
-test('Selecting a fact already used elsewhere is rejected; one-click alternatives avoid collisions',()=>{
+test('Facts may be shared across types, but not within Sort the Story',()=>{
  const original=JSON.stringify(ot31);
- const repeated=ot31.preparedActivities.sortStory[2].factId;
- assert.equal(ot31.preparedActivities.trueFalse.factId,repeated);
- assert.equal(ot31.preparedActivities.trueFalseMaze.factId,repeated);
- const alternative=suggestUnusedFact(ot31,'trueFalse');
- assert.ok(alternative);
- const withTF=selectFact(ot31,'trueFalse',alternative);
- assert.equal(selectedFact(withTF,'trueFalse').factId,alternative);
- const second=suggestUnusedFact(withTF,'trueFalseMaze');
- assert.ok(second);
- const resolved=selectFact(withTF,'trueFalseMaze',second);
- for(const id of [alternative,second])assert.equal(factUsage(resolved).get(id).length,1);
- assert.throws(()=>selectFact(ot31,'trueFalse',sortSelections(ot31)[0].factId),/selected elsewhere/u);
- assert.throws(()=>selectFact(ot32,'sortStory',ot32.preparedActivities.trueFalse.factId,0),/already selected/u);
- assert.throws(()=>selectFact(ot32,'trueFalse','fake-fact-id'),/existing canonical/u);
- assert.deepEqual(resolved.facts,ot31.facts);
+ const fact=sortSelections(ot31).find(row=>row.statement.length<=65);
+ const withTF=selectFact(ot31,'trueFalse',fact.factId);
+ const withMaze=selectFact(withTF,'trueFalseMaze',fact.factId);
+ assert.equal(selectedFact(withMaze,'trueFalseMaze').factId,fact.factId);
+ assert.equal(factUsage(withMaze).get(fact.factId).length,3);
+ assert.deepEqual(sortSelections(withMaze),sortSelections(ot31));
+ assert.throws(()=>selectFact(ot31,'sortStory',sortSelections(ot31)[1].factId,0),/already selected/u);
+ assert.throws(()=>selectFact(ot31,'trueFalse','fake-fact-id'),/existing canonical/u);
+ assert.deepEqual(withMaze.facts,ot31.facts);
  assert.equal(JSON.stringify(ot31),original);
 });
 

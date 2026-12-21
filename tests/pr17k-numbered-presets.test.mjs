@@ -55,7 +55,7 @@ test('All four numbered preset definitions match the author layouts and fill eve
  }
 });
 
-test('All numbered presets fill every region with approved, valid, globally nonrepeating items',()=>{
+test('All numbered presets fill every region with approved, valid, same-type nonrepeating items',()=>{
  for(const {id} of expected){
   const original=structuredClone(lesson);
   const built=buildWorksheetRecipe(approved.lesson,id,{purpose:'published'});
@@ -70,8 +70,8 @@ test('All numbered presets fill every region with approved, valid, globally nonr
    assert.equal(m.type,selection.moduleId,id+' '+selection.slot);
    assert.deepEqual(validateModule(m),[],id+' '+selection.slot);
    for(const key of contentClaimsForModule(m,lesson)){
-    assert.equal(seen.has(key),false,id+' duplicated '+key+' at '+selection.slot);
-    seen.add(key);
+    assert.equal(seen.has(m.type+':'+key),false,id+' duplicated '+key+' at '+selection.slot);
+    seen.add(m.type+':'+key);
    }
   }
   assert.deepEqual(lesson,original,'a recipe cannot modify an approved curriculum source');
@@ -87,27 +87,17 @@ test('The two drawings in Preset 1 are distinct and sourced from approved lesson
  for(const text of drawings)assert.ok(lesson.drawingPrompts.some(d=>d.prompt===text));
 });
 
-test('Sort Story, True/False, and True/False Maze never share the same fact in Preset 3',()=>{
+test('Sort Story, True/False and Maze may print the same canonical fact in Preset 3',()=>{
  const built=buildWorksheetRecipe(approved.lesson,'preset-3',{purpose:'published'});
  const modules=built.draft.modules;
- const sort=modules['1:cover-activity'];
- const tf=modules['2:middle-left-small'];
- const maze=modules['3:bottom-medium'];
- assert.equal(sort.type,'sort-story');
- assert.equal(tf.type,'true-false');
- assert.equal(maze.type,'true-false-maze');
- const sortClaims=new Set(contentClaimsForModule(sort,lesson));
- const tfClaims=contentClaimsForModule(tf,lesson);
- const mazeClaims=contentClaimsForModule(maze,lesson);
- assert.equal(tfClaims.length,1);
- assert.equal(mazeClaims.length,1);
- assert.equal(sortClaims.has(tfClaims[0]),false);
- assert.equal(sortClaims.has(mazeClaims[0]),false);
- assert.notEqual(tfClaims[0],mazeClaims[0]);
- assert.notEqual(tf.statement,maze.statement);
+ const sortClaims=contentClaimsForModule(modules['1:cover-activity'],lesson);
+ const tf=modules['2:middle-left-small'],maze=modules['3:bottom-medium'];
+ assert.equal(tf.statement,lesson.preparedActivities.trueFalse.statement);
+ assert.equal(maze.statement,lesson.preparedActivities.trueFalseMaze.statement);
+ assert.equal(tf.statement,maze.statement);
+ assert.ok(sortClaims.includes(contentClaimsForModule(tf,lesson)[0]));
 });
-
-test('Manual authoring avoids shared content even across different module types',()=>{
+test('Manual authoring prefers distinct content only when repeating the same activity type',()=>{
  const scenarios=[
   ['true-false','true-false-maze'],
   ['big-idea-cryptogram','connect-big-idea'],
@@ -130,8 +120,13 @@ test('Manual authoring avoids shared content even across different module types'
   assert.equal(second.source,'lesson',two);
   const a=new Set(contentClaimsForModule(first.module,lesson));
   const b=contentClaimsForModule(second.module,lesson);
-  assert.equal(b.some(x=>a.has(x)),false,one+' vs '+two+' duplicate '+b.filter(x=>a.has(x)));
-  assert.notDeepEqual(first.module,second.module);
+  if(one===two)assert.equal(b.some(x=>a.has(x)),false,one+' vs '+two+' duplicate '+b.filter(x=>a.has(x)));
+  if(one===two)assert.notDeepEqual(first.module,second.module);
+  else {
+   const independent=chooseActivityForDraft(two,buildYourOwnLessonDraft(approved),'3:top-left-small',[approved]);
+   assert.deepEqual(second.module,independent.module);
+   assert.doesNotMatch(second.message,/already uses/u);
+  }
  }
 });
 

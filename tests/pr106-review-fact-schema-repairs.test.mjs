@@ -101,7 +101,7 @@ test('Move keeps Sort the Story valid, preserves truth and source, and cannot st
  reserved.preparedActivities.trueFalseMaze={
   factId:chosen.id,statement:chosen.statement,isTrue:chosen.isTrue,
  };
- assert.ok(!movableSortFacts(reserved,'trueFalse').some(f=>f.id===chosen.id));
+ assert.ok(movableSortFacts(reserved,'trueFalse').some(f=>f.id===chosen.id));
 });
 
 test('Seven malformed OT30-style character clues yield one safe batch repair',()=>{

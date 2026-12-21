@@ -7,8 +7,7 @@
  *
  * Suggestions are NOT automatically false or unrelated to the current lesson:
  * teachers must review the five random selections before accepting them.
- * Existing selection logic excludes exact current-lesson correct/vocabulary
- * words and choices already used in the other worksheet.
+ * Existing selection logic excludes known story-related words.
  */
 const ELEMENTARY_DECOY_GROUPS={
  people:`Adam Eve Cain Abel Seth Noah Abraham Sarah Isaac Rebekah Jacob Esau Leah Rachel Joseph Benjamin Judah Moses Aaron Miriam Joshua Caleb Rahab Ruth Naomi Boaz Hannah Samuel Saul David Jonathan Abigail Solomon Elijah Elisha Jonah Job Daniel Esther Mordecai Gideon Samson Delilah Deborah Jeremiah Isaiah Mary Jesus Elizabeth Zechariah Gabriel John Peter Andrew James Matthew Mark Luke Paul Timothy Thomas Judas Martha Lazarus Zacchaeus Stephen Philip Barnabas Silas Lydia Herod Pilate Caesar Pharaoh`,

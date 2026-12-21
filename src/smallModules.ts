@@ -184,8 +184,9 @@ export function validateSmallModule(module: SmallModule): string[] {
     case 'checkboxes': return checkWordLists(module);
     case 'unscramble-words': {
       const words = [module.first, module.second];
-      return words.every(validUnscramblePhrase)
-        ? [] : ['Enter two answers with 3–10 letters each (one or two words, up to 10 letters total, not counting the space). Each word needs at least two different letters.'];
+      if (!words.every(validUnscramblePhrase))
+        return ['Enter two answers with 3–10 letters each (one or two words, up to 10 letters total, not counting the space). Each word needs at least two different letters.'];
+      return upperUnique(words.map(word=>word.trim()))?[]:['Choose two different answers for the worksheet.'];
     }
     case 'who-am-i': {
       const errors: string[] = [];

@@ -86,9 +86,9 @@ function chooseUnusedCandidate(
  options:LessonContentChoice[],draft:StoredDraft,slot:string,lesson:PublicLessonEntry['lesson'],
 ):{candidate:LessonContentChoice;reused:string[]}|undefined{
  const used=new Set(Object.entries(draft.modules)
-  .filter(([key])=>key!==slot)
+  .filter(([key,module])=>key!==slot&&module.type===options[0]?.moduleId)
   .flatMap(([,module])=>contentClaimsForModule(module,lesson)));
- return chooseUnusedLessonContent(options,used);
+ return chooseUnusedLessonContent(options,used,{preferCompactBank:true});
 }
 
 /**
@@ -126,7 +126,7 @@ export function chooseActivityForDraft(
   contentId:candidate.contentId,
   message:'Pre-filled from '+entry.lesson.lessonDetails.title+'. '+
    (selected?.reused.length
-    ?'Some content is already used elsewhere in this booklet; no nonrepeating approved alternative was available. '
+    ?'Another activity of this same type already uses some of this content; no distinct approved alternative was available. '
     :'')+
    'You can edit this activity without changing the curriculum or any other booklet activity.'};
 }

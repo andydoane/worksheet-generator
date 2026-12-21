@@ -2,8 +2,8 @@ import {getRegions,type LayoutId,type PageNumber,type RegionSize} from './bookle
 import {EMPTY_DRAFT,type StoredDraft,type OriginalLessonContent} from './draftMigration.ts';
 import {inferActivityContentLinks} from './lessonContentSync.ts';
 import {
- lessonContentPool,chooseUnusedLessonContent,chooseDistinctPresetWordBanks,
- contentClaimsForModule,type LessonContentChoice,
+ lessonContentPool,chooseUnusedLessonContent,
+ contentClaimsForModule,
 } from './lessonContentPool.ts';
 import {slotKey,moduleForSize,validateModule,type ModuleAssignments} from './modules.ts';
 import {
@@ -189,38 +189,17 @@ export class RecipeContentConflictError extends Error{
  readonly conflicts:string[];
  /** Which previously placed activity used the repeated printable item. */
  readonly sources:RecipeConflictSource[];
- /** All vocabulary words used earlier in the same preset, not just the
-  * single word from the fallback candidate shown in the error. */
- readonly usedVocabulary:string[];
  constructor(recipeId:RecipeId,recipeName:string,moduleId:LessonModuleId,
-  slot:string,conflicts:string[],sources:RecipeConflictSource[]=[],
-  usedVocabulary:string[]=[]){
-  const names=conflicts.map(claim=>{
-   if(!claim.startsWith('vocab:'))return claim;
-   const source=sources.find(item=>item.claim===claim);
-   const printed=source?.moduleId==='medium-word-search'?'Medium Word Search':
-    source?.moduleId==='word-search'?'Word Search':
-    source?.moduleId==='odd-words'?"What Doesn't Belong":
-    source?.moduleId==='checkboxes'?'Checkboxes':source?.moduleId;
-   return claim.slice('vocab:'.length).toUpperCase()+
-    (printed?' (already in '+printed+' on page '+source!.slot.split(':')[0]+')':'');
-  });
-  super(moduleId==='unscramble-words'?
-   recipeName+' cannot place Unscramble the Words on page '+slot.split(':')[0]+
-   ' without repeating words already printed earlier in that booklet. '+
-   'For example: '+names.join(', ')+'. The preset also tries alternative '+
-   'word pairs, so the named word may not be one of your two saved answers. '+
-   'Choose two unused lesson vocabulary words in the repair editor, then rerun preflight.':
-   recipeName+' needs a distinct '+moduleId+
-   ' activity at '+slot+', but all approved alternatives repeat: '+
-   conflicts.join(', ')+'. Review the curriculum data for more choices.');
+  slot:string,conflicts:string[],sources:RecipeConflictSource[]=[]){
+  super(recipeName+' needs a different '+moduleId+' activity at '+slot+
+   ' because another '+moduleId+' already uses this content: '+
+   conflicts.join(', ')+'. Prepare another distinct choice for this activity type.');
   this.name='RecipeContentConflictError';
   this.recipeId=recipeId;
   this.moduleId=moduleId;
   this.slot=slot;
   this.conflicts=[...conflicts];
   this.sources=sources.map(source=>({...source}));
-  this.usedVocabulary=[...usedVocabulary];
  }
 }
 
@@ -281,11 +260,9 @@ export function buildWorksheetRecipe(
  const modules:ModuleAssignments={};
  const selections:RecipeSelection[]=[];
  const usedContentIds=new Set<string>();
- const usedClaims=new Set<string>();
- // Preset 2 selects Odd Words before Word Search. Preset 4 reverses that
- // order. Reserve a non-overlapping pair before selecting either activity.
- let reservedSearch:LessonContentChoice|undefined;
- let reservedOddWords:LessonContentChoice|undefined;
+ // Each activity type has its own claims. Different formats are allowed
+ // to reinforce the very same lesson material, even within one booklet.
+ const usedClaimsByType=new Map<LessonModuleId,Set<string>>();
  for(const step of recipe.steps){
   const key=slotKey(step.page,step.regionId);
   const region=regionBySlot.get(key);
@@ -296,42 +273,12 @@ export function buildWorksheetRecipe(
    throw Error('Recipe '+id+' cannot place '+step.moduleId+' in '+region.region.size+' slot '+key+'.');
   }
   let choice:ConvertedActivity|undefined;
+  const usedClaims=usedClaimsByType.get(step.moduleId)??new Set<string>();
   if(!isLegacy){
-   const choices=pool!.candidates.filter(c=>
-    c.moduleId===step.moduleId&&!usedContentIds.has(c.moduleId+':'+c.contentId));
-   let preselected:LessonContentChoice|undefined;
-   // Reserve Odd Words and Large Word Search together. The original greedy
-   // choice could use words required by every later search alternative.
-   if(id==='preset-2'&&step.moduleId==='odd-words'){
-    const future=pool!.candidates.filter(c=>c.moduleId==='word-search');
-    const plan=chooseDistinctPresetWordBanks(choices,future,usedClaims);
-    if(plan){preselected=plan.odd;reservedSearch=plan.search;}
-   }
-   if(id==='preset-4'&&step.moduleId==='word-search'){
-    const laterOdd=pool!.candidates.filter(c=>c.moduleId==='odd-words');
-    const plan=chooseDistinctPresetWordBanks(laterOdd,choices,usedClaims);
-    if(plan){preselected=plan.search;reservedOddWords=plan.odd;}
-   }
-   if(step.moduleId==='word-search'&&reservedSearch&&
-    choices.includes(reservedSearch))preselected=reservedSearch;
-   if(step.moduleId==='odd-words'&&reservedOddWords&&
-    choices.includes(reservedOddWords))preselected=reservedOddWords;
-   const picked=preselected?{
-    candidate:preselected,reused:preselected.claims.filter(claim=>usedClaims.has(claim)),
-   }:chooseUnusedLessonContent(choices,usedClaims,{preferFullBank:true});
+   const choices=pool!.candidates.filter(c=>c.moduleId===step.moduleId);
+   const picked=chooseUnusedLessonContent(choices,usedClaims);
    if(!picked)throw Error('No approved '+step.moduleId+' content available for '+recipe.name+' at '+key+'.');
-   if(picked.reused.length){
-    // Explain exactly which previously printed activity claims each word;
-    // teachers must not be asked to repair an opaque "vocab:jordan" token.
-    const sources=selections.flatMap(selection=>
-     contentClaimsForModule(modules[selection.slot],lesson)
-      .filter(claim=>picked.reused.includes(claim))
-      .map(claim=>({claim,moduleId:selection.moduleId,slot:selection.slot})));
-    throw new RecipeContentConflictError(id,recipe.name,step.moduleId,key,
-     picked.reused,sources,[...usedClaims].filter(claim=>claim.startsWith('vocab:')));
-   }
    choice=picked.candidate;
-   picked.candidate.claims.forEach(claim=>usedClaims.add(claim));
   }else if(step.moduleId==='multiple-choice'){
    if(step.questionIndex===undefined||step.questionIndex<0||
     !Number.isInteger(step.questionIndex)||step.questionIndex>=questionSteps.length){
@@ -348,11 +295,22 @@ export function buildWorksheetRecipe(
    throw Error('Lesson '+lesson.id+' has no valid '+step.moduleId+
     ' for recipe '+id+(detail?': '+detail:''));
   }
-  const uniqueContentKey=isLegacy?choice.contentId:choice.moduleId+':'+choice.contentId;
+  const claims=contentClaimsForModule(choice.module,lesson);
+  const repeated=claims.filter(claim=>usedClaims.has(claim));
+  if(repeated.length){
+   const sources=selections.filter(selection=>selection.moduleId===step.moduleId)
+    .flatMap(selection=>contentClaimsForModule(modules[selection.slot],lesson)
+     .filter(claim=>repeated.includes(claim))
+     .map(claim=>({claim,moduleId:selection.moduleId,slot:selection.slot})));
+   throw new RecipeContentConflictError(id,recipe.name,step.moduleId,key,repeated,sources);
+  }
+  const uniqueContentKey=choice.moduleId+':'+choice.contentId;
   if(usedContentIds.has(uniqueContentKey)){
-   throw Error('Recipe '+id+' repeats activity content '+uniqueContentKey+'.');
+   throw new RecipeContentConflictError(id,recipe.name,step.moduleId,key,[choice.contentId]);
   }
   usedContentIds.add(uniqueContentKey);
+  claims.forEach(claim=>usedClaims.add(claim));
+  usedClaimsByType.set(step.moduleId,usedClaims);
   const errors=validateModule(choice.module);
   if(errors.length)throw Error('Invalid activity in '+key+': '+errors.join(' '));
   modules[key]=structuredClone(choice.module);

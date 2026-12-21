@@ -95,11 +95,6 @@ export default function ReviewApp(){
  const latestLesson=useRef(lesson);
  latestLesson.current=lesson;
  const [focusIssueField,setFocusIssueField]=useState<string|null>(null);
- // Preserve the last conflict explanation while editing invalidates preflight.
- const [repairConflictWords,setRepairConflictWords]=useState<string[]>([]);
- // Retain the exact previously printed vocabulary context while an edit
- // clears the old preflight result, until the teacher reruns the check.
- const [lastUnscrambleConflict,setLastUnscrambleConflict]=useState<ReviewIssue|null>(null);
  const [moduleEditorText,setModuleEditorText]=useState('');
  const [reviewer,setReviewer]=useState('');
  const [signDate,setSignDate]=useState(displayDate);
@@ -176,8 +171,6 @@ export default function ReviewApp(){
     puzzle:puzzlePdf,verse:boldPdf,subtitle:finishBody,
    });
    setPreflight({...result,checkedAt:new Date().toISOString()});
-   setLastUnscrambleConflict(result.issues.find(issue=>
-    issue.moduleId==='unscramble-words'&&issue.recipeId!==undefined)??null);
    setError('');
   }catch(e){
    if(request!==preflightRunId.current||latestLesson.current!==checkedLesson)return;
@@ -196,7 +189,6 @@ export default function ReviewApp(){
   const prepared=prepareUnscrambleReview(data);
   setLesson(prepared.lesson);
   setWordBankDrafts(draftWordBanks(prepared.lesson));
-  setLastUnscrambleConflict(null);
   const importedReview=value?.lesson?.schemaVersion===1&&Array.isArray(value.reviewed)?value.reviewed:[];
   setReviewed(prepared.changed?
    importedReview.filter((id:string)=>id!=='unscramble-words'):importedReview);
@@ -206,7 +198,7 @@ export default function ReviewApp(){
   // Rights confirmation is an explicit decision for THIS lesson and THIS
   // exact chosen BSB excerpt, never inherited from a prior review.
   setRightsConfirmed(false);
-  setPassage(null);setPreflight(null);setRepairConflictWords([]);setError('');
+  setPassage(null);setPreflight(null);setError('');
  }
  async function loadLesson(e:ChangeEvent<HTMLInputElement>){
   const file=e.target.files?.[0];if(!file)return;
@@ -546,7 +538,7 @@ export default function ReviewApp(){
      <nav className="review-nav" aria-label="Review items">
       {tasks.map(t=><button type="button" key={t.id}
         className={(t.id===active?.id?'selected ':'')+(reviewed.includes(t.id)?'done':'')}
-        onClick={()=>{setSelectedId(t.id);setRepairConflictWords([]);setError('');}}>
+        onClick={()=>{setSelectedId(t.id);setError('');}}>
         <span>{t.optional?'↗':reviewed.includes(t.id)?'✓':'○'}</span><span><small>{t.group}</small>{t.label}</span>
        </button>)}
      </nav>
@@ -574,7 +566,7 @@ export default function ReviewApp(){
       <nav className="review-nav" aria-label="Preflight repair sections">
        {diagnosticTasks.map(t=><button type="button" key={t.id}
         className={t.id===active?.id?'selected':''}
-        onClick={()=>{setSelectedId(t.id);setRepairConflictWords([]);}}>
+        onClick={()=>{setSelectedId(t.id);}}>
         <span>!</span><span>{t.label}</span>
        </button>)}
       </nav>
@@ -664,7 +656,7 @@ export default function ReviewApp(){
         onChange={applyVisualReview} onError={setError}/>}
       {active.id==='word-search'&&
        <WordSearchReviewEditor lesson={lesson} kind="wordSearch"
-        conflicts={repairConflictWords} onChange={applyVisualReview} onError={setError}/>}
+        onChange={applyVisualReview} onError={setError}/>}
       {active.id==='medium-word-search'&&
        <WordSearchReviewEditor lesson={lesson} kind="mediumWordSearch"
         onChange={applyVisualReview} onError={setError}/>}
@@ -676,10 +668,7 @@ export default function ReviewApp(){
       {active.id==='who-am-i'&&<WhoAmIReviewEditor
        lesson={lesson} onChange={applyStoryFactReview} onError={setError}/>}
       {active.id==='unscramble-words'&&<UnscrambleReviewEditor
-       lesson={lesson} onChange={applyStoryFactReview} onError={setError}
-       presetConflict={preflight?.issues.find(issue=>
-        issue.moduleId==='unscramble-words'&&issue.recipeId!==undefined)??
-        lastUnscrambleConflict}/>}
+       lesson={lesson} onChange={applyStoryFactReview} onError={setError}/>}
       {active.id==='pixel-picture'&&<PixelPictureReviewEditor
        lesson={lesson} onChange={applyStoryFactReview} onError={setError}/>}
       {active.id==='multiple-choice-bank'&&<MultipleChoiceBankReviewEditor
@@ -848,7 +837,6 @@ export default function ReviewApp(){
         aria-controls="review-field-checkboxes-incorrect"
         onClick={()=>suggestWordDecoys('checkboxes')}>Suggest 5 random decoys</button>
        <p className="review-source">Random decoys are suggestions, not verified story facts.
-        Previously chosen Odd Words decoys are excluded, and vice versa.
         Confirm the five words before marking this activity reviewed.</p>
        <p className="review-word-bank-total">Total: {wordBankCounts(lesson,'checkboxes').total}/10 choices.</p>
        {wordBankIssues(lesson,'checkboxes').length>0&&
@@ -1003,9 +991,8 @@ export default function ReviewApp(){
           .filter(route=>route.editor==='visual').length} activity forms and
          {Object.values(MODULE_REPAIR_REGISTRY).filter(route=>
           route.editor==='scripture').length} shared Scripture routes.</p>
-        <p>Each numbered booklet requires content that does not repeat in another region.
-         Choose the named activity below, select a different approved fact or
-         vocabulary bank, then rerun preflight. The four preset layouts are fixed.</p>
+        <p>Different activity types may reuse lesson material. Repeated instances of the same activity type need distinct content.
+         Open the named activity below to repair the issue, then rerun preflight. The four preset layouts are fixed.</p>
        </div>
        {(preflight?.issues??[]).filter(i=>i.recipeId||i.slot).map((issue,i)=>
         <div key={i} className="review-story-fact-row">
@@ -1013,8 +1000,6 @@ export default function ReviewApp(){
          <p>{issue.message}</p>
          <button type="button" className="review-secondary" onClick={()=>{
           setSelectedId(issue.taskId);setFocusIssueField(issue.fieldId);
-          setRepairConflictWords(issue.conflicts??[]);
-          setLastUnscrambleConflict(issue.moduleId==='unscramble-words'?issue:null);
          }}>Open {issue.label} repair</button>
         </div>)}
        <p className="review-source">If no specific issue is listed, run preflight again
@@ -1069,9 +1054,6 @@ export default function ReviewApp(){
          <button type="button" className="review-issue-link"
           onClick={()=>{
            setSelectedId(issue.taskId);setFocusIssueField(issue.fieldId);
-           setRepairConflictWords(issue.conflicts??[...issue.message.matchAll(/vocab:([a-z-]+)/giu)]
-            .map(match=>'vocab:'+match[1]));
-           setLastUnscrambleConflict(issue.moduleId==='unscramble-words'?issue:null);
            setError('');
           }}>
           <strong>{issue.label}</strong>
