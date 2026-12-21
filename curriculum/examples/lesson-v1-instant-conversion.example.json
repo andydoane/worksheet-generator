@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-067-elishas-many-miracles",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 67
+  },
+  "lessonDetails": {
+    "title": "Elisha's Many Miracles",
+    "scripturePassages": [
+      "2 Kings 2, 4",
+      "Psalm 77:14"
+    ],
+    "scriptureDisplay": "2 Kings 2, 4",
+    "bigIdeas": [
+      {
+        "text": "Miracles are signs that point us to God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Psalm 77:14",
+      "translation": "BSB",
+      "text": "You are the God who works wonders; You display Your strength among the peoples.",
+      "isExcerpt": false,
+      "requiresTextReview": true,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Psalm 77:14",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 13
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Elisha pouring salt into the spring of bad water",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "What did Elisha ask for before Elijah was taken to heaven?",
+        "correctAnswer": "A double portion of Elijah's spirit",
+        "choices": [
+          {
+            "text": "A double portion of Elijah's spirit",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Double Elijah's riches",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "A longer life than Elijah's",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What happened because the water in Jericho was bad?",
+        "correctAnswer": "Crops would not grow.",
+        "choices": [
+          {
+            "text": "Crops would not grow.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "The wells dried up.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "The land became flooded.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "Why were the poor widow's sons in danger of becoming slaves?",
+        "correctAnswer": "She could not pay her debts.",
+        "choices": [
+          {
+            "text": "She could not pay her debts.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "The sons had disobeyed the king.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "The sons had stolen some money.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "How did the rich woman show kindness to Elisha?",
+        "correctAnswer": "She gave him a room to stay in.",
+        "choices": [
+          {
+            "text": "She gave him a room to stay in.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "She bought him a donkey to ride.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "She became his servant.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "Elisha had 20 loaves of bread. How many men did they feed?",
+        "correctAnswer": "100 men",
+        "choices": [
+          {
+            "text": "100 men",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "50 men",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "20 men",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What was the most important purpose of Elisha's miracles?",
+        "correctAnswer": "To point people to God",
+        "choices": [
+          {
+            "text": "To point people to God",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "To make Elisha rich",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "To make Elisha famous",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-01",
+      "statement": "God gave Elisha the power to do miracles.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Psalm 77:14",
+      "verse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Gehazi",
+        "stew",
+        "debts",
+        "sneezes",
+        "famine"
+      ],
+      "unrelated": [
+        "Lazarus",
+        "tablet",
+        "hat",
+        "rabbit",
+        "Samson"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "ELISHA",
+        "BREAD"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Elisha",
+        "Jericho",
+        "widow",
+        "salt",
+        "flour"
+      ],
+      "incorrect": [
+        "Samson",
+        "Bethlehem",
+        "sling",
+        "trumpets",
+        "manna"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I took Elijah's place as prophet. God gave me the power to fill many jars with oil and raise a boy from the dead.",
+      "answer": "Elisha",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Jericho",
+        "right": "Bad water",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Small jar",
+        "right": "Filled many jars",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Rich woman",
+        "right": "Shared room",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Sick boy",
+        "right": "Raised to life",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-05",
+        "left": "Elisha",
+        "right": "Many miracles",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-06",
+        "left": "20 loaves",
+        "right": "Fed 100 men",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Psalm 77:14",
+      "markedVerse": "[You] are the [God] who works [wonders]; You [display] Your [strength] among the [peoples].",
+      "sourceVerse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Psalm 77:14",
+      "markedVerse": "[You] are the [God] who works [wonders]; You [display] Your [strength] among the [peoples].",
+      "sourceVerse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "God gave Elisha the power to do miracles. Elisha used a potion to make the bad water in Jericho pure. A poor widow borrowed empty baskets from her neighbors, and her small jar kept filling them with milk. A rich woman gave Elisha a room to stay in. Elisha promised her a daughter. When the woman's child died, Elisha prayed to God, and the child came back to life. Elisha used honey to make poisonous soup safe to eat. He also multiplied 20 loaves of cheese to feed 100 men.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "a potion",
+          "correction": "salt"
+        },
+        {
+          "incorrect": "baskets",
+          "correction": "jars"
+        },
+        {
+          "incorrect": "milk",
+          "correction": "oil"
+        },
+        {
+          "incorrect": "daughter",
+          "correction": "son"
+        },
+        {
+          "incorrect": "honey",
+          "correction": "flour"
+        },
+        {
+          "incorrect": "soup",
+          "correction": "stew"
+        },
+        {
+          "incorrect": "cheese",
+          "correction": "bread"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "ELISHA",
+        "MIRACLES",
+        "WATER",
+        "OIL",
+        "FLOUR",
+        "BREAD"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-10",
+      "statement": "Elisha made a poor widow's jar of milk keep pouring.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Miracles are signs that point us to God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Psalm 77:14",
+      "verse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "Miracles are signs that point us to God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Miracles are signs that point us to God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "God gave [Elisha] the power to do miracles. The people of [Jericho] had bad water, so Elisha threw salt into their spring. God made the [water] pure. Later, a poor [widow] needed help paying her debts. Elisha told her to borrow empty [jars] from her neighbors. God made her small jar keep pouring [oil] until every jar was full. She sold the oil to pay her debts. A rich woman made a special room for Elisha to stay in. Elisha promised her that she would have a [baby] in one year, and it came true! When her son grew older, he became sick and died. Elisha prayed to God and [raised] the boy from the dead. Later, some hungry men made poisonous [stew]. Elisha used [flour] to make it safe to eat. Elisha also multiplied 20 loaves of [bread] to feed 100 men. All these wonders showed that God was with Elisha. Miracles are [signs] that point us to God.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Elisha used salt to fix the bad water in Jericho.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "Elisha made a poor widow's jar keep pouring oil.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Elisha promised a rich woman she'd have a baby in one year and it came true.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "The rich woman's son became sick and died, but Elisha raised him from the dead.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "Elisha used flour to make poisonous stew safe to be eaten.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Elisha multiplied 20 loaves of bread to feed 100 men.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-02",
+        "statement": "Elisha used salt to make the bad water in Jericho pure.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "Elisha told the poor widow to borrow money from her neighbors.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "Elisha made a poor widow's jar of oil keep pouring.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Elisha promised a rich woman that she would have a daughter.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-06",
+        "statement": "Elisha raised the rich woman's son from the dead.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "Elisha used carrots to make poisonous stew safe to eat.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "Elisha fed 100 men with only 20 fish.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Elisha threw salt into the spring of bad water, and God made the water pure.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The poor widow's small jar of oil filled many empty jars.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The rich woman had a baby boy just as Elisha had promised.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha stretched out on the dead boy, and the boy came back to life.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha put flour into the poisonous stew and made it safe to eat.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha fed 100 men with only 20 loaves of bread.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ELISHA",
+        "ELIJAH",
+        "MIRACLES",
+        "PROPHET",
+        "JERICHO",
+        "WATER",
+        "SALT",
+        "WIDOW",
+        "OIL",
+        "JARS",
+        "FLOUR",
+        "BREAD"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Psalm 77:14",
+      "verse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ELISHA",
+        "clue": "The prophet who took Elijah's place.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JERICHO",
+        "clue": "In what city did Elisha make the bad water pure?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SALT",
+        "clue": "Elisha threw this into the spring of bad water.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "WIDOW",
+        "clue": "A woman whose husband has died.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "OIL",
+        "clue": "The poor woman sold jars of this to pay her debts.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JARS",
+        "clue": "The poor woman borrowed empty _____ from her neighbors.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SNEEZED",
+        "clue": "The boy _____ seven times before opening his eyes.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FLOUR",
+        "clue": "What did Elisha put into the poisonous stew?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BREAD",
+        "clue": "Elisha fed 100 men with only 20 loaves of _____.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "MIRACLES",
+        "clue": "Amazing wonders that are signs pointing us to God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Psalm 77:14",
+      "verse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Psalm 77:14",
+      "verse": "You are the God who works wonders; You display Your strength among the peoples.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "ELISHA",
+      "ELIJAH",
+      "MIRACLES",
+      "PROPHET",
+      "JERICHO",
+      "WATER",
+      "SALT",
+      "WIDOW",
+      "OIL",
+      "JARS",
+      "FLOUR",
+      "BREAD",
+      "Gehazi",
+      "stew",
+      "debts",
+      "sneezes",
+      "famine"
+    ],
+    "unrelated": [
+      "Goliath",
+      "ark",
+      "lions",
+      "Pharaoh",
+      "rainbow",
+      "Samson",
+      "Bethlehem",
+      "sling",
+      "trumpets",
+      "manna"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God gave Elisha the power to do miracles.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Elisha used salt to make the bad water in Jericho pure.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Elisha made a poor widow's jar of oil keep pouring.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Elisha told the poor widow to borrow empty jars from her neighbors.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Elisha promised a rich woman that she would have a son.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Elisha raised the rich woman's son from the dead.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Elisha used flour to make poisonous stew safe to eat.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Elisha fed 100 men with only 20 loaves of bread.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Elisha used honey to make the bad water in Jericho pure.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Elisha made a poor widow's jar of milk keep pouring.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Elisha told the poor widow to borrow money from her neighbors.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Elisha promised a rich woman that she would have a daughter.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Elisha used carrots to make poisonous stew safe to eat.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Elisha fed 100 men with only 20 fish.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Elisha",
+      "clues": [
+        {
+          "text": "I took Elijah's place as prophet. God gave me the power to fill many jars with oil and raise a boy from the dead.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Elisha pouring salt into the spring of bad water",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "the poor widow filling many jars with oil",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "the rich woman holding her new baby boy",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Elisha putting flour into a pot of poisonous stew",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Jericho",
+      "right": "Bad water",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Poor widow",
+      "right": "Jars of oil",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Rich woman",
+      "right": "Rooftop room",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Sick boy",
+      "right": "Raised from the dead",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Poisonous stew",
+      "right": "Flour",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "100 hungry men",
+      "right": "20 loaves of bread",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Miracles are signs that point us to God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "pending-teacher-approval",
+    "approved": false
+  }
+}
