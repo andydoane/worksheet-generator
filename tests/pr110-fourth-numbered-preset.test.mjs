@@ -75,15 +75,12 @@ test('Preset 4 uses valid, distinct approved content and survives exact saved dr
    assert.equal(module.type,id,slot);
    assert.deepEqual(validateModule(module),[],slot);
    for(const item of contentClaimsForModule(module,entry.lesson)){
-    assert.equal(claims.has(item),false,'Repeated content '+item+' at '+slot);
-    claims.add(item);
+    assert.equal(claims.has(module.type+':'+item),false,'Repeated content '+item+' at '+slot);
+    claims.add(module.type+':'+item);
    }
   }
-  const wordSearch=output.draft.modules['2:top-large'];
-  const oddWords=output.draft.modules['4:middle-right-small'];
-  const wordClaims=new Set(contentClaimsForModule(wordSearch,entry.lesson));
-  assert.equal(contentClaimsForModule(oddWords,entry.lesson)
-   .some(item=>wordClaims.has(item)),false);
+  assert.deepEqual(output.draft.modules['2:top-large'].words.split('\n'),entry.lesson.preparedActivities.wordSearch.words);
+  assert.deepEqual(output.draft.modules['4:middle-right-small'].correct.split('\n'),entry.lesson.preparedActivities.oddWords.related);
   assert.equal(JSON.stringify(entry.lesson),original,'Never mutate approved lesson data');
  }
 });

@@ -10,7 +10,7 @@ const strings=(value:unknown):string[]=>
 /**
  * Suggest five distinct words from the teacher's list; do not infer biblical
  * relatedness. Exclude correct words in BOTH activities, known vocabulary,
- * and decoys used in the OTHER activity (reviewed or not). A generation never
+ * to avoid suggesting known story-related words as incorrect choices. A generation never
  * modifies the current teacher-approved list unless the UI confirms replacing.
  */
 export function suggestDecoyWords(
@@ -22,7 +22,6 @@ export function suggestDecoyWords(
  const reserved=new Set([
   ...strings(prepared.oddWords?.related),
   ...strings(prepared.checkboxes?.correct),
-  ...strings(kind==='oddWords'?prepared.checkboxes?.incorrect:prepared.oddWords?.unrelated),
   ...(Array.isArray(lesson.vocabulary?.entries)?
    lesson.vocabulary.entries.map((entry:unknown)=>
     entry&&typeof entry==='object'&&'term' in entry?
@@ -38,7 +37,7 @@ export function suggestDecoyWords(
   return true;
  });
  if(eligible.length<DECOY_SUGGESTION_COUNT)
-  throw Error('Not enough unique suggested decoys after excluding existing worksheet words.');
+  throw Error('Not enough unique suggested decoys after excluding known story-related words.');
  // Partial Fisher-Yates shuffle: unbiased sampling without replacement.
  for(let i=0;i<DECOY_SUGGESTION_COUNT;i++){
   const n=i+Math.floor(random()*(eligible.length-i));

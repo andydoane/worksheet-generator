@@ -17,7 +17,7 @@ const forType=(built,type)=>{
  return built.draft.modules[selection.slot];
 };
 
-test('OT32 presets use the largest approved word and matching banks without duplication',()=>{
+test('OT32 presets use the prepared word and matching banks',()=>{
  const snapshot=JSON.stringify(ot32);
  const first=build('preset-1'),second=build('preset-2'),third=build('preset-3');
  for(const built of [first,second,third]){
@@ -27,8 +27,8 @@ test('OT32 presets use the largest approved word and matching banks without dupl
    const module=built.draft.modules[selection.slot];
    assert.deepEqual(validateModule(module),[],built.recipeId+' '+selection.slot);
    for(const claim of contentClaimsForModule(module,ot32)){
-    assert.equal(seen.has(claim),false,built.recipeId+' repeats '+claim);
-    seen.add(claim);
+    assert.equal(seen.has(module.type+':'+claim),false,built.recipeId+' repeats '+claim);
+    seen.add(module.type+':'+claim);
    }
   }
  }
@@ -44,10 +44,9 @@ test('OT32 presets use the largest approved word and matching banks without dupl
  assert.deepEqual(wordLines(odd.incorrect),ot32.preparedActivities.oddWords.unrelated);
 
  const wordSearch=forType(second,'word-search');
- assert.equal(parseSearchWords(wordSearch.words).length,12,
-  'Use the full large search capacity when a nonrepeating reviewed bank fits');
+ assert.deepEqual(wordSearch.words.split('\n'),ot32.preparedActivities.wordSearch.words);
  const grid=generateWordSearch(wordSearch);
- assert.equal(grid.placements.length,12);
+ assert.equal(grid.placements.length,ot32.preparedActivities.wordSearch.words.length);
  const allowed=new Set([
   ...ot32.preparedActivities.wordSearch.words,
   ...ot32.vocabulary.entries.filter(v=>v.scope!=='application').map(v=>v.term),
@@ -55,11 +54,6 @@ test('OT32 presets use the largest approved word and matching banks without dupl
  for(const word of parseSearchWords(wordSearch.words)){
   assert.ok(allowed.has(word),'Word search invented an unreviewed word: '+word);
  }
- const oddWords=new Set([...wordLines(odd.correct),...wordLines(odd.incorrect)]
-  .map(s=>s.toUpperCase().replace(/\s+/gu,'')));
- assert.ok(parseSearchWords(wordSearch.words).every(word=>!oddWords.has(word)),
-  'The full Word Search must not repeat What Doesn’t Belong vocabulary');
-
  const checklist=forType(third,'checkboxes');
  assert.equal(wordLines(checklist.correct).length,5);
  assert.equal(wordLines(checklist.incorrect).length,5);
@@ -71,14 +65,14 @@ test('OT32 presets use the largest approved word and matching banks without dupl
  assert.equal(JSON.stringify(ot32),snapshot,'Preset generation must not edit teacher-approved files');
 });
 
-test('Prefer the fullest valid bank, but never reuse items to inflate a worksheet',()=>{
+test('Prefer the prepared bank, then nonrepeating same-type alternatives',()=>{
  const candidate=(id,claims)=>({moduleId:'match-words',contentId:id,claims});
  const full=candidate('all-six',['pair:a','pair:b','pair:c','pair:d','pair:e','pair:f']);
  const compact=candidate('only-three',['pair:a','pair:b','pair:c']);
- assert.equal(chooseUnusedLessonContent([compact,full],new Set(),{preferFullBank:true}).candidate.contentId,'all-six');
- assert.equal(chooseUnusedLessonContent([full,compact],new Set()).candidate.contentId,'only-three',
+ assert.equal(chooseUnusedLessonContent([compact,full],new Set()).candidate.contentId,'only-three');
+ assert.equal(chooseUnusedLessonContent([full,compact],new Set(),{preferCompactBank:true}).candidate.contentId,'only-three',
   'Build My Own preserves a compact first choice so a second instance can use different pairs');
- const selected=chooseUnusedLessonContent([full,compact],new Set(['pair:f']),{preferFullBank:true});
+ const selected=chooseUnusedLessonContent([full,compact],new Set(['pair:f']));
  assert.equal(selected.candidate.contentId,'only-three',
   'A smaller nonrepeating activity beats a larger one that repeats an answer');
  assert.deepEqual(selected.reused,[]);

@@ -54,7 +54,6 @@ export type ReviewIssue={
  conflicts?:string[];
  /** Context from the actual preset assignment, not guessed from the JSON. */
  conflictSources?:RecipeConflictSource[];
- usedVocabulary?:string[];
  area?:IntegrityArea;
  path?:string;
  schemaRepair?:SchemaRepair;
@@ -79,7 +78,7 @@ const issue=(message:string,taskId:string,fieldId:string,moduleId?:ModuleId):Rev
 export function reviewIssueTarget(message:string):ReviewIssue{
  // Keep compatibility with legacy preset errors that were plain strings.
  // Typed RecipeContentConflictError carries these fields directly.
- const presetActivity=message.match(/^Preset [1-3]:.*?\b(medium-word-search|word-search|connect-big-idea|odd-words|match-words)\b/u)?.[1];
+ const presetActivity=message.match(/^Preset [1-4]:.*?\b(medium-word-search|word-search|connect-big-idea|odd-words|match-words)\b/u)?.[1];
  if(presetActivity){
   const target=reviewIssueTarget(presetActivity+': '+message);
   return {...target,id:target.taskId+':'+message,message};
@@ -114,7 +113,7 @@ export function reviewIssueTarget(message:string):ReviewIssue{
   return issue(message,'multiple-choice-bank','review-field-multiple-choice-bank','multiple-choice');
  // Catch recipe errors with the named activity, even if the prefix is
  // a preset name or the generator changes the prose around that activity.
- if(/^(?:Preset [1-3]|Recipe preset-[1-3]|No approved|Lesson .* has no valid)/iu.test(message)){
+ if(/^(?:Preset [1-4]|Recipe preset-[1-4]|No approved|Lesson .* has no valid)/iu.test(message)){
   const id=[...moduleIds].sort((a,b)=>b.length-a.length).find(id=>
    new RegExp('(^|[^a-z-])'+id+'([^a-z-]|$)','iu').test(message));
   if(id)return reviewIssueTarget(id+': '+message);
@@ -204,7 +203,6 @@ export function buildReviewPreflight(lesson:Lesson,
       message:error.message,recipeId:error.recipeId,slot:error.slot,
       conflicts:[...error.conflicts],
       conflictSources:error.sources.map(source=>({...source})),
-      usedVocabulary:[...error.usedVocabulary],
      });
     }else messages.push(recipe.name+': '+(error instanceof Error?error.message:String(error)));
    }

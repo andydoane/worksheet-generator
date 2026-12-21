@@ -173,8 +173,7 @@ const recordFromFact=(fact:any):SelectedFact=>{
  return out;
 };
 /** Replace only one prepared selection; canonical lesson facts never change.
- * An old duplicate can be reselected to resync stale copied text, but newly
- * choosing a different ID may not introduce duplicate activity selections.
+ * Different activity types may select the same fact; Sort rows must be distinct.
  */
 export function selectFact(lesson:Lesson,kind:FactUse,factId:string,index?:number):Lesson{
  const fact=factOf(lesson,factId);
@@ -191,20 +190,11 @@ export function selectFact(lesson:Lesson,kind:FactUse,factId:string,index?:numbe
   if(index===undefined&&items.length>=8)throw Error('Sort the Story has a maximum of eight facts.');
   if(index!==undefined&&(index<0||index>=items.length))
    throw Error('This Sort the Story row no longer exists.');
-  const current=index===undefined?undefined:items[index]?.factId;
   if(items.some((item,i)=>i!==index&&item.factId===factId))
    throw Error('That fact is already selected in Sort the Story.');
-  if(current!==factId&&(['trueFalse','trueFalseMaze'] as const)
-   .some(key=>selections[key]?.factId===factId))
-   throw Error('That fact is already selected for a True/False activity.');
   if(index===undefined)items.push(recordFromFact(fact));
   else items[index]=recordFromFact(fact);
  }else{
-  const current=selections[kind]?.factId;
-  const other=kind==='trueFalse'?'trueFalseMaze':'trueFalse';
-  if(current!==factId&&(selections[other]?.factId===factId||
-   (selections.sortStory??[]).some((item:SelectedFact)=>item.factId===factId)))
-   throw Error('That fact is already selected elsewhere in this booklet.');
   selections[kind]=recordFromFact(fact);
  }
  return next;
@@ -216,10 +206,7 @@ export function selectFact(lesson:Lesson,kind:FactUse,factId:string,index?:numbe
 export function movableSortFacts(lesson:Lesson,kind:'trueFalse'|'trueFalseMaze'){
  const choices=eligibleFacts(lesson,kind);
  const rows=sortSelections(lesson);
- const other=kind==='trueFalse'?'trueFalseMaze':'trueFalse';
- const otherId=selectedFact(lesson,other)?.factId;
  return choices.filter((fact:any)=>{
-  if(fact.id===otherId)return false;
   const index=rows.findIndex(row=>row.factId===fact.id);
   if(index<0||rows.length<=4)return false;
   const remaining=rows.filter((_,i)=>i!==index);
@@ -231,7 +218,7 @@ export function moveSortFactToChoice(
  lesson:Lesson,kind:'trueFalse'|'trueFalseMaze',factId:string,
 ):Lesson{
  if(!movableSortFacts(lesson,kind).some((f:any)=>f.id===factId))
-  throw Error('Moving this fact would leave Sort the Story invalid or reuse another activity’s selection.');
+  throw Error('Moving this fact would leave Sort the Story invalid.');
  const next=clone(lesson);
  next.preparedActivities.sortStory=sortSelections(next).filter(item=>item.factId!==factId);
  return selectFact(next,kind,factId);
@@ -252,7 +239,7 @@ export function createAdaptedFact(
  if(!text||text.length>limit)
   throw Error('Enter a shorter statement of 1–'+limit+' characters.');
  if(text===String(source.statement).trim())
-  throw Error('This is the original wording. Select or move the existing fact instead.');
+  throw Error('This is the original wording. Select the existing fact instead.');
  if(factsOf(lesson).some((f:any)=>
   String(f.statement).trim().toLocaleLowerCase('en')===text.toLocaleLowerCase('en')))
   throw Error('That exact statement is already in the canonical fact pool.');
@@ -295,7 +282,7 @@ export function suggestUnusedFact(lesson:Lesson,kind:FactUse,index?:number):stri
  const rows=kind==='sortStory'?sortSelections(lesson):[];
  const current=kind==='sortStory'?rows[index??-1]?.factId:
   selectedFact(lesson,kind as 'trueFalse'|'trueFalseMaze')?.factId;
- const used=factUsage(lesson);
+ const used=new Set(rows.map(row=>row.factId));
  const candidates=eligibleFacts(lesson,kind).filter((fact:any)=>
   fact.id!==current&&!used.has(fact.id));
  if(kind==='sortStory'){

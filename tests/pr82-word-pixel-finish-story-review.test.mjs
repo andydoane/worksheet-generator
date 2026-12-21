@@ -66,7 +66,7 @@ test('Unscramble selects valid lesson vocabulary without inventing content',()=>
  assert.ok(options.some(x=>x.term==='BREAD'));
  assert.ok(options.some(x=>x.term==='MANNA'));
  assert.ok(options.every(x=>validateModule({type:'unscramble-words',
-  first:x.term,second:'MOSES',seed:1}).length===0));
+  first:x.term,second:x.term==='MOSES'?'MANNA':'MOSES',seed:1}).length===0));
  const next=chooseUnscramble(ot32,0,'BREAD');
  assert.equal(unscrambleWords(next)[0],'BREAD');
  assert.equal(next.preparedActivities.unscrambleWords.origin,'suggested');

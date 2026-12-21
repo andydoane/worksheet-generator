@@ -3,7 +3,7 @@ import TrueFalsePrintPreview from '../TrueFalsePrintPreview.tsx';
 import PuzzlePreview from '../PuzzlePreview.tsx';
 import type {Lesson} from './model.ts';
 import {
- createAdaptedFact,eligibleFacts,factSelectionIssues,factUsage,
+ createAdaptedFact,eligibleFacts,factSelectionIssues,
  movableSortFacts,moveSortFactToChoice,selectFact,selectedFact,suggestUnusedFact,
 } from './storyFactEditor.ts';
 
@@ -14,10 +14,7 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
  const selected=selectedFact(lesson,kind);
  const canonical=lesson.facts?.find((fact:any)=>fact.id===selected?.factId);
  const issues=factSelectionIssues(lesson,kind);
- const usage=factUsage(lesson);
  const options=eligibleFacts(lesson,kind);
- const otherUses=(usage.get(selected?.factId??'')??[]).filter(label=>
-  label!==(kind==='trueFalse'?'True/False':'True/False Maze'));
  const alternative=suggestUnusedFact(lesson,kind);
  const isMaze=kind==='trueFalseMaze';
  const title=isMaze?'True/False Maze':'True/False';
@@ -59,7 +56,7 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
   <div className="review-note">
    <h3>{title} · choose a canonical fact</h3>
    <p>Every prepared statement and correct answer must match its selected canonical fact. The original fact is never edited by this activity.</p>
-   <p>Choose an unused fact, move a fitting fact from Sort the Story, or create a shorter teacher-reviewed adaptation linked to a source fact. {title} permits up to {limit} characters.</p>
+   <p>Choose any fitting canonical fact, including one used by another activity, or create a shorter teacher-reviewed adaptation linked to a source fact. {title} permits up to {limit} characters.</p>
   </div>
   <label>Selected canonical fact
    <select value={selected?.factId??''} onChange={e=>{if(e.target.value)apply(e.target.value);}}>
@@ -68,14 +65,9 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
      <option value={selected.factId}>{canonical?
       'Too long ('+String(canonical.statement).trim().length+'/'+limit+'): '+selected.factId:
       'Canonical fact not found: '+selected.factId}</option>}
-    {options.map((fact:any)=>{
-     const other=(usage.get(fact.id)??[]).filter(label=>
-      label!==(isMaze?'True/False Maze':'True/False'));
-     return <option key={fact.id} value={fact.id} disabled={other.length>0}>
+    {options.map((fact:any)=><option key={fact.id} value={fact.id}>
       {fact.isTrue?'TRUE':'FALSE'} · {fact.id} · {fact.statement}
-      {other.length?' (used: '+other.join(', ')+')':''}
-     </option>;
-    })}
+     </option>)}
    </select>
   </label>
   {selected&&<div className="review-fact-detail">
@@ -91,9 +83,6 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
       canonical.source.filename+' · page '+(canonical.source.page??'?'):
       'no recorded citation'}
     {canonical?.teacherReviewRequired?' · teacher review required':''}</p>
-   {otherUses.length>0&&<p className="review-warning" role="status">
-    Also selected for: {otherUses.join(', ')}. Choose a distinct fact to avoid repeated printed content.
-   </p>}
    {canonical?.sourceIds?.length>0&&<details className="review-sources">
     <summary>Compare with original Story Notes</summary>
     {canonical.sourceIds.map((id:string)=>{
@@ -108,7 +97,7 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
   </div>}
   <div className="review-match-actions">
    <button type="button" className="review-secondary" disabled={!alternative}
-    onClick={()=>alternative&&apply(alternative)}>Choose another unused fact</button>
+    onClick={()=>alternative&&apply(alternative)}>Choose another fact</button>
    {canonical&&issues.some(issue=>issue.message.includes('differs from canonical'))&&
     canonical.statement.trim().length<=limit&&
     <button type="button" className="review-secondary"
@@ -116,7 +105,7 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
   </div>
   <div className="review-note review-fact-repair">
    <h3>Create a shorter, source-linked fact</h3>
-   <p>Use this when the original canonical statement is too long, already used, or your prepared statement has no fact ID. You supply and approve the truthful wording; the editor does not invent or verify new facts.</p>
+   <p>Use this when the original canonical statement is too long or your prepared statement has no fact ID. You supply and approve the truthful wording; the editor does not invent or verify new facts.</p>
    <label>Original canonical fact to adapt
     <select value={sourceId} onChange={e=>{
      const id=e.target.value,record=lesson.facts?.find((f:any)=>f.id===id);
@@ -162,7 +151,7 @@ export default function FactChoiceReviewEditor({lesson,kind,onChange,onError}:{
     onClick={moveFromSort}>Move this fact here</button>
   </div>}
   {!alternative&&movable.length===0&&<p className="review-source">
-   No unused canonical fact currently fits. Create a shorter, teacher-reviewed adaptation above, or adjust the fact pool. The editor does not invent a statement.
+   No other canonical fact currently fits. Create a shorter, teacher-reviewed adaptation above, or adjust the fact pool. The editor does not invent a statement.
   </p>}
   <section className="review-activity-preview">
    <h3>{title} print preview</h3>

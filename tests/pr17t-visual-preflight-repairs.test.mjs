@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {buildWorksheetRecipe,RecipeContentConflictError} from '../src/worksheetRecipes.ts';
+import {buildWorksheetRecipe} from '../src/worksheetRecipes.ts';
 import {
- chooseDistinctPresetWordBanks,contentClaimsForModule,
+ contentClaimsForModule,
 } from '../src/lessonContentPool.ts';
 import {buildReviewPreflight,reviewIssueTarget} from '../src/review/preflight.ts';
 import {checkReviewContent,listReviewTasks} from '../src/review/model.ts';
@@ -105,70 +105,31 @@ test('Both word-search sizes report missing, duplicate, malformed, and overlong 
  assert.ok(searchIssues(['','MANNA'],'mediumWordSearch').some(x=>x.index===0));
 });
 
-test('Preset 2 joint selection chooses a nonrepeating pair instead of greedy failure',()=>{
- const candidate=(moduleId,contentId,claims)=>({moduleId,contentId,claims});
- const oddFull=candidate('odd-words','full',['vocab:locusts','vocab:manna','vocab:quail']);
- const oddAlternative=candidate('odd-words','alternative',['vocab:manna','vocab:quail']);
- const searchFull=candidate('word-search','full',['vocab:locusts','vocab:water','vocab:rock']);
- const plan=chooseDistinctPresetWordBanks([oddFull,oddAlternative],[searchFull],new Set());
- assert.equal(plan.odd.contentId,'alternative');
- assert.equal(plan.search.contentId,'full');
- assert.equal(chooseDistinctPresetWordBanks([oddFull],[searchFull],new Set()),undefined);
+test('Presets 2 and 4 keep prepared overlapping word banks without shrinking the search',()=>{
+ const lesson=structuredClone(ot32);
+ lesson.vocabulary.entries=[];
+ const words=lesson.preparedActivities.wordSearch.words;
+ lesson.preparedActivities.oddWords.related[0]=words[0];
+ const original=JSON.stringify(lesson);
+ for(const id of ['preset-2','preset-4']){
+  const result=buildWorksheetRecipe(lesson,id,{purpose:'editorial-review',seed:1});
+  assert.equal(result.openSlots.length,0);
+  const odd=Object.values(result.draft.modules).find(m=>m.type==='odd-words');
+  const search=Object.values(result.draft.modules).find(m=>m.type==='word-search');
+  assert.deepEqual(search.words.split('\n'),words);
+  assert.ok(contentClaimsForModule(odd,lesson).some(x=>contentClaimsForModule(search,lesson).includes(x)));
+ }
+ assert.deepEqual(lesson.vocabulary.entries,[]);
+ assert.equal(JSON.stringify(lesson),original);
 });
 
-const restrictedVocabulary=(terms)=>{
- const next=structuredClone(ot32);
- next.vocabulary.entries=next.vocabulary.entries.filter(entry=>
-  terms.includes(entry.term.toUpperCase()));
- return next;
-};
-test('Preset 2 recovers from scarce reviewed vocabulary using a shorter search',()=>{
- const before=JSON.stringify(ot32);
- const lesson=restrictedVocabulary([
-  'MOSES','AARON','JOSHUA','WILDERNESS','MANNA','QUAIL',
-  'WATER','ROCK','STAFF','SABBATH',
- ]);
- assert.equal(lesson.vocabulary.entries.length,10);
- const result=buildWorksheetRecipe(lesson,'preset-2',{purpose:'editorial-review',seed:1});
- assert.equal(result.openSlots.length,0);
- const odd=result.draft.modules['3:top-left-small'];
- const search=result.draft.modules['3:bottom-large'];
- assert.equal(odd.type,'odd-words');
- assert.equal(search.type,'word-search');
- const searchCount=search.words.trim().split('\n').length;
- assert.ok(searchCount>=4&&searchCount<10,'Use a 4–9-word reviewed fallback, not invented vocabulary');
- const overlap=contentClaimsForModule(odd,lesson).filter(x=>
-  contentClaimsForModule(search,lesson).includes(x));
- assert.deepEqual(overlap,[],'Repeated printed words are forbidden within the booklet');
- const allowable=new Set(lesson.vocabulary.entries.map(entry=>entry.term.toUpperCase()));
- assert.ok(search.words.split('\n').every(word=>allowable.has(word)));
- assert.equal(JSON.stringify(ot32),before);
-});
-
-test('Unavoidable conflicts carry structured module+slot and link directly to Word Search editor',()=>{
- const lesson=restrictedVocabulary(['MANNA','QUAIL','SABBATH','ROCK']);
- assert.equal(lesson.vocabulary.entries.length,4);
- let error;
- try{buildWorksheetRecipe(lesson,'preset-2',{purpose:'editorial-review',seed:1});}
- catch(e){error=e;}
- assert.ok(error instanceof RecipeContentConflictError,String(error));
- assert.equal(error.moduleId,'word-search');
- assert.equal(error.slot,'3:bottom-large');
- assert.equal(error.recipeId,'preset-2');
- assert.ok(error.conflicts.some(x=>x.startsWith('vocab:')));
- const report=buildReviewPreflight(lesson);
- const issue=report.issues.find(x=>x.recipeId==='preset-2'&&x.moduleId==='word-search');
- assert.ok(issue,'Preset conflict should be actionable even with 27/27 content conversions');
- assert.equal(issue.taskId,'word-search');
- assert.equal(issue.fieldId,'review-field-word-search');
- assert.equal(issue.slot,'3:bottom-large');
- assert.ok(issue.conflicts.some(x=>x.startsWith('vocab:')));
+test('Legacy diagnostics still route to the correct visual editors',()=>{
  const oldMessage='Preset 2: Preset 2 needs a distinct word-search activity at 3:bottom-large, but all approved alternatives repeat: vocab:locusts.';
  assert.equal(reviewIssueTarget(oldMessage).taskId,'word-search');
  assert.equal(reviewIssueTarget('connect-big-idea: phrase too long').taskId,'connect-phrase');
  assert.equal(reviewIssueTarget('medium-word-search: bad word').taskId,'medium-word-search');
  for(const id of ['connect-phrase','word-search','medium-word-search'])
-  assert.ok(listReviewTasks(lesson).some(task=>task.id===id));
+  assert.ok(listReviewTasks(ot32).some(task=>task.id===id));
 });
 
 test('OT31 and OT32 still build all three unchanged approved presets',()=>{
@@ -188,7 +149,7 @@ test('Repair navigation uses visual components and print-matched puzzle previews
  ]);
  assert.match(app,/setSelectedId\(issue.taskId\)/u);
  assert.match(app,/setFocusIssueField\(issue.fieldId\)/u);
- assert.match(app,/repairConflictWords/u);
+ assert.doesNotMatch(app,/repairConflictWords/u);
  assert.match(app,/ConnectPhraseReviewEditor lesson=\{lesson\}/u);
  assert.match(app,/WordSearchReviewEditor lesson=\{lesson\} kind="wordSearch"/u);
  assert.match(connect,/ConnectBigIdeaPrintPreview module=/u);

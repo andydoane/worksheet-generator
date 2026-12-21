@@ -31,11 +31,13 @@ These lessons are intended for elementary-aged children. **Choose the main chara
 - Preserve the source lesson's main teaching and significant difficult events; do not invent or quietly change its meaning. The teacher makes final editorial and Scripture decisions in Review Studio.
 - For `scriptureDisplay`, give the **chapter(s) containing the title story**, not just the book name and not an indiscriminate list of supporting references. Keep supporting passages in `scripturePassages`.
 
+**Content reuse policy:** Different activity types may use the same facts, words, phrases, Important Idea or memory verse in a booklet. Keep the teacher-prepared content rather than changing it to avoid cross-type repetition. Repeated instances of the same activity type need distinct content (Preset 1 requires two different Draw a Picture prompts). Each preset is independent. All individual activity limits, answer keys, schema, print fit and signoff requirements remain in force.
+
 ### Preferred workflow for a new conversion chat
 
 1. Read the Bible lesson and supplied slides for teaching content; do not invent events or Scripture.
 2. Prepare the 27 activity types and optional alternate **printable** content pools. Default to about 14 thoughtful canonical True/False facts (7–8 TRUE and 6–7 FALSE) and six prepared Multiple Choice questions.
-3. Reserve **distinct canonical fact IDs** for Sort the Story (4–8 balanced facts), Small True/False (≤80 characters), and Maze (≤65 characters). Exact canonical statement/truth matching is still required.
+3. Select canonical fact IDs for Sort the Story (4–8 distinct, balanced facts), Small True/False (≤80 characters), and Maze (≤65 characters). The same fact may appear in different activity types; exact canonical statement/truth matching is still required.
 4. Use short scene phrases for Small Draw a Picture and complete narrative sentences for Large Draw the Story. Apply every activity-specific **§4 contract**, not just the schema.
 5. Never claim BSB verification, rights clearance, teacher review or successful generator runs you didn't perform. A teacher makes these decisions in Review Studio.
 6. Parse and validate the precise candidate JSON, run real puzzles/layouts when available, report unrun checks **NOT RUN**, and deliver an unapproved content file plus a concise 27-activity handoff (not a source-ID inventory).
@@ -78,7 +80,7 @@ These defaults apply to newly prepared worksheet material, **not** the truth of 
 - **Who Am I?: use two or three identifying details.** Clues changed in **25/31** pairs, increasing from about **79 to 99 characters on average**. Generally aim for a first-person clue of around **90–115 characters**, within the hard **120-character** ceiling, naming distinctive actions/relationships rather than giving a generic clue. The answer must agree with the characters pool.
 - **Finish the Story: favor smooth narrative over a fact list.** Paragraphs were edited in **27/31** pairs. Write a readable miniature version of the story with chronological transitions and usually **12 meaningful, well-spaced single-word blanks**; students should understand the surrounding narrative without already knowing every blank. Respect the 1,100-character maximum.
 - **Unscramble Words: choose central, concrete answers.** Answers changed in **21/31** pairs. Recognizable people and story objects (for example, RUTH / NAOMI, SAMUEL / ELI, or DAGON / COWS) often work better than generic or abstract terms. Prepare exactly **two** legal, scrambleable answers; avoid words already claimed by the earlier Medium Word Search in Preset 1.
-- **Odd Words / Checkboxes: prepare five good decoys per activity when possible.** The unrelated/incorrect selections changed in **27/31** pairs for each activity; random suggestion use may account for some edits. Favor familiar, single-word, Bible-plausible people, places, and things *not relevant to this particular lesson*. Double-check for accidental lesson relevance, duplicates, and decoys reused between the two activities. The repository's decoy pool provides candidates, **not guaranteed wrong answers**.
+- **Odd Words / Checkboxes: prepare five good decoys per activity when possible.** The unrelated/incorrect selections changed in **27/31** pairs for each activity; random suggestion use may account for some edits. Favor familiar, single-word, Bible-plausible people, places, and things *not relevant to this particular lesson*. Double-check for accidental lesson relevance and duplicates within each activity. The same decoy may appear in different activity types. The repository's decoy pool provides candidates, **not guaranteed wrong answers**.
 
 **Preserve what already works.** The Large Draw the Story captions were unchanged in **31/31** pairs and Story Order selections in **27/31**. Keep chronological, clearly drawable scenes unless a real defect is found. Most edits to memory-verse activities reflect the teacher changing source wording to the **verified BSB**; do not count these as editorial failures or pretend an unreviewed draft has completed Scripture verification.
 
@@ -147,7 +149,7 @@ That example illustrates a **legacy optional field**, not a request to create do
 1. **Read the real inputs.** Identify the lesson, Scripture passages, Big Idea, story timeline, original memory-verse reference and translation, and any genuine teaching concerns.
 2. **Define printable lesson details.** Create `schemaVersion:1`, stable lesson `id`, `curriculum` and `lessonDetails`. Use truthful wording and label any suggested material for teacher review.
 3. **Build canonical true/false facts.** Aim for about 14 worthwhile distinct `facts[]` (normally 7–8 TRUE and 6–7 FALSE); never pad a weak lesson. Make every truth key unambiguous.
-4. **Allocate unique fact IDs.** Reserve 4–8 balanced facts for Sort the Story, a different ≤80-character fact for Small True/False and a different ≤65-character fact for Maze. Selected statements and truth values must exactly match their canonical fact.
+4. **Select canonical fact IDs.** Choose 4–8 distinct, balanced facts for Sort the Story, a ≤80-character fact for Small True/False and a ≤65-character fact for Maze; these activities may share facts. Selected statements and truth values must exactly match their canonical fact.
 5. **Prepare worthwhile questions.** Aim for six different `preparedActivities.multipleChoice[]` entries, each with three distinct choices and exactly one correct answer. Original source `questions[]` need not be copied into the file.
 6. **Prepare useful alternatives.** Where available, retain real printable `vocabulary`, `characters`, `drawingPrompts`, `matchingPairs` and `keyPhrases` pools. These support varied presets and activity switching; don't replace them with empty provenance inventories.
 7. **Write all 27 activity types.** Follow the §4 recipes and their actual module limits. Small drawing prompts are scene phrases; Large Draw the Story captions are complete sentences. Preserve chronological Story Order, answer-key consistency, word-bank distinctness and puzzle feasibility.
@@ -221,11 +223,11 @@ Optional sections include `schemaStatus`, `characters`, `matchingPairs`, `drawin
 
 ### Canonical facts, IDs and length budgets
 
-Every prepared record in `preparedActivities.trueFalse`, `preparedActivities.trueFalseMaze` and `preparedActivities.sortStory[]` needs a real `factId` from `facts[]`. Its `statement` and boolean `isTrue` must match that canonical fact **exactly**. Never copy a shortened paraphrase into a prepared selection while retaining the old long fact ID. Review Studio prohibits reusing the same ID across these three activities, so reserve distinct facts.
+Every prepared record in `preparedActivities.trueFalse`, `preparedActivities.trueFalseMaze` and `preparedActivities.sortStory[]` needs a real `factId` from `facts[]`. Its `statement` and boolean `isTrue` must match that canonical fact **exactly**. Never copy a shortened paraphrase into a prepared selection while retaining the old long fact ID. Different activity types may reuse the same ID; do not duplicate a row within Sort the Story.
 
-**Historical reference warning:** the approved OT31 sample predates this uniqueness guard and reuses `tf-07` in multiple prepared activities. Use its field shapes, **not** its repeated fact selections, when preparing new curricula.
+The approved OT31 sample reuses `tf-07` in multiple prepared activity types, which is permitted.
 
-- **True/False:** 80-character maximum. **Maze:** 65-character maximum. **Sort the Story:** 4–8 distinct canonical facts, each ≤115 characters, including at least one TRUE and one FALSE. Reserve unused suitable facts for True/False and Maze; don't allocate all short facts to Sort.
+- **True/False:** 80-character maximum. **Maze:** 65-character maximum. **Sort the Story:** 4–8 distinct canonical facts, each ≤115 characters, including at least one TRUE and one FALSE. Facts used by Sort may also be used by True/False and Maze if they fit.
 - For a faithfully shortened version, create a **new canonical fact ID**, a truthful adapted `statement`, the **same `isTrue`**, `origin:"adapted"` (or `"suggested"` if it cannot be verified) and `teacherReviewRequired:true`. The original fact stays unchanged; optional `adaptedFromFactId` can record lineage, but no original-document citation is required. Select the new fact ID in the prepared activity.
 - If the source does not support a shortened statement, mark a review decision instead of inventing a sourced fact. Review Studio now supports teacher-confirmed adaptations and moving eligible facts out of Sort the Story when its remaining rows stay valid.
 
@@ -261,7 +263,7 @@ These are **preferred preparation quantities, not schema minima, hard maxima, or
 
 The **prepared worksheet choices** in `preparedActivities.multipleChoice[]` normally number six. Read original questions as teaching material and preserve their meaning when adapting them, but the original `questions[]` archive is **optional** and not an approval condition. Preserve the correct Big Idea, Scripture attribution and printable lesson alternatives. Canonical `facts[]` is a selectively prepared True/False bank, not a historical question archive.
 
-Allocate separate canonical `factId` values before building the activities. Sort the Story needs **4–8** distinct facts with both truth values; Small True/False needs one separate fact **≤80 characters**, and True/False Maze another separate fact **≤65 characters**. Every prepared statement and truth value must match its referenced canonical record *exactly*. With a bank of roughly 14, keep suitable facts available for all three activities rather than using every short fact for Sort. Each of the usual six Multiple Choice candidates needs exactly **three distinct answer choices with one correct**, plausible distractors, and a nonredundant source-grounded question.
+Select canonical `factId` values before building the activities. Sort the Story needs **4–8** distinct facts with both truth values; Small True/False needs one fact **≤80 characters**, and True/False Maze one fact **≤65 characters**. These different activity types may use the same facts. Every prepared statement and truth value must match its referenced canonical record *exactly*. Each of the usual six Multiple Choice candidates needs exactly **three distinct answer choices with one correct**, plausible distractors, and a nonredundant source-grounded question.
 
 **Required delivery counts:** Report the number of canonical TRUE facts, canonical FALSE facts, and prepared Multiple Choice questions; explain meaningful deviations from the normal targets. Do **not** require a count of archived source questions.
 
@@ -284,14 +286,14 @@ Allocate separate canonical `factId` values before building the activities. Sort
 | `unscramble-verse` | `unscrambleVerse` | 4–8 bracketed blanks; marked passage ≤240 chars; reference ≤38 |
 | `circle-mistakes` | `circleMistakes` | Error-filled paragraph ≤475 chars; specified mistake count 1–8; distinguish deliberate mistakes from original Scripture |
 | `medium-word-search` | `mediumWordSearch` | 1–6 distinct A–Z words/phrases, 2–9 letters each excluding spaces |
-| `true-false-maze` | `trueFalseMaze` | Statement ≤65 chars; truthful `isTrue`, distinct canonical `factId`, exact matching wording |
+| `true-false-maze` | `trueFalseMaze` | Statement ≤65 chars; truthful `isTrue`, canonical `factId`, exact matching wording |
 | `big-idea-cryptogram` | `bigIdeaCryptogram` | Code phrase ≤62 chars and ≤18 distinct letters; can use approved story phrase instead of canonical Big Idea |
 | `upside-down-verse` | `upsideDownVerse` | Memory Verse ≤240 total chars and ≤160 letters; reference ≤42 |
 | `connect-big-idea` | `connectBigIdea` | 4–20 words, ≤125 chars, each word ≤12; may use a separate approved story phrase |
 | `pixel-picture` | `pixelPicture` | 30–85-character phrase, words ≤18 characters, English letters/digits/simple punctuation, and a repeated letter; generator selects the picture |
 | `finish-story` | `finishStory` | Coherent paragraph ≤1,100 characters; **6–12** single-word `[blanks]` ≤16 characters each; emphasized Story Note words are not mandatory blanks |
 | `story-order` | `storyOrder` | **5–8** chronological events, each ≤115 chars; preserve true event order |
-| `sort-story` | `sortStory` | 4–8 separate canonical `factId`s, matching wording/truth, each ≤115 chars, at least one TRUE and FALSE; reserve suitable facts for True/False and Maze |
+| `sort-story` | `sortStory` | 4–8 separate canonical `factId`s, matching wording/truth, each ≤115 chars, at least one TRUE and FALSE |
 | `draw-story` | `drawStory` | 4–6 narrative drawing captions, each ≤105 chars; complete sentences, not "Draw…" instructions |
 | `word-search` | `wordSearch` | 4–12 distinct A–Z words/phrases, each 2–12 letters excluding spaces |
 | `verse-cryptogram` | `verseCryptogram` | Exact verse ≤145 chars, reference ≤42; puzzle letter and print-fit checks |
@@ -305,7 +307,7 @@ Allocate separate canonical `factId` values before building the activities. Sort
 
 - A `preparedActivities.multipleChoice[]` item needs `id`, `question`, `correctAnswer`, `choices`, and `origin`; the `choices` contain exactly one `isCorrect:true`. The printable generator shuffles the answers, **not** the teacher’s editing screen.
 - `oddWords.related` and `checkboxes.correct` are **small selected subsets** of the lesson vocabulary; do not paste every story word into these activities. OT21 failed because the list held **six** story-related words where a maximum of five is allowed.
-- `unscrambleWords.answers` must have two distinct useful entries. Review Studio can offer two defaults and retain extra saved alternatives, but fresh conversions should prepare exactly two. **Preset 1 also forbids reusing a word already printed in its earlier Medium Word Search.** If 27/27 activities convert but the preset reports a word overlap, open the Unscramble repair editor: it identifies the already-using activity and suggests two usable, unclaimed lesson vocabulary terms (with existing Story Note references, if present). The reported repeated word may come from an automatically generated alternate pair, not the two saved answers. Choose and review a replacement pair, then rerun all four preset checks.
+- `unscrambleWords.answers` must have two distinct useful entries. Review Studio can offer two defaults and retain extra saved alternatives, but fresh conversions should prepare exactly two. Reusing an answer from Medium Word Search is allowed. Review Studio still checks that both answers are distinct and valid within the scramble.
 - `preparedActivities.crossword[]` holds `{"answer":"WORD","clue":"Specific source-grounded clue"}` entries. Review Studio displays the grid after a brief typing pause; final preflight always checks the actual generator.
 - Marked verse fields (`finishVerse.markedVerse`, `unscrambleVerse.markedVerse`) use **square brackets** around selected words; every other verse word remains ordinary text.
 - The teacher can copy compatible 4–8 blank selections between Finish the Verse and Unscramble the Verse in Review Studio.
@@ -382,7 +384,7 @@ Prepare **six distinct, meaningful questions per lesson by default** in `prepare
 
 #### 03. `true-false` — Small True/False (`preparedActivities.trueFalse`)
 
-Statement **1–80 characters**. `factId` must refer to a real `facts[]` record with **identical** `statement` and Boolean `isTrue`. Allocate this ID to this activity alone: do not reuse it in Sort the Story or Maze. Keep the statement truthful about the lesson without requiring source citation fields; a deliberately false statement must actually be false, not merely ambiguous.
+Statement **1–80 characters**. `factId` must refer to a real `facts[]` record with **identical** `statement` and Boolean `isTrue`. The same fact may also be used in Sort the Story or Maze. Keep the statement truthful about the lesson without requiring source citation fields; a deliberately false statement must actually be false, not merely ambiguous.
 
 **Wrong:** using an overlong canonical fact's ID with a silently shortened prepared statement. Create a separate linked `facts[]` adaptation with a new ID, preserved source/truth, and `teacherReviewRequired:true`, or move an eligible fact in Review Studio. `factId` is **editor-required even when the bare schema allows it to be omitted**.
 
@@ -429,7 +431,7 @@ Uses the **canonical selected memory verse**: **3–75 words**, reference **1–
 
 **1–5 story-related** entries and **1–5 unrelated** entries, **6–10 total**. Each entry **≤12 characters including spaces**; short phrases are allowed if they follow the word-list format. Entries must be distinct ignoring case. Mark invented decoys as `unrelatedOrigin:"suggested"` and review them for accidental relevance.
 
-**Wrong:** six correct entries, duplicate words across sides, or a long two-word phrase. Review Studio's five-random-decoy button is optional; the converter should still prepare useful reviewed candidates. Don't reuse the other activity's selected decoys.
+**Wrong:** six correct entries, duplicate words across sides, or a long two-word phrase. Review Studio's five-random-decoy button is optional; the converter should still prepare useful reviewed candidates.
 
 **Schematic prepared-activity JSON** (replace all illustrative words, IDs and citations with verified lesson-specific data):
 
@@ -484,7 +486,7 @@ Uses the **canonical selected memory verse**: **3–75 words**, reference **1–
 
 **1–5 correct** and **1–5 incorrect** entries. Each is **one or two words**, **≤14 characters including spaces**; all choices distinct ignoring case. Put genuinely story-relevant words in `correct`; teacher reviews the `incorrect` decoys. Record `incorrectOrigin:"suggested"` for generated decoys.
 
-**Wrong:** six entries on one side, 15-character phrases, or overlap with Odd Words decoys. Review Studio's picker can suggest five different decoys and avoids words already assigned to the other activity.
+**Wrong:** six entries on one side, 15-character phrases, or duplicate choices within Checkboxes. Review Studio can suggest five distinct decoys; it excludes known story-related words, not decoys from another activity.
 
 **Schematic prepared-activity JSON** (replace all illustrative words, IDs and citations with verified lesson-specific data):
 
@@ -682,7 +684,7 @@ A short narrative paragraph **1–475 characters** with **1–8 deliberate error
 
 Canonical fact selection as for Small True/False, but **≤65 characters** and a **different `factId`** from True/False and Sort the Story. The Boolean truth must be intentionally and factually correct. The maze's answer comes from this canonical fact.
 
-**Wrong:** a prepared statement without `factId`, or reusing a canonical ID already in Sort the Story. If the source statement is too long, create a separate reviewed adaptation with its own ID.
+**Wrong:** a prepared statement without `factId` or with mismatched wording or truth. If the source statement is too long, create a separate reviewed adaptation with its own ID.
 
 **Schematic prepared-activity JSON** (replace all illustrative words, IDs and citations with verified lesson-specific data):
 
@@ -859,9 +861,9 @@ A coherent age-appropriate paragraph **≤1,100 characters**, containing **6–1
 
 #### 21. `sort-story` — Large Sort the Story (`preparedActivities.sortStory`)
 
-**4–8** prepared selections taken from a pool of **about 14 carefully chosen facts** (normally 7–8 TRUE, 6–7 FALSE), each a different **canonical `facts[].id`**, with **identical** `statement` and `isTrue`; each **≤115 characters** and include both TRUE and FALSE. Reserve unused, independently valid fact IDs for the Small True/False and Medium Maze—avoid assigning every short fact to Sort.
+**4–8** prepared selections taken from a pool of **about 14 carefully chosen facts** (normally 7–8 TRUE, 6–7 FALSE), each a different **canonical `facts[].id`**, with **identical** `statement` and `isTrue`; each **≤115 characters** and include both TRUE and FALSE. Fitting facts may also be used for Small True/False and Medium Maze.
 
-**Wrong:** copying `tf-demo-01` from Small True/False, paraphrasing only prepared text, or ignoring a missing `factId` because schema doesn't mark it required. Review Studio can move facts out of Sort when at least four and both truth values remain.
+**Wrong:** duplicating a fact in two Sort rows, paraphrasing only prepared text, or ignoring a missing `factId` because schema doesn't mark it required. Review Studio can move facts out of Sort when at least four and both truth values remain.
 
 **Schematic prepared-activity JSON** (replace all illustrative words, IDs and citations with verified lesson-specific data):
 
@@ -1101,7 +1103,7 @@ The **fourth numbered preset** is built from the same 27 reviewed activity types
 | 3 | SS, M, M (`small-small-medium-medium`) | Small **Multiple Choice** (left); Small **Draw a Picture** (right); Medium **Pixel Picture**; Medium **Solve the Code** |
 | 4 | M, SS, M (`medium-small-small-medium`) | Medium **Match the Words**; Small **True or False** (left); Small **What Doesn't Belong?** (right); Medium **Unscramble the Verse** |
 
-**Source preparation:** Preset 4 needs all eleven modules, including a reviewed crossword with 6–10 interlocking answers and a separate Large Word Search plus Odd Words bank **without repeated printed vocabulary**. There is one Multiple Choice question in Preset 4; the standard six prepared candidates still supply cross-preset alternatives. Review Studio preflight verifies **all four** numbered presets and blocks approval if any one cannot be filled. Do not confuse a passing `27/27` module count with successful construction of every numbered preset.
+**Source preparation:** Preset 4 needs all eleven modules, including a reviewed crossword with 6–10 interlocking answers and a separate Large Word Search plus Odd Words bank; the search and Odd Words may share vocabulary. There is one Multiple Choice question in Preset 4; the standard six prepared candidates still supply cross-preset alternatives. Review Studio preflight verifies **all four** numbered presets and blocks approval if any one cannot be filled. Do not confuse a passing `27/27` module count with successful construction of every numbered preset.
 
 ## 5. BSB and Scripture rules
 
@@ -1146,7 +1148,7 @@ For examples of older field shapes, the [legacy unapproved starter](../curriculu
 - [ ] Small drawing: each `drawingPrompts[].prompt` and `preparedActivities.drawPicture.prompt` naturally completes **“Draw a picture of …”**, is ≤105 characters, and has no imperative prefix, final period, or full past-tense sentence. Large drawing: 4–6 full, capitalized, punctuated, nonduplicate narrative sentences in chronological order, ≤105 characters each.
 - [ ] Canonical facts: default to **about 14 meaningful facts** (7–8 TRUE, 6–7 FALSE), with no padding or hard cap; all prepared Sort/True-False/Maze selections have existing, **unique** `factId` values, *exact* canonical `statement` and `isTrue`, 115/80/65 character budgets and both truth values in Sort. No silent shortening of an original fact.
 - [ ] Multiple Choice: default to **six high-quality prepared questions**, explain warranted deviations; each question ≤105 characters, exactly three distinct choices ≤42 characters, one true flag and `correctAnswer` matching the correct choice. Original `questions[]` archival records are optional.
-- [ ] Odd Words: 1–5 related, 1–5 unrelated, **6–10 total**, each entry ≤12 characters, no duplicates. Checkboxes: 1–5 per side, one/two words ≤14 characters, no duplicates or unnecessary overlap with selected Odd Words decoys.
+- [ ] Odd Words: 1–5 related, 1–5 unrelated, **6–10 total**, each entry ≤12 characters, no duplicates. Checkboxes: 1–5 per side, one/two words ≤14 characters, no duplicates within Checkboxes.
 - [ ] Unscramble the Words: **exactly two** distinct actually scrambleable answers, each 3–10 **total** letters across one/two words.
 - [ ] Who Am I: a descriptive clue ≤120 printable characters and a 1–14-letter answer, without a pointless repeated trailing question.
 - [ ] Match Words: 3–6 clear pairs, no commas within cells, unique right and left labels ≤22 characters. Word searches: correctly sized A–Z-only words/phrases, no duplicates.

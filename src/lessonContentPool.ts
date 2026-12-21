@@ -31,7 +31,6 @@ type LessonWithOptions=LessonActivityData&{
 export function contentClaimsForModule(
  module:ActivityModule,lesson:LessonActivityData,
 ):string[]{
- const p=lesson.preparedActivities;
  const facts=lesson.facts??[];
  const f=(text:string)=>facts.find(x=>normalized(x.statement)===normalized(text));
  switch(module.type){
@@ -64,7 +63,17 @@ export function contentClaimsForModule(
   case 'connect-big-idea':return [claim('phrase',module.idea)];
   case 'match-words':return distinct(textList(module.pairs).map(line=>
    claim('pair',line)));
-  default:return [];
+  case 'first-letters':
+  case 'finish-verse':
+  case 'unscramble-verse':
+  case 'verse-cryptogram':
+  case 'spiral-verse':
+  case 'upside-down-verse':
+  case 'connect-verse':return [claim('verse',module.verse.replace(/[\[\]]/gu,''))];
+  case 'finish-story':return [claim('story',module.story.replace(/[\[\]]/gu,''))];
+  case 'circle-mistakes':return [claim('paragraph',module.text)];
+  case 'pixel-picture':return [claim('phrase',module.phrase)];
+  case 'crossword':return distinct(textList(module.entries).map(line=>claim('answer',line.split(',')[0])));
  }
 }
 
@@ -97,7 +106,7 @@ export function lessonContentPool(lesson:LessonActivityData,seed=1):LessonConten
  }
 
  // Canonical facts are approved independently. Use the same fact identities
- // across small True/False and Medium True/False Maze so they never collide.
+ // within each activity type; different types may share a fact.
  for(const fact of lesson.facts??[]){
   add('true-false','fact:'+fact.id,{
    type:'true-false',statement:fact.statement,
@@ -183,9 +192,7 @@ export function lessonContentPool(lesson:LessonActivityData,seed=1):LessonConten
  }
 
  // Alternate story word searches use only approved lesson vocabulary.
- // Prefer full-size grids (12 for Large, 6 for Medium) while retaining
- // every valid Large fallback down to four. A full What Doesn't Belong
- // bank may consume terms needed by the search. Never invent vocabulary.
+ // Retain valid alternatives for repeated instances. Never invent vocabulary.
  // Bound candidate counts to keep publishing/review deterministic.
  for(const type of ['medium-word-search','word-search'] as const){
   const counts=type==='medium-word-search'?[6]:[12,11,10,9,8,7,6,5,4];
@@ -201,7 +208,7 @@ export function lessonContentPool(lesson:LessonActivityData,seed=1):LessonConten
 
  // The authored Important Idea is the default; approved story-event sentences
  // and key phrases are alternatives for both medium "phrase" puzzle types.
- // Exact phrase claims prevent Solve the Code / Connect the Phrase duplicates.
+ // The same phrase may be used by different puzzle types.
  const phrases=[
   ...(data.keyPhrases??[]).map(x=>({id:'phrase:'+x.id,text:x.text,origin:x.origin,sourceIds:x.sourceIds})),
   ...(data.preparedActivities.storyOrder??[]).map(x=>({
@@ -219,62 +226,25 @@ export function lessonContentPool(lesson:LessonActivityData,seed=1):LessonConten
  return result;
 }
 
-/** Reserve the two vocabulary activities in Preset 2 together.
- * A greedy choice of the first What Doesn't Belong candidate can starve the
- * subsequent Large Word Search. Rank only reviewed, valid, nonrepeating
- * combinations; never change the manual editor's reuse-friendly behavior.
- */
-export function chooseDistinctPresetWordBanks(
- oddChoices:readonly LessonContentChoice[],
- searchChoices:readonly LessonContentChoice[],
- used:ReadonlySet<string>,
-):{odd:LessonContentChoice;search:LessonContentChoice}|undefined{
- let best:{odd:LessonContentChoice;search:LessonContentChoice;
-  total:number;searchSize:number;oddIndex:number;searchIndex:number}|undefined;
- for(const [oddIndex,odd] of oddChoices.entries()){
-  if(odd.moduleId!=='odd-words'||odd.claims.some(value=>used.has(value)))continue;
-  const claimed=new Set([...used,...odd.claims]);
-  for(const [searchIndex,search] of searchChoices.entries()){
-   if(search.moduleId!=='word-search'||search.claims.some(value=>claimed.has(value)))continue;
-   const total=odd.claims.length+search.claims.length;
-   const searchSize=search.claims.length;
-   if(!best||total>best.total||
-    total===best.total&&(searchSize>best.searchSize||
-    searchSize===best.searchSize&&(oddIndex<best.oddIndex||
-      oddIndex===best.oddIndex&&searchIndex<best.searchIndex))){
-    best={odd,search,total,searchSize,oddIndex,searchIndex};
-   }
-  }
- }
- return best?{odd:best.odd,search:best.search}:undefined;
-}
-
-/** A conflict is the use of the SAME printed lesson item, regardless of the
- * module type or its seed. Different questions about one Story Note do not
- * conflict unless the actual question, fact or prompt is identical.
+/** Compare exact printed items within one activity type, irrespective of seed.
+ * Callers supply only claims from previous instances of that same type.
+ * Candidate order is authored/prepared first, then validated alternatives.
  */
 export function choiceOverlap(choice:LessonContentChoice,used:ReadonlySet<string>):string[]{
  return choice.claims.filter(id=>used.has(id));
 }
 export function chooseUnusedLessonContent(
  choices:readonly LessonContentChoice[],used:ReadonlySet<string>,
- options:{preferFullBank?:boolean}={},
+ options:{preferCompactBank?:boolean}={},
 ):{candidate:LessonContentChoice;reused:string[]}|undefined{
- if(!choices.length)return undefined;
- const scored=choices.map((candidate,i)=>({candidate,i,reused:choiceOverlap(candidate,used)}));
- // Nonrepetition always has priority over size. Numbered presets have one
- // instance of each type, so fill its region with the largest approved bank.
- // Build My Own may place the same kind of activity twice: retain smaller
- // reusable groups there, leaving distinct words/pairs for another instance.
- const type=choices[0].moduleId;
- const splitFriendly=['odd-words','checkboxes','match-words'].includes(type);
- const fillFriendly=['odd-words','checkboxes','match-words',
-  'word-search','medium-word-search'].includes(type);
- const sizeOrder=options.preferFullBank&&fillFriendly?-1:
-  !options.preferFullBank&&splitFriendly?1:0;
- scored.sort((a,b)=>a.reused.length-b.reused.length||
-  sizeOrder*(a.candidate.claims.length-b.candidate.claims.length)||
-  a.i-b.i);
- const best=scored[0];
- return {candidate:best.candidate,reused:best.reused};
+ let best:{candidate:LessonContentChoice;reused:string[]}|undefined;
+ const compact=options.preferCompactBank&&choices.length>0&&
+  ['odd-words','checkboxes','match-words'].includes(choices[0].moduleId);
+ const ordered=compact?[...choices].sort((a,b)=>a.claims.length-b.claims.length):choices;
+ for(const candidate of ordered){
+  const reused=choiceOverlap(candidate,used);
+  if(!reused.length)return {candidate,reused};
+  if(!best||reused.length<best.reused.length)best={candidate,reused};
+ }
+ return best;
 }

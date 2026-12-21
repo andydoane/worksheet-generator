@@ -65,7 +65,7 @@ export function listReviewTasks(lesson:Lesson):ReviewTask[]{
  tasks.push({id:'connect-phrase',group:'Medium puzzle',label:'Connect the Phrase',
   detail:'Choose source-linked phrasing, confirm word fit, and preview the scattered phrase.'});
  tasks.push({id:'word-search',group:'Vocabulary',label:'Word Search (Large)',
-  detail:'Review 4–12 suitable words and their nonrepeating preset selection.'});
+  detail:'Review 4–12 suitable, distinct words for this search.'});
  tasks.push({id:'medium-word-search',group:'Vocabulary',label:'Word Search (Medium)',
   detail:'Review 1–6 short words in the smaller nine-by-nine grid.'});
  if(lesson.reviewFlags?.some((x:any)=>['sensitivity','content-sensitivity'].includes(x.type)))tasks.push({id:'sensitivity',
