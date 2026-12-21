@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "id": "nt-003-the-birth-of-jesus",
+  "curriculum": {
+    "series": "NT",
+    "lessonNumber": 3
+  },
+  "lessonDetails": {
+    "title": "THE BIRTH OF JESUS",
+    "scripturePassages": [
+      "Luke 2",
+      "Romans 15:4"
+    ],
+    "scriptureDisplay": "Luke 2",
+    "bigIdeas": [
+      {
+        "text": "On Christmas, we celebrate the coming of Jesus the christ.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "the good news of jesus is for all people.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Luke 2:11",
+      "translation": "BSB",
+      "text": "Today in the city of David a Savior has been born to you. He is Christ the Lord!",
+      "isExcerpt": false,
+      "requiresTextReview": false,
+      "teacherReviewRequired": true,
+      "origin": "adapted",
+      "originalTranslation": "ESV",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Luke 2:11",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 17
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "prompt": "Mary and Joseph with baby Jesus lying in a manger"
+    },
+    "multipleChoice": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-01",
+        "question": "Why did Joseph have to travel to Bethlehem?",
+        "correctAnswer": "To sign Caesar's list",
+        "choices": [
+          {
+            "text": "To sign Caesar's list",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "To find a new home",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "To buy some sheep",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-02",
+        "question": "Why did Mary place baby Jesus in a manger?",
+        "correctAnswer": "There was no room.",
+        "choices": [
+          {
+            "text": "There was no room.",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Joseph was building a crib.",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "An angel told her to.",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-03",
+        "question": "How did the shepherds feel when the angel first appeared?",
+        "correctAnswer": "Terrified",
+        "choices": [
+          {
+            "text": "Terrified",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Angry",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Sad",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-04",
+        "question": "What sign did the angel give the shepherds to show that his message was true?",
+        "correctAnswer": "A baby lying in a manger",
+        "choices": [
+          {
+            "text": "A baby lying in a manger",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "A crown lying on a bed",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "A light shining over a house",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-05",
+        "question": "What did the shepherds do after they found baby Jesus?",
+        "correctAnswer": "They told others the good news.",
+        "choices": [
+          {
+            "text": "They told others the good news.",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "They kept the news a secret.",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "They went to speak to Caesar.",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "mc-06",
+        "question": "Why was the birth of Jesus such good news?",
+        "correctAnswer": "Jesus came to save us from our sins.",
+        "choices": [
+          {
+            "text": "Jesus came to save us from our sins.",
+            "isCorrect": true,
+            "origin": "suggested"
+          },
+          {
+            "text": "Jesus came to make everyone rich.",
+            "isCorrect": false,
+            "origin": "suggested"
+          },
+          {
+            "text": "Jesus came to destroy the bad guys.",
+            "isCorrect": false,
+            "origin": "suggested"
+          }
+        ]
+      }
+    ],
+    "trueFalse": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-05",
+      "statement": "The angel told the shepherds that the Christ had been born.",
+      "isTrue": true
+    },
+    "firstLetters": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "verse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "oddWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "related": [
+        "Messiah",
+        "sheep",
+        "cloths",
+        "Manger",
+        "Christmas"
+      ],
+      "unrelated": [
+        "Noah",
+        "Goliath",
+        "Jericho",
+        "lions",
+        "ark"
+      ]
+    },
+    "unscrambleWords": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "answers": [
+        "ANGELS",
+        "SHEPHERD"
+      ]
+    },
+    "checkboxes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "correct": [
+        "Mary",
+        "Joseph",
+        "Bethlehem",
+        "manger",
+        "shepherds"
+      ],
+      "incorrect": [
+        "Moses",
+        "Jonah",
+        "Egypt",
+        "frogs",
+        "golden calf"
+      ]
+    },
+    "whoAmI": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "clue": "I traveled to Bethlehem because of Caesar's law. While I was there, I gave birth to God's promised Son.",
+      "answer": "Mary"
+    },
+    "matchWords": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-01",
+        "left": "Bethlehem",
+        "right": "City of David"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-02",
+        "left": "Caesar",
+        "right": "Ruler of Rome"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-03",
+        "left": "Manger",
+        "right": "Food box"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-04",
+        "left": "Shepherds",
+        "right": "Saw angel"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-05",
+        "left": "Mary",
+        "right": "Had baby"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "id": "match-06",
+        "left": "Jesus",
+        "right": "Christ"
+      }
+    ],
+    "finishVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "markedVerse": "[Today] in the city of [David] a [Savior] has been [born] to you. He is [Christ] the [Lord]!",
+      "sourceVerse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "unscrambleVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "markedVerse": "[Today] in the city of [David] a [Savior] has been [born] to you. He is [Christ] the [Lord]!",
+      "sourceVerse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "circleMistakes": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "paragraph": "Caesar ordered everyone to return to their hometown to sign his list. Mary and Joseph traveled to Jerusalem. Mary gave birth to a baby girl and laid the baby in a basket. Some shepherds were watching their goats at night. A soldier appeared and told them that the Christ had been born. A large group of angels appeared and praised Caesar. The shepherds found Mary, Joseph, and the baby. They kept the good news a secret.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Jerusalem",
+          "correction": "Bethlehem"
+        },
+        {
+          "incorrect": "girl",
+          "correction": "boy"
+        },
+        {
+          "incorrect": "basket",
+          "correction": "manger"
+        },
+        {
+          "incorrect": "goats",
+          "correction": "sheep"
+        },
+        {
+          "incorrect": "soldier",
+          "correction": "angel"
+        },
+        {
+          "incorrect": "praised Caesar",
+          "correction": "praised God"
+        },
+        {
+          "incorrect": "kept the good news a secret",
+          "correction": "told others the good news"
+        }
+      ]
+    },
+    "mediumWordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "JESUS",
+        "BETHLEHEM",
+        "MANGER",
+        "SHEPHERDS",
+        "ANGEL",
+        "CHRIST"
+      ]
+    },
+    "trueFalseMaze": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "factId": "tf-11",
+      "statement": "Mary laid baby Jesus in a basket.",
+      "isTrue": false
+    },
+    "bigIdeaCryptogram": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "The good news of Jesus is for all people"
+    },
+    "upsideDownVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "verse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "connectBigIdea": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "On Christmas, we celebrate the coming of Jesus the christ."
+    },
+    "pixelPicture": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "phrase": "The angel told the shepherds that the Christ had been born."
+    },
+    "finishStory": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "markedParagraph": "Caesar ordered everyone to return to their hometown to sign his [list]. Joseph and Mary traveled to his hometown, [Bethlehem], the city of David. While they were there, the [time] came for the baby to be born. Mary wrapped baby [Jesus] in cloths. Because there was no room, she placed Him in a [manger]. Some shepherds were watching their [sheep] nearby. An [angel] appeared to them at night. The angel told the shepherds the good [news] that the [Christ] had been born in Bethlehem. The angel said they would know he was telling the [truth] when they found the baby lying in a manger. A large group of angels appeared and praised God. The [shepherds] hurried to Bethlehem and found Mary, Joseph, and the baby in the manger. They told others the good news and gave [praise] to God."
+    },
+    "storyOrder": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 1,
+        "text": "Joseph and Mary traveled to his hometown, Bethlehem, the city of David."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 2,
+        "text": "While Mary and Joseph were in Bethlehem, the time came for the baby to be born."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 3,
+        "text": "Because there was no room, Mary placed baby Jesus in a manger."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 4,
+        "text": "Some shepherds were watching their sheep nearby. An angel appeared to them at night."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 5,
+        "text": "The angel told the shepherds the good news that the Christ had been born in Bethlehem."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 6,
+        "text": "The angel said, “You’ll know I’m telling you the truth when you find this baby in a manger.”"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "order": 7,
+        "text": "The shepherds found Mary, Joseph, and the baby in the manger. They gave praise to God."
+      }
+    ],
+    "sortStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-01",
+        "statement": "Caesar ordered people to return to their hometowns to sign his list.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-10",
+        "statement": "Mary and Joseph traveled to Jerusalem.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-03",
+        "statement": "Mary laid baby Jesus in a manger.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-12",
+        "statement": "An angel appeared to fishermen who were catching fish.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-06",
+        "statement": "The shepherds hurried to Bethlehem to find the baby.",
+        "isTrue": true
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-14",
+        "statement": "The good news of Jesus is only for rich people.",
+        "isTrue": false
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "factId": "tf-08",
+        "statement": "On Christmas, we celebrate the coming of Jesus the Christ.",
+        "isTrue": true
+      }
+    ],
+    "drawStory": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Mary and Joseph traveled from Nazareth to Bethlehem."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "Mary wrapped baby Jesus in cloths and laid Him in a manger."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "An angel appeared to shepherds who were watching their sheep at night."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "A large group of angels appeared and praised God."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "The shepherds found Mary, Joseph, and baby Jesus in the manger."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "prompt": "The shepherds told others the good news about Jesus."
+      }
+    ],
+    "wordSearch": {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "words": [
+        "JESUS",
+        "MARY",
+        "JOSEPH",
+        "BETHLEHEM",
+        "NAZARETH",
+        "CAESAR",
+        "MANGER",
+        "SHEPHERDS",
+        "ANGEL",
+        "CHRIST",
+        "SAVIOR",
+        "GOOD NEWS"
+      ]
+    },
+    "verseCryptogram": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "verse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "crossword": [
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JESUS",
+        "clue": "The promised Son of God who came to save us from our sins."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "MARY",
+        "clue": "Who gave birth to God's promised Son?"
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "JOSEPH",
+        "clue": "The man who traveled with Mary to Bethlehem."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "BETHLEHEM",
+        "clue": "The city of David where Jesus was born."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "NAZARETH",
+        "clue": "The town where Mary and Joseph lived before their journey."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "CAESAR",
+        "clue": "The ruler who ordered everyone to return to their hometown."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "MANGER",
+        "clue": "An animal's food box that became a bed for baby Jesus."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "SHEPHERDS",
+        "clue": "The people who were watching their sheep at night."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "ANGEL",
+        "clue": "God's messenger who announced the birth of Jesus."
+      },
+      {
+        "origin": "suggested",
+        "teacherReviewRequired": true,
+        "answer": "CHRIST",
+        "clue": "The special name for Jesus that means the same thing as Messiah."
+      }
+    ],
+    "spiralVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "verse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    },
+    "connectVerse": {
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "reference": "Luke 2:11",
+      "verse": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "JESUS",
+      "MARY",
+      "JOSEPH",
+      "BETHLEHEM",
+      "NAZARETH",
+      "CAESAR",
+      "MANGER",
+      "SHEPHERDS",
+      "ANGEL",
+      "CHRIST",
+      "SAVIOR",
+      "GOOD NEWS",
+      "Messiah",
+      "sheep",
+      "cloths",
+      "Rome",
+      "Christmas",
+      "Mary",
+      "Joseph",
+      "Bethlehem",
+      "manger",
+      "shepherds"
+    ],
+    "unrelated": [
+      "Noah",
+      "Goliath",
+      "Jericho",
+      "lions",
+      "ark",
+      "Moses",
+      "Jonah",
+      "Egypt",
+      "frogs",
+      "golden calf"
+    ]
+  },
+  "facts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-01",
+      "statement": "Caesar ordered people to return to their hometowns to sign his list.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-02",
+      "statement": "Mary and Joseph traveled to Bethlehem.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-03",
+      "statement": "Mary laid baby Jesus in a manger.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-04",
+      "statement": "An angel appeared to shepherds who were watching their sheep.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-05",
+      "statement": "The angel told the shepherds that the Christ had been born.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-06",
+      "statement": "The shepherds hurried to Bethlehem to find the baby.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-07",
+      "statement": "The good news of Jesus is for all people.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-08",
+      "statement": "On Christmas, we celebrate the coming of Jesus the Christ.",
+      "isTrue": true
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-09",
+      "statement": "Caesar ordered people to stay in their homes to sign his list.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-10",
+      "statement": "Mary and Joseph traveled to Jerusalem.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-11",
+      "statement": "Mary laid baby Jesus in a basket.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-12",
+      "statement": "An angel appeared to fishermen who were catching fish.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-13",
+      "statement": "The shepherds hurried to Bethlehem to find a king's palace.",
+      "isTrue": false
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "tf-14",
+      "statement": "The good news of Jesus is only for rich people.",
+      "isTrue": false
+    }
+  ],
+  "characters": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "ch-01",
+      "name": "Mary",
+      "clues": [
+        {
+          "text": "I traveled to Bethlehem because of Caesar's law. While I was there, I gave birth to God's promised Son.",
+          "origin": "suggested",
+          "teacherReviewRequired": true
+        }
+      ]
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "scene-01",
+      "prompt": "Mary and Joseph with baby Jesus lying in a manger"
+    }
+  ],
+  "matchingPairs": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-01",
+      "left": "Bethlehem",
+      "right": "City of David"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-02",
+      "left": "Caesar",
+      "right": "Ruler of Rome"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-03",
+      "left": "Manger",
+      "right": "Animal food box"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-04",
+      "left": "Shepherds",
+      "right": "Watched sheep"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-05",
+      "left": "Angel",
+      "right": "Delivered good news"
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "match-06",
+      "left": "Messiah",
+      "right": "Christ"
+    }
+  ],
+  "keyPhrases": [
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "phrase-01",
+      "text": "the good news of jesus is for all people."
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "phrase-02",
+      "text": "On Christmas, we celebrate the coming of Jesus the christ."
+    },
+    {
+      "origin": "suggested",
+      "teacherReviewRequired": true,
+      "id": "phrase-03",
+      "text": "The angel told the shepherds that the Christ had been born."
+    },
+    {
+      "id": "kp-review-1",
+      "text": "The good news of Jesus is for all people",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-21",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-21"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-21T18:43:14.100Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
