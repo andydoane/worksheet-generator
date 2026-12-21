@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-068-god-heals-naaman",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 68
+  },
+  "lessonDetails": {
+    "title": "God Heals Naaman",
+    "scripturePassages": [
+      "2 Kings 5",
+      "Romans 3:23",
+      "Romans 6:23",
+      "1 John 1:7",
+      "Isaiah 1:18"
+    ],
+    "scriptureDisplay": "2 Kings 5",
+    "bigIdeas": [
+      {
+        "text": "just like he washed naaman’s skin, god can wash way our sin.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Isaiah 1:18",
+      "translation": "BSB",
+      "text": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "isExcerpt": true,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "BSB",
+      "hasEllipses": false,
+      "bsbSource": {
+        "reference": "Isaiah 1:18",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 9,
+        "endWord": 33
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Naaman coming out of the Jordan River with his skin completely healed",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did the servant girl want Naaman to visit Elisha?",
+        "correctAnswer": "So Naaman could be healed",
+        "choices": [
+          {
+            "text": "So Naaman could be healed",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "So Naaman would capture Elisha",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "So Naaman could believe in the Lord",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What did Naaman expect Elisha to do to heal him?",
+        "correctAnswer": "Wave his hand over Naaman’s skin",
+        "choices": [
+          {
+            "text": "Wave his hand over Naaman’s skin",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Rub oil on his wounds",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Pour water over Naaman’s head",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What happened to Naaman's skin after he dipped in the Jordan River seven times?",
+        "correctAnswer": "It became like a child's.",
+        "choices": [
+          {
+            "text": "It became like a child's.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "More sores appeared.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "His skin stayed the same.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What did Naaman believe after being healed?",
+        "correctAnswer": "The Lord is the only true God.",
+        "choices": [
+          {
+            "text": "The Lord is the only true God.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "The Lord is one of many gods.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Elisha is a god.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "Why did Naaman want to take soil from Israel back to Syria?",
+        "correctAnswer": "To make a place to worship God",
+        "choices": [
+          {
+            "text": "To make a place to worship God",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "To plant a beautiful garden",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "To build a house for Elisha",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What must we do to have our sins washed away?",
+        "correctAnswer": "Believe in Jesus",
+        "choices": [
+          {
+            "text": "Believe in Jesus",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Wash in the Jordan River",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Give expensive gifts to God",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-08",
+      "statement": "God uses the blood of Jesus to wash away our sins.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Isaiah 1:18",
+      "verse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Damascus",
+        "messenger",
+        "chariots",
+        "silver",
+        "gold"
+      ],
+      "unrelated": [
+        "rainbow",
+        "judges",
+        "ground",
+        "spring",
+        "shoes"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "NAAMAN",
+        "ELISHA"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Naaman",
+        "Elisha",
+        "leprosy",
+        "Jordan River",
+        "servant girl"
+      ],
+      "incorrect": [
+        "Jonah",
+        "Nineveh",
+        "lions",
+        "manna",
+        "burning bush"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "I sent a messenger to tell an army commander to wash in a river. After God healed him, I refused his gifts.",
+      "answer": "Elisha",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Naaman",
+        "right": "Soldier",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Elisha",
+        "right": "Prophet",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Disease",
+        "right": "Leprosy",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Seven dips",
+        "right": "Jordan River",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Isaiah 1:18",
+      "markedVerse": "Though your [sins] are like [scarlet], they will be as [white] as [snow]; though they are as red as [crimson], they will become like [wool].",
+      "sourceVerse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Isaiah 1:18",
+      "markedVerse": "Though your [sins] are like [scarlet], they will be as [white] as [snow]; though they are as red as [crimson], they will become like [wool].",
+      "sourceVerse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "Naaman was a priest from Syria who suffered from blindness. A servant girl said the prophet Moses could heal him. The prophet’s messenger told Naaman to wash seven times in the Red Sea. Naaman was excited when he heard the instructions, but his servants convinced him to obey. God healed Naaman, and he believed the Lord was the only true God. Naaman asked for some oil from Israel to take home.",
+      "mistakeCount": 6,
+      "mistakes": [
+        {
+          "incorrect": "priest",
+          "correction": "Syria"
+        },
+        {
+          "incorrect": "blindness",
+          "correction": "leprosy"
+        },
+        {
+          "incorrect": "Moses",
+          "correction": "Elisha"
+        },
+        {
+          "incorrect": "Red Sea",
+          "correction": "Jordan River"
+        },
+        {
+          "incorrect": "excited",
+          "correction": "angry"
+        },
+        {
+          "incorrect": "oil",
+          "correction": "soil"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "NAAMAN",
+        "ELISHA",
+        "LEPROSY",
+        "SEVEN DIPS",
+        "HEALED",
+        "JESUS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-04",
+      "statement": "Elisha told Naaman to wash seven times in the Jordan River.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Only God can wash away our sin.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Isaiah 1:18",
+      "verse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "just like he washed naaman’s skin, god can wash way our sin.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Naaman believed that Israel's God was the only true God.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "[Naaman] was a commander in the Syrian army. He suffered from a [skin] disease. A servant girl said that the prophet [Elisha] could heal Naaman’s skin disease. Naaman traveled to Israel, bringing gold and silver as gifts. Elisha sent his messenger to tell Naaman to [wash] in the [Jordan] River [seven] times. Naaman threw an [angry] fit because he did not want to do what Elisha told him to do. After his [servants] talked some sense into him, Naaman washed in the river and was [healed]. After seeing God’s [miracle], Naaman believed that Israel’s God was the only true God. Elisha refused to accept Naaman’s [gifts]. Naaman asked for some [soil] from Israel to make a place to worship the Lord back home.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Naaman was a commander in the Syrian army. He suffered from a skin disease.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "A servant girl said, “The prophet Elisha could heal Naaman’s skin disease.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Elisha sent his servant to tell Naaman to wash in the Jordan River seven times.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Naaman threw an angry fit. He did not want to do what Elisha told him to do.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "After his servants talked some sense into him, Naaman washed in the river and was healed.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "After seeing God’s miracle, Naaman believed that Israel’s God was the only true God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Naaman asked for some soil from Israel to make a place to worship the Lord back home.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "Naaman was an army commander from Syria.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Naaman suffered from a disease that made him blind.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "A servant girl told Naaman’s wife about the prophet Elisha.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "Elisha told Naaman to wash seven times in the rivers of Egypt.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "Naaman was excited when he heard Elisha’s instructions.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-06",
+        "statement": "Naaman’s servants convinced him to follow Elisha’s instructions.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "After God healed Naaman, Elisha gladly accepted his gifts.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Naaman was an army commander who suffered from a skin disease.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "A servant girl told Naaman’s wife that Elisha could heal Naaman.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha’s messenger told Naaman to wash in the Jordan River seven times.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Naaman became angry, but his servants convinced him to obey Elisha’s instructions.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Naaman dipped in the Jordan River seven times, and God healed his skin.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Naaman returned to Elisha and declared that the Lord was the only true God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "NAAMAN",
+        "ELISHA",
+        "LEPROSY",
+        "JORDAN RIVER",
+        "SYRIA",
+        "COMMANDER",
+        "SERVANT GIRL",
+        "SEVEN DIPS",
+        "HEALED",
+        "SOIL",
+        "ONE TRUE GOD",
+        "JESUS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Isaiah 1:18",
+      "verse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "NAAMAN",
+        "clue": "The army commander who suffered from a skin disease.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ELISHA",
+        "clue": "The prophet who sent a messenger to Naaman.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "LEPROSY",
+        "clue": "What disease did Naaman have?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SYRIA",
+        "clue": "Naaman’s home country.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SERVANT",
+        "clue": "Who told Naaman’s wife about the prophet in Israel?",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JORDAN",
+        "clue": "The name of the river Naaman washed in.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SEVEN",
+        "clue": "The number of times Naaman dipped in the river.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ANGRY",
+        "clue": "How Naaman felt when he first heard Elisha’s instructions.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SOIL",
+        "clue": "Naaman wanted to take some _____ from Israel to worship God back home.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "Whose blood washes away our sins?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Isaiah 1:18",
+      "verse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Isaiah 1:18",
+      "verse": "Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "NAAMAN",
+      "ELISHA",
+      "LEPROSY",
+      "JORDAN RIVER",
+      "SYRIA",
+      "COMMANDER",
+      "SERVANT GIRL",
+      "SEVEN DIPS",
+      "HEALED",
+      "SOIL",
+      "ONE TRUE GOD",
+      "JESUS",
+      "Damascus",
+      "messenger",
+      "chariots",
+      "silver",
+      "gold"
+    ],
+    "unrelated": [
+      "Noah",
+      "ark",
+      "Goliath",
+      "sling",
+      "Jericho",
+      "Jonah",
+      "Nineveh",
+      "lions",
+      "manna",
+      "burning bush"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Naaman was an army commander from Syria.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Naaman suffered from a skin disease called leprosy.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "A servant girl told Naaman’s wife about the prophet Elisha.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Elisha told Naaman to wash seven times in the Jordan River.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Naaman was angry when he heard Elisha’s instructions.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Naaman’s servants convinced him to follow Elisha’s instructions.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "After God healed Naaman, Elisha refused to accept his gifts.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "God uses the blood of Jesus to wash away our sins.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Naaman was a commander in the army of Israel.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Naaman suffered from a disease that made him blind.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "A servant girl wanted Naaman to see the prophet Moses.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Elisha told Naaman to wash seven times in the rivers of Egypt.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Naaman was excited when he heard Elisha’s instructions.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "After God healed Naaman, Elisha gladly accepted his gifts.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Elisha",
+      "clues": [
+        {
+          "text": "I sent a messenger to tell an army commander to wash in a river. After God healed him, I refused his gifts.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Naaman coming out of the Jordan River with his skin completely healed",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "the servant girl telling Naaman’s wife about Elisha",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Elisha’s messenger giving instructions to Naaman outside Elisha’s house",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Elisha refusing Naaman’s gifts of gold and silver",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Naaman",
+      "right": "Army commander",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Elisha",
+      "right": "Prophet",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Leprosy",
+      "right": "Skin disease",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Jordan River",
+      "right": "Seven dips",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Gold and silver",
+      "right": "Refused gifts",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "Soil from Israel",
+      "right": "Place of worship",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "just like he washed naaman’s skin, god can wash way our sin.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "kp-review-1",
+      "text": "Only God can wash away our sin.",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-21",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-21"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-21T22:02:16.393Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
