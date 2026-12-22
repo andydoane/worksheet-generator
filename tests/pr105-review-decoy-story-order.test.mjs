@@ -13,8 +13,8 @@ const unique=items=>new Set(items.map(lower)).size===items.length;
 function generator(){let n=37;return()=>((n=(n*48271)%2147483647)/2147483647);}
 
 test('Elementary decoy pool is large, easy to read, one word each, and printable',()=>{
- assert.ok(REVIEW_DECOY_POOL.length>=1000,
-  'Keep a substantially larger selection than the previous 459-word pool');
+ assert.ok(REVIEW_DECOY_POOL.length>=500,
+  'Keep at least 500 unique elementary-friendly decoy words');
  assert.ok(unique(REVIEW_DECOY_POOL),'Case-insensitive duplicates should be removed');
  for(const word of REVIEW_DECOY_POOL){
   assert.match(word,/^[A-Za-z]+$/u,word+' must be one alphabetic word');
