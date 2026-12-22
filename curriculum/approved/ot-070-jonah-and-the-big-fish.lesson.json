@@ -1,0 +1,857 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-070-jonah-and-the-big-fish",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 70
+  },
+  "lessonDetails": {
+    "title": "Jonah and the Big Fish",
+    "scripturePassages": [
+      "Jonah 1–3",
+      "Matthew 12:40"
+    ],
+    "scriptureDisplay": "Jonah 1–3",
+    "bigIdeas": [
+      {
+        "text": "The story of Jonah points us to JESUS.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Matthew 12:40",
+      "translation": "BSB",
+      "text": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "isExcerpt": true,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "hasEllipses": false,
+      "originalTranslation": "BSB",
+      "bsbSource": {
+        "reference": "Matthew 12:40",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 16,
+        "endWord": 33
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "A huge fish swallowing Jonah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why did Jonah run away from God?",
+        "correctAnswer": "He wanted God to destroy Nineveh.",
+        "choices": [
+          {
+            "text": "He wanted God to destroy Nineveh.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He needed a vacation.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He wanted to become a sailor.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "What did Jonah tell the sailors to do to stop the storm?",
+        "correctAnswer": "Throw him into the sea.",
+        "choices": [
+          {
+            "text": "Throw him into the sea.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Row the ship back to land.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Pray to their gods.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "How long was Jonah inside the big fish?",
+        "correctAnswer": "Three days and three nights",
+        "choices": [
+          {
+            "text": "Three days and three nights",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "One day and one night",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Seven days and seven nights",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "What message did Jonah speak to the people of Nineveh?",
+        "correctAnswer": "In 40 days, the city will be destroyed.",
+        "choices": [
+          {
+            "text": "In 40 days, the city will be destroyed.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "A great flood will cover the city.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "God wants to reward you.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "How did the people of Nineveh respond to God's warning?",
+        "correctAnswer": "They turned away from their sins.",
+        "choices": [
+          {
+            "text": "They turned away from their sins.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "They chased Jonah out of the city.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "They prayed to their pretend gods.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "What miracle of Jesus does Jonah's story help us remember?",
+        "correctAnswer": "Jesus rose from the dead.",
+        "choices": [
+          {
+            "text": "Jesus rose from the dead.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Jesus walked on water.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Jesus calmed a storm.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-08",
+      "statement": "Jonah's three days inside the fish point us to Jesus.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Matthew 12:40",
+      "verse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Joppa",
+        "ship",
+        "seaweed",
+        "Nineveh",
+        "fish"
+      ],
+      "unrelated": [
+        "Mary",
+        "manger",
+        "shepherd",
+        "penguin",
+        "knife"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "source"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "JONAH",
+        "BIG FISH"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Jonah",
+        "Nineveh",
+        "big fish",
+        "storm",
+        "sackcloth"
+      ],
+      "incorrect": [
+        "Samson",
+        "Bethlehem",
+        "frogs",
+        "Shadrach",
+        "furnace"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "incorrectOrigin": "source"
+    },
+    "whoAmI": {
+      "clue": "I was a prophet who ran away from God. I spent three days inside a huge fish before going to Nineveh.",
+      "answer": "Jonah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Jonah",
+        "right": "Ran away",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Nineveh",
+        "right": "Sinful city",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Fish",
+        "right": "Swallowed Jonah",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Sailors",
+        "right": "Threw Jonah",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-05",
+        "left": "Jesus",
+        "right": "Rose from the dead",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Matthew 12:40",
+      "markedVerse": "so the [Son] of [Man] will be [three] days and three [nights] in the [heart] of the [earth].",
+      "sourceVerse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Matthew 12:40",
+      "markedVerse": "so the [Son] of [Man] will be [three] days and three [nights] in the [heart] of the [earth].",
+      "sourceVerse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "God told Jonah to preach in Egypt, but Jonah sailed the opposite way. God sent a terrible earthquake. The sailors threw Jonah into the sea, and a crocodile swallowed him. Jonah spent three days inside the creature, where he sang songs to God. God commanded the creature to spit Jonah to the bottom of the sea. Jonah went to Nineveh and warned the people that their city would be destroyed. The people ignored God's warning, and God destroyed the city.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Egypt",
+          "correction": "Nineveh"
+        },
+        {
+          "incorrect": "earthquake",
+          "correction": "storm"
+        },
+        {
+          "incorrect": "crocodile",
+          "correction": "huge fish"
+        },
+        {
+          "incorrect": "sang songs to God",
+          "correction": "prayed to God"
+        },
+        {
+          "incorrect": "to the bottom of the sea",
+          "correction": "onto dry land"
+        },
+        {
+          "incorrect": "ignored",
+          "correction": "believed"
+        },
+        {
+          "incorrect": "destroyed the city",
+          "correction": "spared the city"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "JONAH",
+        "NINEVEH",
+        "STORM",
+        "BIG FISH",
+        "REPENT",
+        "JESUS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-06",
+      "statement": "God commanded the fish to spit Jonah onto dry land.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "The story of Jonah points us to JESUS.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Matthew 12:40",
+      "verse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "The story of Jonah points us to JESUS.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "The story of Jonah points us to JESUS.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "God gave [Jonah] a message to speak to the people of [Nineveh], but Jonah [sailed] the opposite way. God sent a terrible [storm]. Jonah told the [sailors] to throw him into the sea to stop the storm. When Jonah was tossed overboard, the storm stopped. God ordered a huge [fish] to swallow Jonah. Jonah was in the fish's belly for [three] days. From there, he [prayed] to the Lord. God heard Jonah's prayer and commanded the fish to [spit] Jonah out onto dry land. God told Jonah again to go to Nineveh, and this time Jonah obeyed. He spoke God's message to the people: “In 40 days, the city will be [destroyed].” The people of Nineveh [believed] Jonah. When they [repented], God did not destroy the city.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "God gave Jonah a message to speak to Nineveh, but Jonah sailed the opposite way.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "God sent a storm. Jonah told the sailors, “Toss me into the sea and the storm will stop.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "When Jonah was tossed overboard, the storm stopped. God ordered a fish to swallow Jonah.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Jonah was in the fish's belly for three days. From there, he prayed to the Lord.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "God heard Jonah's prayer and commanded the fish to spit Jonah out onto dry land.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Jonah spoke God's message to the people of Nineveh: “In 40 days, the city will be destroyed.”",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "The people of Nineveh believed Jonah. When they repented, God did not destroy the city.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "God told Jonah to speak his message to the people of Nineveh.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Jonah sailed toward Nineveh as soon as God told him to go.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-03",
+        "statement": "God sent a terrible storm while Jonah was sailing.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "God commanded a huge fish to swallow the ship.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "Jonah prayed to God from inside the fish.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "God destroyed the city of Nineveh when the people turned from their sins.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Jonah boarded a ship sailing away from Nineveh.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "God sent a terrible storm, and the sailors threw Jonah into the sea.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "God sent a huge fish to swallow Jonah.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Jonah prayed to God from inside the belly of the fish.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The fish obeyed God's command and spit Jonah onto dry land.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Jonah preached in Nineveh, and the people put on sackcloth and prayed to God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "JONAH",
+        "PROPHET",
+        "NINEVEH",
+        "TARSHISH",
+        "SAILORS",
+        "STORM",
+        "BIG FISH",
+        "THREE DAYS",
+        "PRAYER",
+        "SACKCLOTH",
+        "REPENT",
+        "JESUS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Matthew 12:40",
+      "verse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "JONAH",
+        "clue": "Which prophet tried to run away from God?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "NINEVEH",
+        "clue": "The sinful city where God sent Jonah to preach.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "TARSHISH",
+        "clue": "The city Jonah sailed toward instead of obeying God.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "STORM",
+        "clue": "God sent a terrible _____ that nearly broke the ship apart.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SAILORS",
+        "clue": "The men who threw Jonah into the sea.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BIG FISH",
+        "clue": "What did God send to swallow Jonah?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "THREE",
+        "clue": "How many days was Jonah inside the fish?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SEAWEED",
+        "clue": "What wrapped around Jonah's head while he was in the sea?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SACKCLOTH",
+        "clue": "Special clothing the people of Nineveh wore to show their sadness.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "Jonah's story points us to _____ who rose from the dead.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Matthew 12:40",
+      "verse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Matthew 12:40",
+      "verse": "so the Son of Man will be three days and three nights in the heart of the earth.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "JONAH",
+      "PROPHET",
+      "NINEVEH",
+      "TARSHISH",
+      "SAILORS",
+      "STORM",
+      "BIG FISH",
+      "THREE DAYS",
+      "PRAYER",
+      "SACKCLOTH",
+      "REPENT",
+      "JESUS",
+      "Joppa",
+      "ship",
+      "seaweed",
+      "Assyria",
+      "dry land"
+    ],
+    "unrelated": [
+      "Mary",
+      "manger",
+      "shepherd penguin",
+      "knife",
+      "Samson",
+      "Bethlehem",
+      "frogs",
+      "Shadrach",
+      "furnace"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God told Jonah to speak his message to the people of Nineveh.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Jonah sailed in the opposite direction instead of going to Nineveh.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "God sent a terrible storm while Jonah was sailing.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "God commanded a huge fish to swallow Jonah.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Jonah prayed to God from inside the fish.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "God commanded the fish to spit Jonah onto dry land.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "God spared the city of Nineveh when the people turned from their sins.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Jonah's three days inside the fish point us to Jesus.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "God told Jonah to speak his message to the people of Egypt.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Jonah sailed toward Nineveh as soon as God told him to go.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "God sent a terrible storm while Jonah was walking to Nineveh.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "God commanded a huge fish to swallow the ship.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Jonah slept the whole time he was inside the fish.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "God destroyed the city of Nineveh when the people turned from their sins.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Jonah",
+      "clues": [
+        {
+          "text": "I was a prophet who ran away from God. I spent three days inside a huge fish before going to Nineveh.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "A huge fish swallowing Jonah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Jonah praying inside the belly of the big fish",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "The sailors throwing Jonah into the stormy sea",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "The big fish spitting Jonah onto dry land",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Jonah",
+      "right": "Ran away",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Nineveh",
+      "right": "Sinful city",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Fish",
+      "right": "Swallowed Jonah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Sailors",
+      "right": "Threw Jonah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Jesus",
+      "right": "Rose from the dead",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "The story of Jonah points us to JESUS.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-22",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-22"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-22T01:08:19.413Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
