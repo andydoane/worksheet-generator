@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-071-josiah-finds-the-scroll-of-the-law",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 71
+  },
+  "lessonDetails": {
+    "title": "Josiah Finds the Scroll of the Law",
+    "scripturePassages": [
+      "2 Chronicles 34",
+      "Romans 6:23",
+      "Galatians 3:13"
+    ],
+    "scriptureDisplay": "2 Chronicles 34",
+    "bigIdeas": [
+      {
+        "text": "Breaking God’s commands brings the curse of death.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "text": "Jesus saved us from sin’s curse.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Galatians 3:13",
+      "translation": "BSB",
+      "text": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "isExcerpt": true,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "BSB",
+      "bsbSource": {
+        "reference": "Galatians 3:13",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 14
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Hilkiah the priest finding the lost scroll of God’s law",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Which king did Josiah live like as he followed God?",
+        "correctAnswer": "King David",
+        "choices": [
+          {
+            "text": "King David",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "King Saul",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "King Ahab",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Why did the Lord’s temple need to be repaired?",
+        "correctAnswer": "Earlier kings had neglected it.",
+        "choices": [
+          {
+            "text": "Earlier kings had neglected it.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "An enemy army had burned it.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "A storm had damaged it.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "What did Shaphan do with the lost scroll that was found?",
+        "correctAnswer": "Read it to the king",
+        "choices": [
+          {
+            "text": "Read it to the king",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Hid it from the king",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Ripped it up",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "Why was God angry with the people of Judah?",
+        "correctAnswer": "They had worshiped false gods.",
+        "choices": [
+          {
+            "text": "They had worshiped false gods.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "They had chosen Josiah as king.",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "They had repaired the temple.",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "When Josiah gathered the people together, what did he do?",
+        "correctAnswer": "Read God’s law to them",
+        "choices": [
+          {
+            "text": "Read God’s law to them",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "Taught them a new song",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "Read them a story",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "How did Jesus save us from sin’s curse?",
+        "correctAnswer": "By taking our punishment of death",
+        "choices": [
+          {
+            "text": "By taking our punishment of death",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "By giving us more commands to obey",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "By teaching us to earn God’s love",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-04",
+      "statement": "Hilkiah the priest found a lost scroll of God’s law.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Galatians 3:13",
+      "verse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Royal robes",
+        "Altars",
+        "Moses",
+        "Baal",
+        "Covenant"
+      ],
+      "unrelated": [
+        "farmer",
+        "mustard",
+        "parent",
+        "stew",
+        "sprouts"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "JOSIAH",
+        "SCROLL"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Josiah",
+        "Hilkiah",
+        "Shaphan",
+        "Huldah",
+        "Scroll"
+      ],
+      "incorrect": [
+        "shark",
+        "money",
+        "peaches",
+        "pine",
+        "sky"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "incorrectOrigin": "suggested"
+    },
+    "whoAmI": {
+      "clue": "I became king when I was only eight years old. I ordred my people to repair the temple.",
+      "answer": "Josiah",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Josiah",
+        "right": "Young King",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Hilkiah",
+        "right": "Priest",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Law scroll",
+        "right": "Found in temple",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Huldah",
+        "right": "Prophet",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-05",
+        "left": "Temple",
+        "right": "Repaired",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Galatians 3:13",
+      "markedVerse": "Christ [redeemed] us from the [curse] of the [law] by [becoming] a [curse] for [us].",
+      "sourceVerse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Galatians 3:13",
+      "markedVerse": "Christ [redeemed] us from the [curse] of the [law] by [becoming] a [curse] for [us].",
+      "sourceVerse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "Josiah became king of Israel when he was eight days old. He had the idols of false gods protected. He ordered his men to destroy the temple. Hilkiah the priest found a lost crown. Shaphan read God’s law to Josiah, and Josiah tore his royal robes. Mary the prophet said Judah would be punished before Josiah died. Josiah read God’s law to his people and had them promise to disobey it.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "days",
+          "correction": "years"
+        },
+        {
+          "incorrect": "protected",
+          "correction": "destroyed"
+        },
+        {
+          "incorrect": "destroy",
+          "correction": "repair"
+        },
+        {
+          "incorrect": "crown",
+          "correction": "scroll"
+        },
+        {
+          "incorrect": "Mary",
+          "correction": "Huldah"
+        },
+        {
+          "incorrect": "before",
+          "correction": "after"
+        },
+        {
+          "incorrect": "disobey",
+          "correction": "obey"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "JOSIAH",
+        "IDOLS",
+        "TEMPLE",
+        "HILKIAH",
+        "SCROLL",
+        "GODS LAW"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-11",
+      "statement": "Josiah ordered his men to destroy God's temple.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "Jesus saved us from sin’s curse.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Galatians 3:13",
+      "verse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "Breaking God’s commands brings the curse of death.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "Josiah became king of Judah when he was eight years old.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "Josiah became king of [Judah] when he was [eight] years old. He did what God says is right. King Josiah had all the altars, [idols], and poles of the false gods [destroyed]. He ordered his men to repair the [temple] of the Lord and make it look like new. While the temple was being repaired, [Hilkiah] the priest found a lost [scroll] of God’s law. Shaphan brought the scroll to Josiah and read it to him. Josiah tore his royal [robes] when he realized his people had broken God’s [commands]. Josiah sent his men to speak with [Huldah] the prophet. She said his kingdom would be [punished], but not until after Josiah died. Josiah gathered his people together and read God’s law to them. He had everyone [promise] to obey it.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Josiah became king of Judah when he was eight. He did what God says is right.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "King Josiah had all the altars, idols, and poles of the false gods destroyed.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "Josiah ordered his men to repair the temple of the Lord and make it look like new.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Hilkiah the priest found a lost scroll of God’s law in the temple.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "After the scroll was read, Josiah realized his people had broken God’s commands.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Huldah the prophet said Judah would be punished, but not until after Josiah died.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Josiah read God’s law to his people. He had everyone promise to obey it.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "Josiah became king of Judah when he was eight years old.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "Josiah ordered the idols of false gods to be protected.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-05",
+        "statement": "Josiah tore his royal robes when he heard God’s law.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "Hilkiah the priest found a lost scroll of God’s law.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-07",
+        "statement": "Josiah had his people promise to obey God’s commands.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-14",
+        "statement": "Huldah said Judah would be punished while Josiah was still alive.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-08",
+        "statement": "Jesus took the curse of death in our place.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Josiah became king of Judah when he was eight years old.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Josiah ordered his men to destroy the idols of false gods.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Workers repaired the Lord’s temple to make it look like new.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Hilkiah the priest found the lost scroll of God’s law in the temple.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Josiah tore his royal robes when Shaphan read God’s law to him.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Josiah read God’s law to his people and had them promise to obey it.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "JOSIAH",
+        "JUDAH",
+        "IDOLS",
+        "TEMPLE",
+        "HILKIAH",
+        "SCROLL",
+        "GODS LAW",
+        "SHAPHAN",
+        "HULDAH",
+        "COMMANDS",
+        "CURSE",
+        "JESUS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Galatians 3:13",
+      "verse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "JOSIAH",
+        "clue": "Who became king of Judah at eight years old?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "IDOLS",
+        "clue": "Statues of false gods that Josiah ordered to be destroyed.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "TEMPLE",
+        "clue": "Josiah had the Lord’s _____ repaired.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HILKIAH",
+        "clue": "The priest who discovered the lost Book of the Law.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SCROLL",
+        "clue": "A long piece of writing material that could be rolled up.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SHAPHAN",
+        "clue": "The secretary who read God’s law to Josiah.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "HULDAH",
+        "clue": "The prophet who delivered God’s message about Judah’s punishment.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ROBES",
+        "clue": "Josiah tore his royal _____ when he heard God’s law.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "DEATH",
+        "clue": "The curse we earn by breaking God’s commands.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "Who took sin’s curse in our place?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Galatians 3:13",
+      "verse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Galatians 3:13",
+      "verse": "Christ redeemed us from the curse of the law by becoming a curse for us.",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "JOSIAH",
+      "JUDAH",
+      "IDOLS",
+      "TEMPLE",
+      "HILKIAH",
+      "SCROLL",
+      "GODS LAW",
+      "SHAPHAN",
+      "HULDAH",
+      "COMMANDS",
+      "CURSE",
+      "JESUS",
+      "Royal robes",
+      "Altars",
+      "Moses",
+      "Baal",
+      "Covenant"
+    ],
+    "unrelated": [
+      "Noah",
+      "Goliath",
+      "Bethlehem",
+      "Lions",
+      "Manna",
+      "Jonah",
+      "Samson",
+      "Jericho",
+      "Camels",
+      "Fishing nets"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "Josiah became king of Judah when he was eight years old.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "Josiah ordered the idols of false gods to be destroyed.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Josiah ordered his men to repair the Lord’s temple.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "Hilkiah the priest found a lost scroll of God’s law.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "Josiah tore his royal robes when he heard God’s law.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Huldah said Judah would be punished after Josiah died.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Josiah had his people promise to obey God’s commands.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Jesus took the curse of death in our place.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "Josiah became king of Israel when he was eight months old.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "Josiah ordered the idols of false gods to be protected.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Josiah ordered his men to destroy God's temple.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "Workers in the temple found the lost Ark of the Covenant.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Josiah ripped up the lost scroll that they found.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Huldah said Judah would be punished while Josiah was still alive.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Josiah",
+      "clues": [
+        {
+          "text": "I became king when I was only eight years old. I ordred my people to repair the temple.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Hilkiah the priest finding the lost scroll of God’s law",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "eight-year-old Josiah wearing a king’s crown",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Josiah tearing his royal robes as Shaphan reads God’s law",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "Josiah reading the scroll of God’s law to a crowd of people",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Josiah",
+      "right": "Young King",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "Hilkiah",
+      "right": "Priest",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Law scroll",
+      "right": "Found in temple",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Huldah",
+      "right": "Prophet",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Temple",
+      "right": "Repaired",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "Breaking God’s commands brings the curse of death.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "phrase-02",
+      "text": "Jesus saved us from sin’s curse.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-22",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-22"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-22T02:01:32.566Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
