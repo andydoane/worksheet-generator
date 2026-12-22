@@ -1,0 +1,886 @@
+{
+  "schemaVersion": 1,
+  "id": "ot-069-god-saves-elisha-from-an-army",
+  "curriculum": {
+    "series": "OT",
+    "lessonNumber": 69
+  },
+  "lessonDetails": {
+    "title": "God Saves Elisha from an Army",
+    "scripturePassages": [
+      "2 Kings 6",
+      "Matthew 28:20",
+      "Romans 8:31"
+    ],
+    "scriptureDisplay": "2 Kings 6",
+    "bigIdeas": [
+      {
+        "text": "When trouble surrounds you, remember that God is on your SIDE.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "memoryVerse": {
+      "reference": "Romans 8:31",
+      "translation": "BSB",
+      "text": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "isExcerpt": false,
+      "hasEllipses": false,
+      "requiresTextReview": false,
+      "origin": "adapted",
+      "teacherReviewRequired": true,
+      "originalTranslation": "BSB",
+      "bsbSource": {
+        "reference": "Romans 8:31",
+        "sourceUrl": "https://bereanbible.com/bsb.txt",
+        "publicDomainTerms": "https://berean.bible/terms.htm",
+        "startWord": 0,
+        "endWord": 19
+      }
+    }
+  },
+  "preparedActivities": {
+    "drawPicture": {
+      "prompt": "Elisha and his servant surrounded by horses and chariots of fire",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "multipleChoice": [
+      {
+        "id": "mc-01",
+        "question": "Why was Elisha able to tell the King of Israel about Syria's secret plans? ",
+        "correctAnswer": "God let him hear from far away",
+        "choices": [
+          {
+            "text": "God let him hear from far away",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He could see the future",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He was a lucky guesser",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-02",
+        "question": "Who did the king of Syria believe was sharing his secrets?",
+        "correctAnswer": "One of his own servants",
+        "choices": [
+          {
+            "text": "One of his own servants",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "One of his wives",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "His father",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-03",
+        "question": "Why wasn't Elisha afraid when surrounded by the Syrian army?",
+        "correctAnswer": "God had sent angels to protect him",
+        "choices": [
+          {
+            "text": "God had sent angels to protect him",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He was a mighty warrior",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He was foolish",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-04",
+        "question": "After Elisha prayed for God to open his servant's eyes, what did the servant see?",
+        "correctAnswer": "An invisible angel army",
+        "choices": [
+          {
+            "text": "An invisible angel army",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "An army of evil spirits",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "The Lord God",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-05",
+        "question": "When Elisha prayed, what happened to the enemy soldiers?",
+        "correctAnswer": "They became blind",
+        "choices": [
+          {
+            "text": "They became blind",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "They died",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "The invisible army attacked",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "mc-06",
+        "question": "How did Jesus show us that God is on our side?",
+        "correctAnswer": "He died on the cross for our sins.",
+        "choices": [
+          {
+            "text": "He died on the cross for our sins.",
+            "isCorrect": true,
+            "origin": "source"
+          },
+          {
+            "text": "He cheers for us",
+            "isCorrect": false,
+            "origin": "source"
+          },
+          {
+            "text": "He destroyed all sinners",
+            "isCorrect": false,
+            "origin": "source"
+          }
+        ],
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "trueFalse": {
+      "factId": "tf-05",
+      "statement": "God made the Syrian soldiers blind when Elisha prayed.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "firstLetters": {
+      "reference": "Romans 8:31",
+      "verse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "oddWords": {
+      "related": [
+        "Spy",
+        "Soldiers",
+        "Horses",
+        "Fire",
+        "King of Aram"
+      ],
+      "unrelated": [
+        "shirt",
+        "devil",
+        "sea",
+        "needle",
+        "branch"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true,
+      "unrelatedOrigin": "suggested"
+    },
+    "unscrambleWords": {
+      "answers": [
+        "ELISHA",
+        "CHARIOTS"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "checkboxes": {
+      "correct": [
+        "Elisha",
+        "Secret plans",
+        "Angel army",
+        "Samaria",
+        "Feast"
+      ],
+      "incorrect": [
+        "Jonah",
+        "Bethlehem",
+        "calf",
+        "Sling",
+        "bush"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "whoAmI": {
+      "clue": "God gave me the ability to hear what the King of Syria was saying, even though I was far away.",
+      "answer": "Elisha",
+      "origin": "suggested",
+      "teacherReviewRequired": true
+    },
+    "matchWords": [
+      {
+        "id": "match-01",
+        "left": "Elisha",
+        "right": "Heard plans",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-02",
+        "left": "Syria",
+        "right": "Israel's enemy",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-03",
+        "left": "Invisible",
+        "right": "Angel army",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-04",
+        "left": "Samaria",
+        "right": "Israelite city",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-05",
+        "left": "Soldiers",
+        "right": "Made blind",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "id": "match-06",
+        "left": "Jesus",
+        "right": "On our side",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      }
+    ],
+    "finishVerse": {
+      "reference": "Romans 8:31",
+      "markedVerse": "[What] then shall we [say] in [response] to these [things]? If [God] is [for] us, who can be [against] us?",
+      "sourceVerse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "unscrambleVerse": {
+      "reference": "Romans 8:31",
+      "markedVerse": "[What] then shall we [say] in [response] to these [things]? If [God] is [for] us, who can be [against] us?",
+      "sourceVerse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "circleMistakes": {
+      "paragraph": "Elisha told the king of Israel about Egypt's secret plans. The king of Syria sent an army to help Elisha. Elisha's servant laughed when he saw the army. God opened the servant's eyes to see horses and chariots of gold. Elisha prayed, and God made the Syrian soldiers deaf. Elisha led them to the Red Sea, where God opened their eyes. The king of Israel gave the soldiers a feast and sent them to prison.",
+      "mistakeCount": 7,
+      "mistakes": [
+        {
+          "incorrect": "Egypt's",
+          "correction": "Israel"
+        },
+        {
+          "incorrect": "help",
+          "correction": "capture"
+        },
+        {
+          "incorrect": "laughed",
+          "correction": "was scared"
+        },
+        {
+          "incorrect": "gold",
+          "correction": "fire"
+        },
+        {
+          "incorrect": "deaf",
+          "correction": "blind"
+        },
+        {
+          "incorrect": "Red Sea",
+          "correction": "Samaria"
+        },
+        {
+          "incorrect": "to prison",
+          "correction": "home"
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "mediumWordSearch": {
+      "words": [
+        "ELISHA",
+        "SERVANT",
+        "ANGEL ARMY",
+        "CHARIOTS",
+        "BLIND",
+        "FEAST"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "trueFalseMaze": {
+      "factId": "tf-06",
+      "statement": "Elisha led the blind soldiers to Samaria.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "bigIdeaCryptogram": {
+      "phrase": "When trouble surrounds you, remember that God is on your SIDE.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "upsideDownVerse": {
+      "reference": "Romans 8:31",
+      "verse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectBigIdea": {
+      "phrase": "When trouble surrounds you, remember that God is on your SIDE.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "pixelPicture": {
+      "phrase": "When trouble surrounds you, remember that God is on your SIDE.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "finishStory": {
+      "markedParagraph": "God gave [Elisha] the power to hear all of the king of Syria's [secret] plans. Elisha shared these plans with the king of [Israel]. The king of Syria suspected there was a [spy], but his servants told him that Elisha could hear everything he said. So the king of Syria sent a whole army to [capture] Elisha. Surrounded by soldiers, Elisha's servant was [scared], but Elisha wasn't worried at all. After Elisha prayed, God opened the servant's [eyes] to see a fiery army of invisible [angels]. Elisha prayed again, and God made the Syrian soldiers [blind]. Elisha led them to [Samaria], where God opened their eyes. The king of Israel wanted to kill the soldiers, but Elisha told him to [feed] them and send them back home. After enjoying a great feast, the Syrian soldiers returned home and stopped [attacking] Israel.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "storyOrder": [
+      {
+        "order": 1,
+        "text": "Elisha was able to tell the king of Israel all of the king of Syria's secret plans.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 2,
+        "text": "The king of Syria suspected there was a spy, but his servants said, \"Elisha hears all you say.\"",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 3,
+        "text": "The king of Syria sent a whole army to capture Elisha.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 4,
+        "text": "Surrounded by soldiers, Elisha's servant was scared, but Elisha wasn't worried at all.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 5,
+        "text": "After Elisha prayed, God opened the servant's eyes to see a fiery army of invisible angels.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 6,
+        "text": "Elisha prayed and God made the Syrian soldiers blind. Elisha led them to the king of Israel.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "order": 7,
+        "text": "Elisha told the king of Israel to feed the soldiers and send them back home.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "sortStory": [
+      {
+        "factId": "tf-01",
+        "statement": "God revealed the king of Syria's secret plans to Elisha.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-04",
+        "statement": "God opened the servant's eyes to see horses and chariots of fire.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-07",
+        "statement": "Elisha told the king of Israel to feed the Syrian soldiers.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-08",
+        "statement": "Jesus has promised to be with us always.",
+        "isTrue": true,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-10",
+        "statement": "The king of Syria sent an army to help Elisha.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-11",
+        "statement": "Elisha's servant was excited when he saw the Syrian army.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-12",
+        "statement": "God made the Syrian soldiers deaf when Elisha prayed.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "factId": "tf-13",
+        "statement": "Elisha led the blind soldiers to the Red Sea.",
+        "isTrue": false,
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "drawStory": [
+      {
+        "prompt": "Elisha sent the king of Israel a warning about the Syrian army.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The king of Syria sent an army that surrounded the city where Elisha was.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha's frightened servant saw horses and chariots of fire after Elisha prayed.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha prayed, and God made the Syrian soldiers blind.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "Elisha led the blind soldiers to Samaria, where God opened their eyes.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "prompt": "The king of Israel gave the Syrian soldiers a feast and sent them home.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "wordSearch": {
+      "words": [
+        "ELISHA",
+        "PROPHET",
+        "SYRIA",
+        "ISRAEL",
+        "SECRET PLANS",
+        "SERVANT",
+        "ANGEL ARMY",
+        "CHARIOTS",
+        "BLIND",
+        "SAMARIA",
+        "FEAST",
+        "PRAYER"
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    "verseCryptogram": {
+      "reference": "Romans 8:31",
+      "verse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "crossword": [
+      {
+        "answer": "ELISHA",
+        "clue": "Which prophet warned the king of Israel about the enemy's plans?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SYRIA",
+        "clue": "This country sent an army to capture Elisha.",
+        "origin": "suggested",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SPY",
+        "clue": "Someone who secretly learns an enemy's plans.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SERVANT",
+        "clue": "Who was afraid when he saw the army surrounding the city?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "ANGELS",
+        "clue": "God's invisible army that protected Elisha.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "CHARIOTS",
+        "clue": "Fiery horses pulled these vehicles.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "BLIND",
+        "clue": "God made the Syrian soldiers _____ so they could not see.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "SAMARIA",
+        "clue": "What city did Elisha lead the Syrian soldiers into?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "FEAST",
+        "clue": "A large meal the king of Israel gave the enemy soldiers.",
+        "origin": "source",
+        "teacherReviewRequired": true
+      },
+      {
+        "answer": "JESUS",
+        "clue": "Who promised to be with us always and died for our sins?",
+        "origin": "source",
+        "teacherReviewRequired": true
+      }
+    ],
+    "spiralVerse": {
+      "reference": "Romans 8:31",
+      "verse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    },
+    "connectVerse": {
+      "reference": "Romans 8:31",
+      "verse": "What then shall we say in response to these things? If God is for us, who can be against us?",
+      "origin": "adapted",
+      "teacherReviewRequired": true
+    }
+  },
+  "vocabulary": {
+    "related": [
+      "ELISHA",
+      "PROPHET",
+      "SYRIA",
+      "ISRAEL",
+      "SECRET PLANS",
+      "SERVANT",
+      "ANGEL ARMY",
+      "CHARIOTS",
+      "BLIND",
+      "SAMARIA",
+      "FEAST",
+      "PRAYER",
+      "Spy",
+      "Soldiers",
+      "Horses",
+      "Fire",
+      "King of Aram"
+    ],
+    "unrelated": [
+      "Goliath",
+      "Jericho",
+      "Lions",
+      "Manna",
+      "Ark",
+      "Jonah",
+      "Bethlehem",
+      "Golden calf",
+      "Sling",
+      "Burning bush"
+    ]
+  },
+  "facts": [
+    {
+      "id": "tf-01",
+      "statement": "God revealed the king of Syria's secret plans to Elisha.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-02",
+      "statement": "The king of Syria sent an army to capture Elisha.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-03",
+      "statement": "Elisha's servant was afraid when he saw the Syrian army.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-04",
+      "statement": "God opened the servant's eyes to see horses and chariots of fire.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-05",
+      "statement": "God made the Syrian soldiers blind when Elisha prayed.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-06",
+      "statement": "Elisha led the blind soldiers to Samaria.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-07",
+      "statement": "Elisha told the king of Israel to feed the Syrian soldiers.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-08",
+      "statement": "Jesus has promised to be with us always.",
+      "isTrue": true,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-09",
+      "statement": "God revealed the king of Syria's secret plans to Naaman.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-10",
+      "statement": "The king of Syria sent an army to help Elisha.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-11",
+      "statement": "Elisha's servant was excited when he saw the Syrian army.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-12",
+      "statement": "God made the Syrian soldiers deaf when Elisha prayed.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-13",
+      "statement": "Elisha led the blind soldiers to the Red Sea.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "tf-14",
+      "statement": "Elisha ordered the king of Israel to destroy the Syrian soldiers.",
+      "isTrue": false,
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "characters": [
+    {
+      "id": "ch-01",
+      "name": "Elisha's servant",
+      "clues": [
+        {
+          "text": "I was afraid when I saw the Syrian army. After my master prayed, I saw horses and chariots of fire.",
+          "origin": "source",
+          "teacherReviewRequired": true
+        }
+      ],
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "drawingPrompts": [
+    {
+      "id": "scene-01",
+      "prompt": "Elisha and his servant surrounded by horses and chariots of fire",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-02",
+      "prompt": "Elisha's frightened servant looking at the Syrian army",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-03",
+      "prompt": "Elisha leading the blind Syrian soldiers to Samaria",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "scene-04",
+      "prompt": "The Syrian soldiers enjoying a great feast",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "matchingPairs": [
+    {
+      "id": "match-01",
+      "left": "Elisha",
+      "right": "Prophet",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-02",
+      "left": "King of Syria",
+      "right": "Secret plans",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-03",
+      "left": "Fiery chariots",
+      "right": "Angel army",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-04",
+      "left": "Samaria",
+      "right": "Israelite city",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-05",
+      "left": "Syrian soldiers",
+      "right": "Struck blind",
+      "origin": "source",
+      "teacherReviewRequired": true
+    },
+    {
+      "id": "match-06",
+      "left": "Jesus",
+      "right": "Died for our sins",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "keyPhrases": [
+    {
+      "id": "phrase-01",
+      "text": "When trouble surrounds you, remember that God is on your SIDE.",
+      "origin": "source",
+      "teacherReviewRequired": true
+    }
+  ],
+  "publication": {
+    "status": "approved",
+    "approved": true,
+    "teacherSignoff": {
+      "reviewer": "Andrew Doane",
+      "date": "2026-12-22",
+      "notes": "Approved with verified BSB verse through Curriculum Review Studio"
+    },
+    "scriptureRights": {
+      "status": "cleared",
+      "basis": "Berean Standard Bible (BSB), dedicated to the public domain on April 30, 2023. Official terms: https://berean.bible/terms.htm. Scripture text confirmed against https://bereanbible.com/bsb.txt.",
+      "reviewedBy": "Andrew Doane",
+      "reviewedOn": "2026-12-22"
+    },
+    "resolvedReviewFlagIds": [],
+    "notes": "Approved through Review Studio after teacher review and a successful 27/27 content/preflight check of four numbered presets. Original conversion notes and checks remain as historical records.",
+    "reviewStudioVerification": {
+      "source": "Review Studio measured preflight",
+      "checkedAt": "2026-12-22T00:38:54.932Z",
+      "convertedCount": 27,
+      "totalCount": 27,
+      "issueCount": 0,
+      "numberedPresetsChecked": 4,
+      "scope": "Candidate-specific content conversion, four numbered preset content checks, and measured Connect the Verse fit. Standalone repository commands and independently rendered PDFs are not claimed.",
+      "matchingWorksheetSource": "preparedActivities.matchWords",
+      "matchingCandidatePool": "matchingPairs is retained separately as historical/source candidate material"
+    },
+    "reviewFlagDisposition": []
+  },
+  "schemaStatus": "approved; Review Studio 27/27 preflight passed"
+}
